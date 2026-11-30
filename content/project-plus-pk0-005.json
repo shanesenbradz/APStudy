@@ -1,7 +1,7 @@
 {
  "title": "Project+ Study Lab",
- "subtitle": "CompTIA Project+ PK0-005 practice bank (420 questions), plus ITT411 PBA prep",
- "version": 2,
+ "subtitle": "CompTIA Project+ PK0-005 practice bank (520 questions), plus ITT411 PBA prep",
+ "version": 3,
  "note": "Original practice questions written for beginners. Not affiliated with CompTIA. Check the official PK0-005 objectives before you book.",
  "modules": [
   {
@@ -247,6 +247,54 @@
         "Closing"
        ],
        "explain": "Monitoring and controlling runs alongside executing. The rest happen in this order."
+      },
+      {
+       "type": "mc",
+       "q": "A bank wants to replace its core banking platform. Regulators have fixed the requirements, the go-live date is set by law, and every phase needs formal sign-off. Which approach fits BEST?",
+       "options": [
+        "Scrum with two-week sprints",
+        "Kanban with WIP limits",
+        "A predictive (Waterfall) approach with phase gates",
+        "No formal methodology, to save time"
+       ],
+       "answer": 2,
+       "explain": "Fixed requirements, a legal deadline and formal sign-off at each phase point to a predictive approach. Scrum and Kanban suit changing requirements."
+      },
+      {
+       "type": "mc",
+       "q": "A company is running five related projects to move to a new ERP, and a director coordinates them to deliver the combined benefit. What is the director managing?",
+       "options": [
+        "A portfolio",
+        "A program",
+        "A project phase",
+        "An operation"
+       ],
+       "answer": 1,
+       "explain": "Related projects managed together for shared benefits form a program. A portfolio is all funded work, related or not."
+      },
+      {
+       "type": "mc",
+       "q": "Halfway through a project, the business strategy changes and the project no longer supports any goal. What should the PM do FIRST?",
+       "options": [
+        "Finish the project because the budget is approved",
+        "Raise it with the sponsor so the project can be reviewed for continuation or closure",
+        "Quietly reduce the scope",
+        "Ask the team to work faster"
+       ],
+       "answer": 1,
+       "explain": "A project that no longer fits the strategy should be reviewed by the sponsor or governance group. It may be terminated and closed properly."
+      },
+      {
+       "type": "mc",
+       "q": "An organisation's PMO publishes templates and checks that projects use them, but does not run projects itself. Which PMO type is this?",
+       "options": [
+        "Directive",
+        "Controlling",
+        "Supportive",
+        "Projectized"
+       ],
+       "answer": 1,
+       "explain": "A controlling PMO sets standards and requires compliance. Supportive PMOs only offer templates. Directive PMOs manage projects directly."
       }
      ]
     },
@@ -506,6 +554,78 @@
        ],
        "answer": 0,
        "explain": "An MVP gets early feedback with the least effort."
+      },
+      {
+       "type": "mc",
+       "q": "Mid-sprint, a senior manager asks a developer to drop his sprint work and build an urgent report. What should happen?",
+       "options": [
+        "The developer starts the report right away",
+        "The request goes to the product owner, who decides whether it waits for the next sprint",
+        "The scrum master builds the report",
+        "The sprint is cancelled automatically"
+       ],
+       "answer": 1,
+       "explain": "The sprint backlog is protected. New work goes to the product owner, who orders the backlog. Only the PO can cancel a sprint."
+      },
+      {
+       "type": "mc",
+       "q": "During the daily stand-up, two developers start a 20-minute design debate. What should the scrum master do?",
+       "options": [
+        "Let it continue since design matters",
+        "Ask them to take it offline after the stand-up so the meeting stays short",
+        "Decide the design for them",
+        "Cancel the stand-up"
+       ],
+       "answer": 1,
+       "explain": "The stand-up is a short sync. Detailed problem solving happens afterwards with only the people who need to be there."
+      },
+      {
+       "type": "mc",
+       "q": "A team finished 22, 30 and 26 points in its last three sprints. The backlog has 156 points left. About how many sprints remain?",
+       "options": [
+        "4",
+        "6",
+        "7",
+        "8"
+       ],
+       "answer": 1,
+       "explain": "Average velocity is (22 + 30 + 26) / 3 = 26. 156 / 26 = 6 sprints."
+      },
+      {
+       "type": "mc",
+       "q": "A product owner keeps adding detail to stories during the sprint, and the team keeps reworking finished code. What would help MOST?",
+       "options": [
+        "Longer sprints",
+        "Regular backlog refinement and clear acceptance criteria before sprint planning",
+        "Removing the product owner from the team",
+        "Skipping the sprint review"
+       ],
+       "answer": 1,
+       "explain": "Refinement gets stories ready before they enter a sprint, so the team builds the right thing once."
+      },
+      {
+       "type": "mc",
+       "q": "The team's burndown has been flat for four days and the stand-ups report no blockers. What should the scrum master do NEXT?",
+       "options": [
+        "Report the team to the sponsor",
+        "Dig into the work with the team to find hidden blockers or stories that are too big",
+        "Add more stories to the sprint",
+        "Change the sprint length"
+       ],
+       "answer": 1,
+       "explain": "A flat burndown means work isn't finishing. As a servant leader, the scrum master investigates with the team before escalating."
+      },
+      {
+       "type": "mc",
+       "q": "A team wants to release every change to production automatically once all tests pass. Which practice is this?",
+       "options": [
+        "Continuous deployment",
+        "Fast tracking",
+        "Rolling wave planning",
+        "A phase gate review"
+       ],
+       "answer": 0,
+       "explain": "Continuous deployment pushes every passing change to production with no manual step. Continuous delivery stops just before production."
       }
      ]
     },
@@ -710,6 +830,66 @@
        ],
        "answer": 0,
        "explain": "The change log tracks every request from start to decision, including rejected ones."
+      },
+      {
+       "type": "mc",
+       "q": "A user asks a tester to fix a spelling mistake on a screen. The change management plan says cosmetic changes under one hour can be approved by the PM. What should happen?",
+       "options": [
+        "Send it to the CCB anyway",
+        "The PM approves it under the plan's authority and logs it",
+        "The tester fixes it without telling anyone",
+        "Reject it because scope is fixed"
+       ],
+       "answer": 1,
+       "explain": "The change management plan sets approval levels. Small, low-impact changes can sit with the PM, but they are still logged."
+      },
+      {
+       "type": "mc",
+       "q": "The CCB approved a change last week. Today the sponsor asks why the schedule still shows the old finish date. What did the PM miss?",
+       "options": [
+        "Running a second impact analysis",
+        "Updating the baselines and project plan after approval",
+        "Getting the vendor's signature",
+        "Closing the change request"
+       ],
+       "answer": 1,
+       "explain": "After approval the plan and baselines must be updated, then the change is communicated."
+      },
+      {
+       "type": "mc",
+       "q": "A key stakeholder insists a new feature is 'small' and should skip the change process. What is the BEST response?",
+       "options": [
+        "Agree, since small changes don't matter",
+        "Explain that every change needs an impact assessment, then log the request",
+        "Escalate the stakeholder to HR",
+        "Add the feature and hide the cost"
+       ],
+       "answer": 1,
+       "explain": "Small changes can still affect testing, schedule and risk. Log it and assess it. The process protects everyone."
+      },
+      {
+       "type": "mc",
+       "q": "A developer adds an extra dashboard nobody asked for because he thinks users will like it. What is this called?",
+       "options": [
+        "Scope creep",
+        "Gold plating",
+        "Fast tracking",
+        "Crashing"
+       ],
+       "answer": 1,
+       "explain": "Gold plating is the team adding unrequested extras. Scope creep comes from uncontrolled requests from others."
+      },
+      {
+       "type": "mc",
+       "q": "A change request is rejected by the CCB. The requester asks the developer to do it anyway after hours. What should the PM do?",
+       "options": [
+        "Allow it since it's after hours",
+        "Stop the work and remind both that rejected changes are not built",
+        "Approve it personally",
+        "Delete the change log entry"
+       ],
+       "answer": 1,
+       "explain": "A rejected change stays rejected. Building it anyway is unapproved scope and undermines change control."
       }
      ]
     },
@@ -956,6 +1136,78 @@
         "Get the schedule approved as the baseline"
        ],
        "explain": "You cannot sequence tasks you have not defined, or find a critical path without durations."
+      },
+      {
+       "type": "mc",
+       "q": "Task A takes 4 days. B (6 days) and C (3 days) both follow A. D (2 days) follows B and C. The PM learns C will take 2 extra days. What happens to the project end date?",
+       "options": [
+        "It moves out 2 days",
+        "It does not change",
+        "It moves out 5 days",
+        "It moves in 2 days"
+       ],
+       "answer": 1,
+       "explain": "Critical path A-B-D is 12 days. A-C-D is 9 days, so C has 3 days of float. A 2-day slip uses float and the end date holds."
+      },
+      {
+       "type": "mc",
+       "q": "The sponsor wants the project done 3 weeks early and has no extra budget. Which technique should the PM consider FIRST?",
+       "options": [
+        "Crashing",
+        "Fast tracking",
+        "Adding a second shift",
+        "Hiring contractors"
+       ],
+       "answer": 1,
+       "explain": "Fast tracking overlaps tasks without extra cost, though it adds risk. Crashing adds resources, which costs money."
+      },
+      {
+       "type": "mc",
+       "q": "A task on the critical path is delayed by 2 days. What is the effect if nothing else changes?",
+       "options": [
+        "The project finishes 2 days late",
+        "Nothing, the float absorbs it",
+        "Only the task's own date changes",
+        "The budget increases by 2%"
+       ],
+       "answer": 0,
+       "explain": "Critical path tasks have zero float, so any delay pushes out the end date."
+      },
+      {
+       "type": "mc",
+       "q": "Using PERT, a task's optimistic estimate is 3 days, most likely is 5 days and pessimistic is 13 days. What is the expected duration?",
+       "options": [
+        "5 days",
+        "6 days",
+        "7 days",
+        "21 days"
+       ],
+       "answer": 1,
+       "explain": "(3 + 4 x 5 + 13) / 6 = 36 / 6 = 6 days."
+      },
+      {
+       "type": "mc",
+       "q": "Two tasks can't start until a vendor delivers the switches. The vendor is late. What kind of dependency is causing the delay?",
+       "options": [
+        "Discretionary",
+        "External",
+        "Internal mandatory",
+        "Start-to-start"
+       ],
+       "answer": 1,
+       "explain": "Dependencies on outside parties, such as vendors, are external and outside the team's control."
+      },
+      {
+       "type": "mc",
+       "q": "Data migration and user training must both finish before go-live, but they can finish at the same time. Training can't finish until migration finishes. Which relationship is this?",
+       "options": [
+        "Finish-to-start",
+        "Start-to-start",
+        "Finish-to-finish",
+        "Start-to-finish"
+       ],
+       "answer": 2,
+       "explain": "Finish-to-finish means the successor can't finish until the predecessor finishes."
       }
      ]
     },
@@ -1177,6 +1429,66 @@
        ],
        "answer": 0,
        "explain": "In a matrix, shared resources are negotiated. Assess the impact and escalate to the sponsor if you cannot agree."
+      },
+      {
+       "type": "mc",
+       "q": "A new team member is quiet in meetings and unsure of her role during the first week. What should the PM do?",
+       "options": [
+        "Replace her",
+        "Clarify roles and expectations, since the team is forming",
+        "Use forcing to make her speak up",
+        "Ignore it until performing"
+       ],
+       "answer": 1,
+       "explain": "In forming, people are polite and unsure. Clear roles, goals and ground rules help most."
+      },
+      {
+       "type": "mc",
+       "q": "A high-performing team loses its lead developer and a new developer joins. What should the PM expect?",
+       "options": [
+        "The team stays at performing with no change",
+        "The team may slip back to an earlier stage, such as storming",
+        "The team moves to adjourning",
+        "Conflict will disappear"
+       ],
+       "answer": 1,
+       "explain": "Team changes can push a team back a stage. The PM should expect some re-forming and storming."
+      },
+      {
+       "type": "mc",
+       "q": "Two team members complain to the PM about each other's work habits. What should the PM do FIRST?",
+       "options": [
+        "Escalate to HR",
+        "Meet with them to understand the issue directly",
+        "Remove one from the project",
+        "Send a team-wide email about behaviour"
+       ],
+       "answer": 1,
+       "explain": "Deal with conflict early and directly, starting with the people involved. Escalate only if that fails."
+      },
+      {
+       "type": "mc",
+       "q": "A functional manager keeps pulling a shared engineer onto operations work, delaying project tasks. What should the PM do FIRST?",
+       "options": [
+        "Report the manager to the CEO",
+        "Negotiate with the functional manager about the engineer's availability",
+        "Assign the engineer's tasks to the sponsor",
+        "Stop the project"
+       ],
+       "answer": 1,
+       "explain": "In a matrix, shared resources are negotiated with the functional manager. Escalate to the sponsor only if that fails."
+      },
+      {
+       "type": "mc",
+       "q": "Which statement about the five Tuckman stages is TRUE?",
+       "options": [
+        "Teams always move forward and never go back",
+        "Most conflict happens in norming",
+        "Adjourning is when the team disbands after the work ends",
+        "Performing comes before norming"
+       ],
+       "answer": 2,
+       "explain": "Forming, storming, norming, performing, adjourning. Teams can slip back, and most conflict is in storming."
       }
      ]
     },
@@ -1417,6 +1729,66 @@
        ],
        "answer": 0,
        "explain": "A workaround is an unplanned fix for a problem that has already happened."
+      },
+      {
+       "type": "mc",
+       "q": "A risk owner sees the trigger for a known risk: the vendor has missed two status calls. What should happen NEXT?",
+       "options": [
+        "Wait until the vendor misses the delivery",
+        "Carry out the planned risk response",
+        "Move the risk to the closed list",
+        "Delete the risk"
+       ],
+       "answer": 1,
+       "explain": "A trigger means the risk is about to happen, so the owner starts the planned response."
+      },
+      {
+       "type": "mc",
+       "q": "A risk has a 25% chance of happening and would cost J$800,000. What is its EMV?",
+       "options": [
+        "J$200,000",
+        "J$320,000",
+        "J$800,000",
+        "J$1,000,000"
+       ],
+       "answer": 0,
+       "explain": "EMV = probability x impact = 0.25 x 800,000 = 200,000."
+      },
+      {
+       "type": "mc",
+       "q": "The PM partners with another company that has the skills to win a large government contract the project couldn't win alone. Which positive risk response is this?",
+       "options": [
+        "Share",
+        "Exploit",
+        "Enhance",
+        "Transfer"
+       ],
+       "answer": 0,
+       "explain": "Sharing gives part of the opportunity to a partner better able to capture it."
+      },
+      {
+       "type": "mc",
+       "q": "A risk response was put in place, and it created a new, smaller risk. What is the new risk called?",
+       "options": [
+        "A residual risk",
+        "A secondary risk",
+        "A trigger",
+        "An issue"
+       ],
+       "answer": 1,
+       "explain": "A secondary risk comes from carrying out a response. Residual risk is what remains of the original risk."
+      },
+      {
+       "type": "mc",
+       "q": "A risk that was in the register has now happened. Where should the PM track it from now on?",
+       "options": [
+        "Only in the risk register",
+        "In the issue log, with an owner and actions",
+        "In the change log",
+        "In the lessons learned register only"
+       ],
+       "answer": 1,
+       "explain": "Once a risk happens it becomes an issue. Track it in the issue log and update the risk register."
       }
      ]
     },
@@ -1571,6 +1943,30 @@
        ],
        "answer": 0,
        "explain": "When normal communication fails, escalate through the agreed path."
+      },
+      {
+       "type": "mc",
+       "q": "The project has 8 stakeholders. Two more join. How many communication channels are added?",
+       "options": [
+        "2",
+        "17",
+        "28",
+        "45"
+       ],
+       "answer": 1,
+       "explain": "Before: 8 x 7 / 2 = 28. After: 10 x 9 / 2 = 45. 45 - 28 = 17 added."
+      },
+      {
+       "type": "mc",
+       "q": "A powerful executive has little interest in the project but could cancel its funding. How should the PM manage her?",
+       "options": [
+        "Manage closely",
+        "Keep satisfied",
+        "Keep informed",
+        "Monitor only"
+       ],
+       "answer": 1,
+       "explain": "High power and low interest means keep satisfied. Don't overload her, but make sure her needs are met."
       }
      ]
     }
@@ -1771,6 +2167,54 @@
        ],
        "answer": 0,
        "explain": "NPV discounts future benefits so projects with different timing can be compared."
+      },
+      {
+       "type": "mc",
+       "q": "Two projects are proposed. Project A has a payback of 2 years. Project B has a payback of 3 years but a much higher NPV. Which statement is BEST?",
+       "options": [
+        "Always pick A because payback is shorter",
+        "B gives more total value, while A returns cash sooner, so it depends on what the business values",
+        "Neither should be considered",
+        "Payback and NPV mean the same thing"
+       ],
+       "answer": 1,
+       "explain": "Payback ignores benefits after break-even. NPV measures total value. The business case decides which matters more."
+      },
+      {
+       "type": "mc",
+       "q": "A failing project has spent J$5M. Finishing it needs J$3M more and will return J$2M. A manager says 'we've spent too much to stop now.' What is this?",
+       "options": [
+        "Opportunity cost",
+        "The sunk cost fallacy",
+        "A positive NPV",
+        "Risk transfer"
+       ],
+       "answer": 1,
+       "explain": "The J$5M is gone whatever you decide. Spending J$3M to get J$2M back loses money. Decide on future costs and benefits."
+      },
+      {
+       "type": "mc",
+       "q": "Before writing the business case, the analyst compares the current help desk with the desired state. What is this called?",
+       "options": [
+        "Gap analysis",
+        "Earned value analysis",
+        "Root cause analysis",
+        "Sensitivity analysis"
+       ],
+       "answer": 0,
+       "explain": "Gap analysis shows the distance between where you are and where you want to be."
+      },
+      {
+       "type": "mc",
+       "q": "Which document normally comes FIRST?",
+       "options": [
+        "Project charter",
+        "Business case",
+        "Project management plan",
+        "Kickoff agenda"
+       ],
+       "answer": 1,
+       "explain": "The business case justifies the project. Once approved, the charter authorises it."
       }
      ]
     },
@@ -1975,6 +2419,66 @@
        ],
        "answer": 0,
        "explain": "The charter names the PM and states their level of authority."
+      },
+      {
+       "type": "mc",
+       "q": "A PM is told to start work on a new project but has no signed charter. What should she do FIRST?",
+       "options": [
+        "Start planning and get the charter later",
+        "Ask the sponsor to approve and sign the charter",
+        "Write the WBS",
+        "Hire the team"
+       ],
+       "answer": 1,
+       "explain": "The charter authorises the project and the PM's authority. Get it signed before spending resources."
+      },
+      {
+       "type": "mc",
+       "q": "During initiating, the team assumes the client's data centre will have rack space. What should the PM do with this assumption?",
+       "options": [
+        "Ignore it",
+        "Record it in the assumption log and check it",
+        "Treat it as a confirmed fact",
+        "Put it in the issue log"
+       ],
+       "answer": 1,
+       "explain": "Assumptions are believed true without proof. Log them and validate them, since a wrong one becomes a risk."
+      },
+      {
+       "type": "mc",
+       "q": "Which of these is a constraint rather than an assumption?",
+       "options": [
+        "The vendor will probably ship on time",
+        "The budget cannot exceed J$12M",
+        "Users will like the new interface",
+        "Staff will be available in March"
+       ],
+       "answer": 1,
+       "explain": "A constraint is a fixed limit. The others are things believed true but not proven."
+      },
+      {
+       "type": "mc",
+       "q": "At the kickoff meeting, which item matters MOST to cover?",
+       "options": [
+        "Detailed task durations for every work package",
+        "Project goals, roles, high-level schedule and how the team will communicate",
+        "Final lessons learned",
+        "Vendor invoices"
+       ],
+       "answer": 1,
+       "explain": "Kickoff aligns everyone on objectives, roles and ways of working."
+      },
+      {
+       "type": "mc",
+       "q": "Which stakeholder should the PM identify FIRST on a new project?",
+       "options": [
+        "The sponsor",
+        "The end users' friends",
+        "Future vendors not yet chosen",
+        "Retired staff"
+       ],
+       "answer": 0,
+       "explain": "The sponsor funds and authorises the project, so identify and engage them first."
       }
      ]
     },
@@ -2225,6 +2729,78 @@
        ],
        "answer": 0,
        "explain": "Rolling wave planning adds detail as the work gets closer."
+      },
+      {
+       "type": "mc",
+       "q": "The team creates a WBS. What is the NEXT step in building the schedule?",
+       "options": [
+        "Find the critical path",
+        "Define the activities needed for each work package",
+        "Get the baseline approved",
+        "Run a Monte Carlo simulation"
+       ],
+       "answer": 1,
+       "explain": "Define activities, sequence them, estimate durations, develop the schedule, then baseline it."
+      },
+      {
+       "type": "mc",
+       "q": "A requirements workshop produces 140 requirements. How should the PM make sure each one gets built and tested?",
+       "options": [
+        "Trust the developers' memory",
+        "Use a requirements traceability matrix",
+        "Add them to the risk register",
+        "Put them in the charter"
+       ],
+       "answer": 1,
+       "explain": "The traceability matrix links each requirement to its design, build and test."
+      },
+      {
+       "type": "mc",
+       "q": "Work package estimates total J$900,000. Contingency is J$90,000 and management reserve is J$60,000. What is the cost baseline?",
+       "options": [
+        "J$900,000",
+        "J$960,000",
+        "J$990,000",
+        "J$1,050,000"
+       ],
+       "answer": 2,
+       "explain": "Cost baseline = estimates + contingency = 990,000. Management reserve sits outside the baseline."
+      },
+      {
+       "type": "mc",
+       "q": "The quality plan says 'the system should be reliable.' What is wrong with it?",
+       "options": [
+        "Nothing",
+        "It isn't measurable, so there's no way to check it",
+        "Reliability isn't part of quality",
+        "It belongs in the risk register"
+       ],
+       "answer": 1,
+       "explain": "Quality metrics need numbers, such as 99.9% uptime or under 2 seconds per page."
+      },
+      {
+       "type": "mc",
+       "q": "The project's cost estimate is J$5M but the funding arrives in three yearly instalments. What should the PM do with the cost baseline?",
+       "options": [
+        "Time-phase it to match when the money is available",
+        "Ignore the funding schedule",
+        "Spend it all in year one",
+        "Remove the contingency"
+       ],
+       "answer": 0,
+       "explain": "Funding limits can force spending to be spread over time."
+      },
+      {
+       "type": "mc",
+       "q": "The communication plan is being written. Which question does it NOT need to answer?",
+       "options": [
+        "Who needs the information",
+        "How often they get it",
+        "Which method is used",
+        "What each team member earns"
+       ],
+       "answer": 3,
+       "explain": "The communication plan covers who, what, when, how and who sends it. Pay is confidential HR data."
       }
      ]
     },
@@ -2472,6 +3048,66 @@
        ],
        "answer": 0,
        "explain": "Contractors need legal agreements and proper, approved access before touching systems."
+      },
+      {
+       "type": "mc",
+       "q": "Three vendors respond to an RFP. Vendor X is cheapest but fails a mandatory security certification. What should the PM do?",
+       "options": [
+        "Pick X because it's cheapest",
+        "Remove X from consideration and score the others",
+        "Ask X to promise to get certified later",
+        "Lower the mandatory requirement"
+       ],
+       "answer": 1,
+       "explain": "Mandatory criteria are pass or fail and are checked before scoring."
+      },
+      {
+       "type": "mc",
+       "q": "The project needs a contractor for an unclear amount of help desk cleanup work. Which contract type is MOST suitable, and what should be added?",
+       "options": [
+        "Firm fixed price with no cap",
+        "Time and materials with a not-to-exceed cap",
+        "Cost plus incentive fee with no limit",
+        "An MOU"
+       ],
+       "answer": 1,
+       "explain": "T&M suits unclear scope. The buyer carries the risk, so a cap limits exposure."
+      },
+      {
+       "type": "mc",
+       "q": "A vendor's delivery fails the agreed acceptance tests. What should the PM do FIRST?",
+       "options": [
+        "Pay the invoice anyway",
+        "Reject the delivery against the contract and record the issue",
+        "Cancel the whole contract",
+        "Fix it in-house and say nothing"
+       ],
+       "answer": 1,
+       "explain": "Check against the agreed criteria in the contract, refuse acceptance, and track it as an issue."
+      },
+      {
+       "type": "mc",
+       "q": "Morale drops after the team misses a milestone. Which action is BEST?",
+       "options": [
+        "Hold a blame session",
+        "Recognise what went well, remove blockers and reset a realistic plan",
+        "Cut team training",
+        "Add daily overtime"
+       ],
+       "answer": 1,
+       "explain": "A PM leads by supporting the team and removing obstacles, not by blaming."
+      },
+      {
+       "type": "mc",
+       "q": "Users push back hard on the new records system just before go-live. What should the PM do?",
+       "options": [
+        "Delay go-live indefinitely",
+        "Find out their concerns and use change management, such as training and champions",
+        "Force the change and ignore them",
+        "Remove the users from the communication plan"
+       ],
+       "answer": 1,
+       "explain": "Organisational change management helps people adopt the change. Understand resistance first."
       }
      ]
     },
@@ -2727,6 +3363,78 @@
        "q": "Monitoring and controlling happens only at the end of the project.",
        "answer": false,
        "explain": "It runs through the whole project, alongside executing, so problems are caught early."
+      },
+      {
+       "type": "mc",
+       "q": "EV is J$450,000, PV is J$500,000 and AC is J$400,000. How is the project doing?",
+       "options": [
+        "Over budget and behind schedule",
+        "Under budget and behind schedule",
+        "Over budget and ahead of schedule",
+        "Under budget and ahead of schedule"
+       ],
+       "answer": 1,
+       "explain": "CPI = 450 / 400 = 1.125, under budget. SPI = 450 / 500 = 0.9, behind schedule."
+      },
+      {
+       "type": "mc",
+       "q": "BAC is J$2,000,000 and CPI is 1.25. What is the EAC if performance continues?",
+       "options": [
+        "J$1,600,000",
+        "J$2,000,000",
+        "J$2,500,000",
+        "J$1,250,000"
+       ],
+       "answer": 0,
+       "explain": "EAC = BAC / CPI = 2,000,000 / 1.25 = 1,600,000. It should finish under budget."
+      },
+      {
+       "type": "mc",
+       "q": "A project is 60% complete with a BAC of J$800,000. AC is J$560,000. What is the CPI?",
+       "options": [
+        "0.86",
+        "1.17",
+        "0.70",
+        "1.43"
+       ],
+       "answer": 0,
+       "explain": "EV = 0.6 x 800,000 = 480,000. CPI = 480,000 / 560,000 = 0.86."
+      },
+      {
+       "type": "mc",
+       "q": "The sponsor asks for a forecast of the final cost. CPI is 0.9 and the PM believes the overrun was a one-off that won't repeat. Which EAC approach fits?",
+       "options": [
+        "AC + (BAC - EV)",
+        "BAC / CPI",
+        "BAC x CPI",
+        "EV / AC"
+       ],
+       "answer": 0,
+       "explain": "If the variance is atypical, remaining work is expected at the budgeted rate."
+      },
+      {
+       "type": "mc",
+       "q": "The team finished a deliverable and testers confirmed it meets specs, but the customer hasn't seen it yet. Which step is still missing?",
+       "options": [
+        "Customer acceptance (validate scope)",
+        "Quality control",
+        "Define scope",
+        "Create the WBS"
+       ],
+       "answer": 0,
+       "explain": "QC confirms correctness. The customer still has to formally accept it."
+      },
+      {
+       "type": "mc",
+       "q": "A status dashboard shows amber for schedule. What does amber usually mean?",
+       "options": [
+        "On track",
+        "At risk, needs attention",
+        "Complete",
+        "Cancelled"
+       ],
+       "answer": 1,
+       "explain": "Green is on track, amber is at risk, red needs action or escalation."
       }
      ]
     },
@@ -2930,6 +3638,54 @@
        ],
        "answer": 0,
        "explain": "Closing financial accounts stops stray charges and gives a final cost figure."
+      },
+      {
+       "type": "mc",
+       "q": "All deliverables are accepted. What should the PM do BEFORE releasing the team?",
+       "options": [
+        "Delete the project files",
+        "Hold the lessons learned session while the team is still available",
+        "Start the next project",
+        "Close the budget codes only"
+       ],
+       "answer": 1,
+       "explain": "Capture lessons learned while people still remember. Then release resources and archive."
+      },
+      {
+       "type": "mc",
+       "q": "After go-live, users report several minor bugs during the hypercare period. Who usually handles them?",
+       "options": [
+        "The help desk alone, from day one",
+        "The project team, until the handover to operations is complete",
+        "Nobody, since the project is closed",
+        "The vendor's sales team"
+       ],
+       "answer": 1,
+       "explain": "During hypercare the project team gives extra support before handing over to operations."
+      },
+      {
+       "type": "mc",
+       "q": "Six months after go-live, the sponsor wants to know whether the promised savings arrived. What is this check?",
+       "options": [
+        "A benefits realisation review",
+        "A sprint review",
+        "A risk audit",
+        "A kickoff"
+       ],
+       "answer": 0,
+       "explain": "Benefits are often measured after the project closes."
+      },
+      {
+       "type": "mc",
+       "q": "Final invoices are paid but the project cost code is still open. What is the risk?",
+       "options": [
+        "None",
+        "Other work can be charged to the project by mistake",
+        "The team gets paid twice",
+        "The charter expires"
+       ],
+       "answer": 1,
+       "explain": "Close financial codes so no stray costs land on a finished project."
       }
      ]
     }
@@ -3165,6 +3921,78 @@
         ]
        ],
        "explain": "Pick the tool that answers the question being asked."
+      },
+      {
+       "type": "mc",
+       "q": "A remote team keeps losing track of who is working on what. Which tool helps MOST?",
+       "options": [
+        "A shared Kanban board with owners on each card",
+        "A printed Gantt chart on the office wall",
+        "A monthly email",
+        "A fishbone diagram"
+       ],
+       "answer": 0,
+       "explain": "A shared board shows each item, its owner and its status in real time."
+      },
+      {
+       "type": "mc",
+       "q": "The PM needs to see the knock-on effect of a slipped task on the end date. Which tool does this BEST?",
+       "options": [
+        "Scheduling software with linked dependencies",
+        "A spreadsheet of task names",
+        "A chat channel",
+        "A RACI chart"
+       ],
+       "answer": 0,
+       "explain": "Linked tasks let the software recalculate dates and the critical path."
+      },
+      {
+       "type": "mc",
+       "q": "Executives want a one-page view of budget, schedule and top risks every week. What should the PM give them?",
+       "options": [
+        "The full issue log",
+        "A dashboard with RAG status",
+        "Every timesheet",
+        "The WBS dictionary"
+       ],
+       "answer": 1,
+       "explain": "Executives want the summary and decisions needed, not the detail."
+      },
+      {
+       "type": "mc",
+       "q": "A team stores the requirements in emails, chat messages and personal drives. What is the BEST fix?",
+       "options": [
+        "A central repository with version control and access control",
+        "Printing everything",
+        "Asking people to email less",
+        "Renaming the files"
+       ],
+       "answer": 0,
+       "explain": "One source of truth with version history stops people working from old copies."
+      },
+      {
+       "type": "mc",
+       "q": "Developers need to track bugs with priority, owner and status. Which tool fits?",
+       "options": [
+        "A ticketing system",
+        "A Gantt chart",
+        "A shared calendar",
+        "A mind map"
+       ],
+       "answer": 0,
+       "explain": "Ticketing systems give each item an ID, owner, priority and history."
+      },
+      {
+       "type": "mc",
+       "q": "A PM wants to collect ideas from 30 people in a remote workshop and group them. Which tool fits BEST?",
+       "options": [
+        "A digital whiteboard",
+        "A purchase order",
+        "A control chart",
+        "A burndown chart"
+       ],
+       "answer": 0,
+       "explain": "Digital whiteboards let a remote group add and cluster ideas together."
       }
      ]
     },
@@ -3496,6 +4324,90 @@
        "q": "A memorandum of understanding is normally a legally binding contract that can be enforced in court.",
        "answer": false,
        "explain": "An MOU usually shows shared intent only. A contract is what binds the parties."
+      },
+      {
+       "type": "mc",
+       "q": "A purchase is approved and the buyer sends the vendor a document listing items, quantities and prices. What is it?",
+       "options": [
+        "Purchase order",
+        "Invoice",
+        "RFP",
+        "SLA"
+       ],
+       "answer": 0,
+       "explain": "The PO is the buyer's commitment to buy."
+      },
+      {
+       "type": "mc",
+       "q": "The company signs one agreement with a cloud provider that covers liability, payment and confidentiality for all future projects. Which document is this?",
+       "options": [
+        "SOW",
+        "Master service agreement",
+        "Purchase order",
+        "Invoice"
+       ],
+       "answer": 1,
+       "explain": "An MSA is the umbrella agreement. Each new job then gets its own SOW."
+      },
+      {
+       "type": "mc",
+       "q": "Which document tracks every requirement through design, build and test so nothing is missed?",
+       "options": [
+        "Requirements traceability matrix",
+        "Communication plan",
+        "Issue log",
+        "Org chart"
+       ],
+       "answer": 0,
+       "explain": "Traceability links each requirement to its proof."
+      },
+      {
+       "type": "mc",
+       "q": "A vendor sends an invoice. What should the PM check before approving payment?",
+       "options": [
+        "That it matches the PO and what was actually received and accepted",
+        "Only that the total looks reasonable",
+        "That the logo is correct",
+        "Nothing, invoices are always right"
+       ],
+       "answer": 0,
+       "explain": "Matching invoice, PO and receipt prevents paying for undelivered work."
+      },
+      {
+       "type": "mc",
+       "q": "Where should the PM record that the team believes the client will supply test data by March, which isn't confirmed?",
+       "options": [
+        "Assumption log",
+        "Defect log",
+        "Change log",
+        "Lessons learned"
+       ],
+       "answer": 0,
+       "explain": "Unconfirmed beliefs go in the assumption log and get checked."
+      },
+      {
+       "type": "mc",
+       "q": "Testing finds that a deliverable doesn't meet a requirement. Where is this tracked?",
+       "options": [
+        "Defect log",
+        "Change log",
+        "Risk register",
+        "Stakeholder register"
+       ],
+       "answer": 0,
+       "explain": "A deliverable failing its requirement is a defect."
+      },
+      {
+       "type": "mc",
+       "q": "A new hardware build needs a list of every part and quantity to order. Which document?",
+       "options": [
+        "Bill of materials",
+        "Business case",
+        "RACI chart",
+        "Status report"
+       ],
+       "answer": 0,
+       "explain": "The BOM is the parts list."
       }
      ]
     },
@@ -3805,6 +4717,78 @@
         ]
        ],
        "explain": "Pick the chart by the question you need answered."
+      },
+      {
+       "type": "mc",
+       "q": "A team's velocity has fallen for three sprints in a row: 30, 24, then 18 points. What should the scrum master do FIRST?",
+       "options": [
+        "Explore the causes with the team in the retrospective",
+        "Demand 30 points next sprint",
+        "Cut the sprint length",
+        "Report the team to HR"
+       ],
+       "answer": 0,
+       "explain": "A falling trend needs investigating with the team: blockers, unclear stories or lost capacity."
+      },
+      {
+       "type": "mc",
+       "q": "Help desk tickets: password resets 120, printer 40, email 25, other 15. What percentage are password resets?",
+       "options": [
+        "40%",
+        "60%",
+        "75%",
+        "120%"
+       ],
+       "answer": 1,
+       "explain": "Total = 200. 120 / 200 = 60%. A Pareto chart would show this as the tallest bar."
+      },
+      {
+       "type": "mc",
+       "q": "The team keeps asking 'why?' about a failed backup and lists causes under people, process, tools and environment. Which tool are they using?",
+       "options": [
+        "Fishbone (Ishikawa) diagram",
+        "Histogram",
+        "Burnup chart",
+        "Run chart"
+       ],
+       "answer": 0,
+       "explain": "A fishbone diagram groups possible root causes by category."
+      },
+      {
+       "type": "mc",
+       "q": "A control chart shows one point above the upper control limit. What does this mean?",
+       "options": [
+        "The process is out of control and needs investigating",
+        "Nothing, one point doesn't matter",
+        "The process is improving",
+        "The limits are wrong"
+       ],
+       "answer": 0,
+       "explain": "Any point outside the control limits signals a special cause."
+      },
+      {
+       "type": "mc",
+       "q": "Stakeholders want to see work completed and whether total scope keeps growing. Which chart is BEST?",
+       "options": [
+        "Burnup chart",
+        "Burndown chart",
+        "Pie chart",
+        "Org chart"
+       ],
+       "answer": 0,
+       "explain": "A burnup shows completed work and a separate scope line, so scope growth is visible."
+      },
+      {
+       "type": "mc",
+       "q": "An option has a 70% chance of saving J$100K and a 30% chance of costing J$50K. What is its EMV?",
+       "options": [
+        "J$55K",
+        "J$70K",
+        "J$85K",
+        "J$50K"
+       ],
+       "answer": 0,
+       "explain": "(0.7 x 100K) + (0.3 x -50K) = 70K - 15K = 55K. A decision tree uses this."
       }
      ]
     }
@@ -4047,6 +5031,66 @@
        ],
        "answer": 0,
        "explain": "Long hardware lead times are a common cause of IT project delays."
+      },
+      {
+       "type": "mc",
+       "q": "A clinic system must be back within 2 hours of a failure and lose no more than 15 minutes of data. Which values are these?",
+       "options": [
+        "RTO 2 hours, RPO 15 minutes",
+        "RPO 2 hours, RTO 15 minutes",
+        "MTBF 2 hours, MTTR 15 minutes",
+        "SLA 2 hours, OLA 15 minutes"
+       ],
+       "answer": 0,
+       "explain": "RTO is how long you can be down. RPO is how much data you can lose."
+      },
+      {
+       "type": "mc",
+       "q": "A startup wants to deploy its web app without managing servers or operating systems. Which model fits BEST?",
+       "options": [
+        "IaaS",
+        "PaaS",
+        "On-premises",
+        "Colocation"
+       ],
+       "answer": 1,
+       "explain": "PaaS runs the platform so developers only deploy code."
+      },
+      {
+       "type": "mc",
+       "q": "The project must keep running if one server fails. Which design choice supports this?",
+       "options": [
+        "Redundant servers behind a load balancer",
+        "A bigger single server",
+        "A faster laptop for the PM",
+        "Weekly backups only"
+       ],
+       "answer": 0,
+       "explain": "Redundancy with load balancing removes a single point of failure."
+      },
+      {
+       "type": "mc",
+       "q": "Moving to the cloud changes the budget from buying servers to monthly fees. Which statement is TRUE?",
+       "options": [
+        "It moves spending from CapEx to OpEx",
+        "It moves spending from OpEx to CapEx",
+        "It removes all ongoing costs",
+        "It has no effect on cost"
+       ],
+       "answer": 0,
+       "explain": "Cloud is usually pay-as-you-go operating expense."
+      },
+      {
+       "type": "mc",
+       "q": "Storage arrays have a 12-week lead time and are needed in week 14. What should the PM do?",
+       "options": [
+        "Order in week 13",
+        "Order early and track the delivery as a dependency and risk",
+        "Wait for the build phase",
+        "Remove storage from scope"
+       ],
+       "answer": 1,
+       "explain": "Long lead times belong in the schedule early, with the order placed in time."
       }
      ]
     },
@@ -4268,6 +5312,54 @@
        ],
        "answer": 0,
        "explain": "Smoke tests are fast checks that the release basically works."
+      },
+      {
+       "type": "mc",
+       "q": "A release passes testing but a production deployment fails. What should already be in place?",
+       "options": [
+        "A rollback plan",
+        "A new charter",
+        "A lessons learned register",
+        "A bidders conference"
+       ],
+       "answer": 0,
+       "explain": "Every production change needs a tested way to undo it."
+      },
+      {
+       "type": "mc",
+       "q": "A routine, low-risk password policy update happens every month with a pre-approved procedure. What type of change is this?",
+       "options": [
+        "Standard change",
+        "Normal change",
+        "Emergency change",
+        "Major change"
+       ],
+       "answer": 0,
+       "explain": "Standard changes are pre-approved and routine."
+      },
+      {
+       "type": "mc",
+       "q": "The company wants to cut over to a new payroll system but can't risk a wrong pay run. Which approach is SAFEST?",
+       "options": [
+        "Big bang cutover",
+        "Parallel run of old and new systems",
+        "Skip testing",
+        "Pilot with no fallback"
+       ],
+       "answer": 1,
+       "explain": "Running both side by side lets results be compared before switching off the old system."
+      },
+      {
+       "type": "mc",
+       "q": "Testers want to try a fix without touching production. Where should they test?",
+       "options": [
+        "In production at night",
+        "In a test or staging environment",
+        "On the PM's laptop",
+        "Directly in the live database"
+       ],
+       "answer": 1,
+       "explain": "Changes go through dev, test and staging before production."
       }
      ]
     },
@@ -4496,6 +5588,66 @@
        "q": "Compliance requirements should be identified early in the project, since they can affect design, vendors, cost and schedule.",
        "answer": true,
        "explain": "Finding a compliance need late often means expensive rework."
+      },
+      {
+       "type": "mc",
+       "q": "A Jamaican company's app will store customers' TRNs and addresses. Which law MOST directly applies?",
+       "options": [
+        "HIPAA",
+        "The Jamaica Data Protection Act",
+        "SOX",
+        "PCI DSS"
+       ],
+       "answer": 1,
+       "explain": "The Data Protection Act, 2020 covers personal data about people in Jamaica."
+      },
+      {
+       "type": "mc",
+       "q": "A project will process EU citizens' personal data through a Jamaican call centre. Which regulation must the design consider?",
+       "options": [
+        "GDPR",
+        "SOX",
+        "CMMC",
+        "ITIL"
+       ],
+       "answer": 0,
+       "explain": "GDPR protects people in the EU wherever their data is processed."
+      },
+      {
+       "type": "mc",
+       "q": "A defence supplier must prove its cybersecurity maturity to win US Department of Defense work. Which framework applies?",
+       "options": [
+        "CMMC",
+        "PCI DSS",
+        "HIPAA",
+        "ITIL"
+       ],
+       "answer": 0,
+       "explain": "CMMC certifies cybersecurity maturity for defence contractors."
+      },
+      {
+       "type": "mc",
+       "q": "A project designs a new system and wants to follow a widely used US framework to identify, protect, detect, respond and recover. Which one?",
+       "options": [
+        "NIST Cybersecurity Framework",
+        "PMBOK",
+        "Scrum Guide",
+        "ISO 9001 only"
+       ],
+       "answer": 0,
+       "explain": "The NIST CSF is organised around those core functions."
+      },
+      {
+       "type": "mc",
+       "q": "A new public website must work with screen readers for blind users. Which standard should the project follow?",
+       "options": [
+        "WCAG accessibility guidelines",
+        "PCI DSS",
+        "SOX",
+        "CMMC"
+       ],
+       "answer": 0,
+       "explain": "WCAG sets accessibility standards."
       }
      ]
     },
@@ -4689,6 +5841,54 @@
         ]
        ],
        "explain": "Every security control supports one or more of these three goals."
+      },
+      {
+       "type": "mc",
+       "q": "A contractor needs access to one reporting server for two weeks. What is BEST?",
+       "options": [
+        "Domain admin rights",
+        "Only the access needed, set to expire after two weeks",
+        "The PM's password",
+        "A shared admin account"
+       ],
+       "answer": 1,
+       "explain": "Least privilege with time limits reduces risk."
+      },
+      {
+       "type": "mc",
+       "q": "Testers ask for a copy of the live patient database. What should the PM require?",
+       "options": [
+        "Mask or anonymise the data first",
+        "Copy it as is",
+        "Email it to them",
+        "Put it on a USB drive"
+       ],
+       "answer": 0,
+       "explain": "Test environments shouldn't hold real personal data."
+      },
+      {
+       "type": "mc",
+       "q": "A team member clicked a phishing link and entered her password. What should happen FIRST?",
+       "options": [
+        "Follow the incident response plan and reset her credentials",
+        "Wait to see if anything happens",
+        "Delete her account permanently",
+        "Mention it at the next retrospective"
+       ],
+       "answer": 0,
+       "explain": "Report and contain quickly through the incident response process."
+      },
+      {
+       "type": "mc",
+       "q": "Old drives from a hardware refresh held customer data. What should happen to them?",
+       "options": [
+        "Secure wipe or physical destruction, with a certificate",
+        "Sell them on",
+        "Throw them away",
+        "Give them to staff"
+       ],
+       "answer": 0,
+       "explain": "Sanitise or destroy media and keep proof of destruction."
       }
      ]
     }

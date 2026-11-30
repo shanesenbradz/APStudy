@@ -1,7 +1,7 @@
 {
  "title": "Linux+ Study Lab",
- "subtitle": "CompTIA Linux+ XK0-006 practice bank (322 questions)",
- "version": 1,
+ "subtitle": "CompTIA Linux+ XK0-006 practice bank (422 questions)",
+ "version": 2,
  "note": "Original practice questions plus reviewed and corrected community items. Not affiliated with CompTIA. Check the official XK0-006 objectives before you book.",
  "modules": [
   {
@@ -194,6 +194,54 @@
        ],
        "answer": 0,
        "explain": "dracut builds the initramfs on RHEL-family systems. Debian-family systems use update-initramfs."
+      },
+      {
+       "type": "mc",
+       "q": "A new kernel module for a RAID card must load at every boot. Where is the BEST place to configure this on a systemd system?",
+       "options": [
+        "A .conf file in /etc/modules-load.d/",
+        "Run insmod in ~/.bashrc",
+        "Add it to /etc/fstab",
+        "Put it in /tmp/modules"
+       ],
+       "answer": 0,
+       "explain": "systemd-modules-load reads /etc/modules-load.d/ at boot. insmod in a user profile only runs at login."
+      },
+      {
+       "type": "mc",
+       "q": "After a kernel update the server won't boot, but the older kernel still works. What is the quickest way to get it running?",
+       "options": [
+        "Pick the older kernel from the GRUB menu",
+        "Reinstall the OS",
+        "Run fsck on /boot",
+        "Delete /etc/passwd"
+       ],
+       "answer": 0,
+       "explain": "GRUB keeps older kernels. Boot one, then fix or remove the broken kernel."
+      },
+      {
+       "type": "mc",
+       "q": "An admin changes a kernel parameter with sysctl -w but it's gone after reboot. How should it be made persistent?",
+       "options": [
+        "Add it to a file in /etc/sysctl.d/ and run sysctl --system",
+        "Run sysctl -w again in cron every minute",
+        "Edit /proc directly after each boot",
+        "Add it to /etc/hosts"
+       ],
+       "answer": 0,
+       "explain": "Settings in /etc/sysctl.d/ load at boot."
+      },
+      {
+       "type": "mc",
+       "q": "An admin edits /etc/default/grub to add a kernel option. What must she do NEXT for it to take effect?",
+       "options": [
+        "Regenerate the GRUB config with grub2-mkconfig (or update-grub)",
+        "Nothing, it applies on save",
+        "Run modprobe grub",
+        "Restart sshd"
+       ],
+       "answer": 0,
+       "explain": "The defaults file is read only when the real grub.cfg is rebuilt."
       }
      ],
      "cards": [
@@ -466,6 +514,78 @@
        "q": "A hard link can point to a file on a different filesystem.",
        "answer": false,
        "explain": "A hard link is another name for the same inode, and inode numbers only mean something within one filesystem. Use a symbolic link across filesystems."
+      },
+      {
+       "type": "mc",
+       "q": "/var is on an LVM logical volume and nearly full. The volume group has 20 GB free. Which command grows the LV and its filesystem together?",
+       "options": [
+        "lvextend -r -L +10G /dev/vg0/var",
+        "pvcreate /dev/vg0/var",
+        "mkfs.xfs /dev/vg0/var",
+        "vgreduce vg0"
+       ],
+       "answer": 0,
+       "explain": "lvextend -r resizes the filesystem as well as the LV."
+      },
+      {
+       "type": "mc",
+       "q": "An XFS filesystem must be made bigger after its LV was extended. Which command grows it?",
+       "options": [
+        "xfs_growfs /mountpoint",
+        "resize2fs /dev/vg0/data",
+        "xfs_repair -L",
+        "tune2fs -l"
+       ],
+       "answer": 0,
+       "explain": "XFS grows with xfs_growfs on the mount point. resize2fs is for ext4. XFS can't be shrunk."
+      },
+      {
+       "type": "mc",
+       "q": "A new disk is added and the server must not fail to boot if the disk is missing later. Which fstab option helps?",
+       "options": [
+        "nofail",
+        "noexec",
+        "defaults only",
+        "ro"
+       ],
+       "answer": 0,
+       "explain": "nofail lets boot continue if the device is absent."
+      },
+      {
+       "type": "mc",
+       "q": "A new data disk needs a persistent fstab entry that won't break if device names change from sdb to sdc. What should be used?",
+       "options": [
+        "The filesystem UUID from blkid",
+        "/dev/sdb",
+        "The disk's size",
+        "The partition label sdb1"
+       ],
+       "answer": 0,
+       "explain": "UUIDs stay the same even if device order changes."
+      },
+      {
+       "type": "mc",
+       "q": "A sensitive volume must be encrypted at rest on a Linux server. Which tool sets this up?",
+       "options": [
+        "cryptsetup with LUKS2",
+        "chmod 600",
+        "gzip",
+        "rsync"
+       ],
+       "answer": 0,
+       "explain": "LUKS2 is the standard Linux disk encryption format."
+      },
+      {
+       "type": "mc",
+       "q": "A team wants to move all data off an old physical disk in a volume group without downtime before removing it. Which command moves the extents?",
+       "options": [
+        "pvmove /dev/sdb",
+        "lvremove",
+        "mkswap",
+        "fdisk -l"
+       ],
+       "answer": 0,
+       "explain": "pvmove moves extents to other PVs in the group while online."
       }
      ],
      "cards": [
@@ -683,6 +803,54 @@
        ],
        "answer": 0,
        "explain": "ip neigh replaces the older arp command and shows learned MAC addresses."
+      },
+      {
+       "type": "mc",
+       "q": "An Ubuntu server's network is defined in YAML files under /etc/netplan/. After editing one, which command applies it safely with automatic rollback if connectivity breaks?",
+       "options": [
+        "netplan try",
+        "ifup eth0",
+        "systemctl restart cron",
+        "ip link delete eth0"
+       ],
+       "answer": 0,
+       "explain": "netplan try applies the change and rolls back if you don't confirm."
+      },
+      {
+       "type": "mc",
+       "q": "On a RHEL server, an admin wants to give eth0 a static IP that survives reboot. Which tool is the right choice?",
+       "options": [
+        "nmcli connection modify",
+        "ip addr add only",
+        "ifconfig only",
+        "ping"
+       ],
+       "answer": 0,
+       "explain": "ip addr add is runtime only. nmcli saves the NetworkManager profile."
+      },
+      {
+       "type": "mc",
+       "q": "A server has two NICs that must act as one link for redundancy, so traffic keeps flowing if one fails. What should be configured?",
+       "options": [
+        "A bond (or team) interface",
+        "A bridge to a VM only",
+        "A static ARP entry",
+        "A second default gateway on the same NIC"
+       ],
+       "answer": 0,
+       "explain": "Bonding combines NICs for failover or throughput."
+      },
+      {
+       "type": "mc",
+       "q": "Two servers need a fast, modern, encrypted point-to-point tunnel with simple key-based config. Which tool fits?",
+       "options": [
+        "WireGuard",
+        "Telnet",
+        "FTP",
+        "rsh"
+       ],
+       "answer": 0,
+       "explain": "WireGuard is a lightweight VPN using public keys."
       }
      ],
      "cards": [
@@ -901,6 +1069,54 @@
        "q": "A symbolic link keeps working after the file it points to is deleted.",
        "answer": false,
        "explain": "A symbolic link stores a path. When the target is deleted, the link is left broken."
+      },
+      {
+       "type": "mc",
+       "q": "An admin needs to copy a website directory to a backup server, sending only changed files and keeping permissions. Which command fits BEST?",
+       "options": [
+        "rsync -a /var/www/ backup:/srv/www/",
+        "cp -r /var/www backup",
+        "mv /var/www backup",
+        "dd if=/var/www"
+       ],
+       "answer": 0,
+       "explain": "rsync -a preserves attributes and only sends differences."
+      },
+      {
+       "type": "mc",
+       "q": "A log directory has thousands of files. The admin wants to delete files older than 30 days. Which command?",
+       "options": [
+        "find /var/log/app -type f -mtime +30 -delete",
+        "rm -rf /var/log",
+        "ls -lt | head",
+        "grep -r 30 /var/log"
+       ],
+       "answer": 0,
+       "explain": "find with -mtime +30 matches files modified more than 30 days ago."
+      },
+      {
+       "type": "mc",
+       "q": "An admin needs a compressed archive of /etc for a change ticket. Which command creates it?",
+       "options": [
+        "tar -czf etc-backup.tar.gz /etc",
+        "tar -xzf /etc",
+        "gzip -d /etc",
+        "zip -d /etc"
+       ],
+       "answer": 0,
+       "explain": "-c creates, -z gzips, -f names the file. -x extracts."
+      },
+      {
+       "type": "mc",
+       "q": "A symbolic link to /data/reports breaks after the folder is moved. A hard link to a file in the same folder still works. Why?",
+       "options": [
+        "Symlinks point to a path, hard links point to the inode",
+        "Hard links are always broken",
+        "Symlinks copy the data",
+        "Hard links work across filesystems only"
+       ],
+       "answer": 0,
+       "explain": "A symlink stores a path. A hard link is another name for the same inode."
       }
      ],
      "cards": [
@@ -1061,6 +1277,42 @@
        ],
        "answer": 0,
        "explain": "rpm -Va verifies size, checksum, permissions and owner of every installed file and reports changes."
+      },
+      {
+       "type": "mc",
+       "q": "A RHEL admin needs to find which package provides /usr/bin/dig. Which command?",
+       "options": [
+        "dnf provides /usr/bin/dig",
+        "rpm -e dig",
+        "apt purge dig",
+        "dnf remove bind"
+       ],
+       "answer": 0,
+       "explain": "dnf provides (or whatprovides) searches package file lists."
+      },
+      {
+       "type": "mc",
+       "q": "On Ubuntu, apt update finished but nothing was upgraded. What did apt update do?",
+       "options": [
+        "Refreshed the package index from the repositories",
+        "Installed all upgrades",
+        "Removed unused packages",
+        "Rebuilt the kernel"
+       ],
+       "answer": 0,
+       "explain": "apt update refreshes metadata. apt upgrade installs newer versions."
+      },
+      {
+       "type": "mc",
+       "q": "A developer needs a Python package for one project without touching the system Python. What is BEST?",
+       "options": [
+        "Create a virtual environment with python3 -m venv and pip install inside it",
+        "sudo pip install globally",
+        "Copy files into /usr/lib",
+        "Edit the OS package manager database"
+       ],
+       "answer": 0,
+       "explain": "A venv isolates project dependencies."
       }
      ],
      "cards": [
@@ -1200,6 +1452,30 @@
        ],
        "answer": 0,
        "explain": "virt-manager is the libvirt GUI. VirtualBox and vSphere are separate products."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants new cloud VMs to set their hostname, users and SSH keys automatically at first boot. Which tool is used?",
+       "options": [
+        "cloud-init",
+        "cron",
+        "logrotate",
+        "fsck"
+       ],
+       "answer": 0,
+       "explain": "cloud-init configures instances on first boot from user data."
+      },
+      {
+       "type": "mc",
+       "q": "A KVM host's VM list is needed from the command line. Which command shows it?",
+       "options": [
+        "virsh list --all",
+        "docker ps",
+        "lsmod",
+        "systemctl list-timers"
+       ],
+       "answer": 0,
+       "explain": "virsh manages libvirt VMs."
       }
      ],
      "cards": [
@@ -1406,6 +1682,66 @@
        ],
        "answer": 0,
        "explain": "OnCalendar uses the year-month-day hour:minute:second format. The cron-style line is not valid in a timer."
+      },
+      {
+       "type": "mc",
+       "q": "An admin creates a new unit file for an app. systemctl start says the unit is not found. What step was MOST likely missed?",
+       "options": [
+        "systemctl daemon-reload",
+        "systemctl mask",
+        "journalctl --vacuum",
+        "chmod 777 on the unit"
+       ],
+       "answer": 0,
+       "explain": "systemd must reload to see new or changed unit files."
+      },
+      {
+       "type": "mc",
+       "q": "A service starts manually but doesn't start after reboot. What should be run?",
+       "options": [
+        "systemctl enable app.service",
+        "systemctl restart app.service",
+        "systemctl status app.service",
+        "systemctl daemon-reexec"
+       ],
+       "answer": 0,
+       "explain": "enable creates the links that start it at boot."
+      },
+      {
+       "type": "mc",
+       "q": "A job must run every day at 02:30 and catch up if the server was off at that time. Which is BEST?",
+       "options": [
+        "A systemd timer with Persistent=true",
+        "A cron entry",
+        "at 02:30",
+        "A loop in .bashrc"
+       ],
+       "answer": 0,
+       "explain": "Persistent timers run missed jobs after boot. Plain cron doesn't."
+      },
+      {
+       "type": "mc",
+       "q": "A web service keeps crashing. The admin wants systemd to restart it automatically. Which unit setting?",
+       "options": [
+        "Restart=on-failure",
+        "Type=oneshot",
+        "WantedBy=multi-user.target",
+        "After=network.target"
+       ],
+       "answer": 0,
+       "explain": "Restart= tells systemd to restart the service when it fails."
+      },
+      {
+       "type": "mc",
+       "q": "An admin must stop a service from being started by anything, even as a dependency. Which command?",
+       "options": [
+        "systemctl mask app.service",
+        "systemctl disable app.service",
+        "systemctl stop app.service",
+        "systemctl reload app.service"
+       ],
+       "answer": 0,
+       "explain": "mask links the unit to /dev/null so nothing can start it."
       }
      ],
      "cards": [
@@ -1646,6 +1982,54 @@
        ],
        "answer": 0,
        "explain": "w shows logged-in users and their current command. last shows login history."
+      },
+      {
+       "type": "mc",
+       "q": "A new developer must be added to the existing 'web' group without removing her other groups. Which command?",
+       "options": [
+        "usermod -aG web dana",
+        "usermod -G web dana",
+        "groupdel web",
+        "useradd -g web dana"
+       ],
+       "answer": 0,
+       "explain": "-a appends. -G without -a replaces all supplementary groups."
+      },
+      {
+       "type": "mc",
+       "q": "A user must change her password at next login. Which command forces this?",
+       "options": [
+        "chage -d 0 user (or passwd -e user)",
+        "usermod -L user",
+        "userdel user",
+        "chmod 000 /etc/shadow"
+       ],
+       "answer": 0,
+       "explain": "Setting the last change date to 0 expires the password immediately."
+      },
+      {
+       "type": "mc",
+       "q": "After several wrong passwords a user is locked out on RHEL 9. Which tool shows and resets the failure count?",
+       "options": [
+        "faillock",
+        "pam_tally2",
+        "last",
+        "w"
+       ],
+       "answer": 0,
+       "explain": "Current RHEL uses pam_faillock. pam_tally2 is the old module."
+      },
+      {
+       "type": "mc",
+       "q": "A service account should run a daemon but never log in interactively. What should its shell be?",
+       "options": [
+        "/sbin/nologin",
+        "/bin/bash",
+        "/bin/zsh",
+        "/etc/passwd"
+       ],
+       "answer": 0,
+       "explain": "nologin blocks interactive logins."
       }
      ],
      "cards": [
@@ -1835,6 +2219,54 @@
        ],
        "answer": 0,
        "explain": "pkill (or killall httpd) signals by name. kill needs a PID and killall -l only lists signal names."
+      },
+      {
+       "type": "mc",
+       "q": "A runaway backup job is slowing the server but must keep running. Which command lowers its priority?",
+       "options": [
+        "renice +10 -p 4321",
+        "kill -9 4321",
+        "nice -n -20 4321",
+        "bg 4321"
+       ],
+       "answer": 0,
+       "explain": "A higher nice value means lower priority. Negative values need root and raise priority."
+      },
+      {
+       "type": "mc",
+       "q": "A process ignores kill 4321. What should the admin try NEXT?",
+       "options": [
+        "kill -9 4321 (SIGKILL)",
+        "kill -1 4321",
+        "reboot immediately",
+        "renice -20 4321"
+       ],
+       "answer": 0,
+       "explain": "SIGTERM (15) can be caught. SIGKILL (9) can't, but gives no chance to clean up."
+      },
+      {
+       "type": "mc",
+       "q": "An admin started a long job in an SSH session and must log out without stopping it. What is BEST?",
+       "options": [
+        "Run it under tmux or screen, or with nohup",
+        "Close the terminal",
+        "Press Ctrl+C",
+        "Run it with sudo"
+       ],
+       "answer": 0,
+       "explain": "tmux/screen or nohup keep the process alive after logout."
+      },
+      {
+       "type": "mc",
+       "q": "Which command shows processes in a tree so the admin can see what started a suspicious process?",
+       "options": [
+        "pstree -p or ps -ef --forest",
+        "lsblk",
+        "df -h",
+        "uptime"
+       ],
+       "answer": 0,
+       "explain": "A process tree shows parent and child relationships."
       }
      ],
      "cards": [
@@ -2017,6 +2449,42 @@
        ],
        "answer": 0,
        "explain": "chronyc tracking shows the selected source, the offset and the frequency error."
+      },
+      {
+       "type": "mc",
+       "q": "An admin needs to see errors from the nginx service since the last boot. Which command?",
+       "options": [
+        "journalctl -u nginx -b -p err",
+        "tail /etc/nginx",
+        "cat /var/log/secure",
+        "dmesg -c"
+       ],
+       "answer": 0,
+       "explain": "-u filters by unit, -b by boot, -p by priority."
+      },
+      {
+       "type": "mc",
+       "q": "Logs show times an hour off from other servers. Which command checks time sync status?",
+       "options": [
+        "timedatectl or chronyc tracking",
+        "date -s",
+        "hwclock --systohc only",
+        "uptime"
+       ],
+       "answer": 0,
+       "explain": "timedatectl and chronyc show NTP sync."
+      },
+      {
+       "type": "mc",
+       "q": "journald logs disappear after every reboot. What setting fixes this?",
+       "options": [
+        "Set Storage=persistent in journald.conf (or create /var/log/journal)",
+        "Delete /var/log",
+        "Disable rsyslog",
+        "Run journalctl --vacuum-size=0"
+       ],
+       "answer": 0,
+       "explain": "Persistent storage keeps the journal across reboots."
       }
      ],
      "cards": [
@@ -2247,6 +2715,54 @@
        ],
        "answer": 0,
        "explain": "push uploads to a registry. pull downloads and save writes a local tar file."
+      },
+      {
+       "type": "mc",
+       "q": "A container's database data is lost every time the container is recreated. What should the admin use?",
+       "options": [
+        "A persistent volume mounted into the container",
+        "A bigger image",
+        "A new tag",
+        "docker kill -9"
+       ],
+       "answer": 0,
+       "explain": "Container layers are temporary. Volumes keep data."
+      },
+      {
+       "type": "mc",
+       "q": "A container image built last year is still deployed. A scan finds critical CVEs in its base layer. What is the BEST fix?",
+       "options": [
+        "Rebuild the image from an updated base image and redeploy",
+        "Restart the container",
+        "Run apt upgrade inside the running container only",
+        "Delete the scan report"
+       ],
+       "answer": 0,
+       "explain": "Containers are immutable. Rebuild from a patched base so the fix persists."
+      },
+      {
+       "type": "mc",
+       "q": "A web container runs, but the app isn't reachable from the host on port 8080. The container listens on 80. What is missing?",
+       "options": [
+        "A port mapping such as -p 8080:80",
+        "A volume mount",
+        "An environment variable",
+        "A larger memory limit"
+       ],
+       "answer": 0,
+       "explain": "Publish the container port to the host."
+      },
+      {
+       "type": "mc",
+       "q": "A web container can't reach a database container by name on the same host. What should the admin check?",
+       "options": [
+        "That both are on the same user-defined container network",
+        "The host's swap",
+        "The kernel version",
+        "The image tag"
+       ],
+       "answer": 0,
+       "explain": "Container name resolution works on shared user-defined networks."
       }
      ],
      "cards": [
@@ -2458,6 +2974,54 @@
        ],
        "answer": 0,
        "explain": "x lets you cd into the directory and use paths through it. r lists names and w creates or deletes entries."
+      },
+      {
+       "type": "mc",
+       "q": "A shared directory must let group members create files, but users should only delete their own files. Which permission is needed?",
+       "options": [
+        "The sticky bit (chmod +t)",
+        "SUID",
+        "chmod 777 only",
+        "chattr -i"
+       ],
+       "answer": 0,
+       "explain": "The sticky bit limits deletion to the file owner, like /tmp."
+      },
+      {
+       "type": "mc",
+       "q": "New files in /srv/project must belong to the 'devs' group automatically. Which bit should be set on the directory?",
+       "options": [
+        "SGID (chmod g+s)",
+        "SUID",
+        "Sticky bit",
+        "Execute only"
+       ],
+       "answer": 0,
+       "explain": "SGID on a directory makes new files inherit its group."
+      },
+      {
+       "type": "mc",
+       "q": "One extra user, not in the group, needs read access to a single file. What is BEST?",
+       "options": [
+        "setfacl -m u:alex:r file",
+        "chmod 777 file",
+        "Add alex to root",
+        "chown alex file"
+       ],
+       "answer": 0,
+       "explain": "ACLs grant access to individual users without changing the owner or group."
+      },
+      {
+       "type": "mc",
+       "q": "A script is set with chmod 4755 and owned by root. What risk does this create?",
+       "options": [
+        "It runs with root privileges for any user (SUID)",
+        "No one can run it",
+        "It deletes itself",
+        "It can only be read"
+       ],
+       "answer": 0,
+       "explain": "SUID root scripts are a common privilege escalation path."
       }
      ],
      "cards": [
@@ -2688,6 +3252,54 @@
        ],
        "answer": 0,
        "explain": "lastb reads /var/log/btmp, which records bad logins. last reads successful ones."
+      },
+      {
+       "type": "mc",
+       "q": "SSH key login fails and the logs say 'bad ownership or modes'. The home directory and ~/.ssh are world-writable. What is the fix?",
+       "options": [
+        "chmod 700 ~/.ssh and 600 ~/.ssh/authorized_keys",
+        "chmod 777 ~/.ssh",
+        "Delete the key",
+        "Restart cron"
+       ],
+       "answer": 0,
+       "explain": "sshd refuses keys if permissions are too open."
+      },
+      {
+       "type": "mc",
+       "q": "A security policy says nobody may log in over SSH as root. Which setting?",
+       "options": [
+        "PermitRootLogin no in sshd_config",
+        "PasswordAuthentication yes",
+        "Port 23",
+        "AllowUsers root"
+       ],
+       "answer": 0,
+       "explain": "Disable direct root logins and use sudo."
+      },
+      {
+       "type": "mc",
+       "q": "A junior admin needs to restart only the httpd service with sudo. What is the BEST way to grant this?",
+       "options": [
+        "A sudoers rule for that one command, edited with visudo",
+        "Add him to the wheel group",
+        "Give him the root password",
+        "chmod u+s /usr/bin/systemctl"
+       ],
+       "answer": 0,
+       "explain": "Least privilege: allow only the command needed."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants to stop password guessing on SSH after key auth is set up. Which change is BEST?",
+       "options": [
+        "PasswordAuthentication no",
+        "Port 2222 only",
+        "MaxAuthTries 100",
+        "PermitEmptyPasswords yes"
+       ],
+       "answer": 0,
+       "explain": "Turning off passwords removes the guessing target."
       }
      ],
      "cards": [
@@ -2849,6 +3461,42 @@
         "Retest the service in enforcing mode"
        ],
        "explain": "Find the actual denial, understand it, fix the label, boolean or port, then test with SELinux still enforcing."
+      },
+      {
+       "type": "mc",
+       "q": "A web app can't read files moved into /var/www/html from a home directory. Permissions look fine and SELinux is enforcing. What is the BEST fix?",
+       "options": [
+        "restorecon -Rv /var/www/html",
+        "setenforce 0 permanently",
+        "chmod 777 the files",
+        "Disable the firewall"
+       ],
+       "answer": 0,
+       "explain": "Moved files keep their old SELinux context. restorecon resets it."
+      },
+      {
+       "type": "mc",
+       "q": "Apache must connect to a remote database but SELinux blocks it. Which command allows it and keeps it after reboot?",
+       "options": [
+        "setsebool -P httpd_can_network_connect_db on",
+        "setsebool httpd_can_network_connect_db on",
+        "chcon -t bin_t",
+        "getenforce"
+       ],
+       "answer": 0,
+       "explain": "-P makes the boolean change persistent."
+      },
+      {
+       "type": "mc",
+       "q": "An admin needs to see why SELinux denied an action. Where should she look FIRST?",
+       "options": [
+        "The audit log (ausearch -m avc or sealert)",
+        "/etc/hosts",
+        "dmesg only",
+        "/var/log/cron"
+       ],
+       "answer": 0,
+       "explain": "AVC denials are recorded in the audit log."
       }
      ],
      "cards": [
@@ -3024,6 +3672,54 @@
        ],
        "answer": 0,
        "explain": "--change-interface assigns the interface to the zone. Add --permanent so it survives reloads."
+      },
+      {
+       "type": "mc",
+       "q": "An admin runs firewall-cmd --add-service=https and it works, but after reboot HTTPS is blocked. What was missed?",
+       "options": [
+        "--permanent, then --reload",
+        "--zone=trusted",
+        "Restarting sshd",
+        "Disabling SELinux"
+       ],
+       "answer": 0,
+       "explain": "Without --permanent the rule only lives in the runtime config."
+      },
+      {
+       "type": "mc",
+       "q": "A server should accept SSH only from 10.0.5.0/24. Which firewalld approach is BEST?",
+       "options": [
+        "A rich rule allowing ssh from that source, or a zone bound to that source",
+        "Open SSH to everyone",
+        "Stop firewalld",
+        "Block port 80"
+       ],
+       "answer": 0,
+       "explain": "Restrict by source address."
+      },
+      {
+       "type": "mc",
+       "q": "A new zone is created and the server's internal NIC must belong to it. Which command binds the interface?",
+       "options": [
+        "firewall-cmd --zone=internal --change-interface=eth1 --permanent",
+        "ip link set eth1 down",
+        "ufw deny eth1",
+        "iptables -F"
+       ],
+       "answer": 0,
+       "explain": "Binding the interface to the zone applies that zone's rules."
+      },
+      {
+       "type": "mc",
+       "q": "On an Ubuntu server, an admin wants a simple command to allow port 443. Which tool?",
+       "options": [
+        "ufw allow 443/tcp",
+        "firewall-cmd --add-port=443/tcp",
+        "iptables -F",
+        "setsebool 443"
+       ],
+       "answer": 0,
+       "explain": "UFW is the common Ubuntu front end."
       }
      ],
      "cards": [
@@ -3206,6 +3902,42 @@
        ],
        "answer": 0,
        "explain": "AES is symmetric. RSA, Ed25519 and ECDSA use public and private key pairs."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants to detect unauthorised changes to system binaries. Which tool fits?",
+       "options": [
+        "AIDE (file integrity checking)",
+        "top",
+        "rsync",
+        "lsof"
+       ],
+       "answer": 0,
+       "explain": "AIDE compares files against a known-good database."
+      },
+      {
+       "type": "mc",
+       "q": "A company must check servers against a CIS benchmark automatically. Which tool fits?",
+       "options": [
+        "OpenSCAP",
+        "htop",
+        "nmap only",
+        "tar"
+       ],
+       "answer": 0,
+       "explain": "OpenSCAP scans systems against security profiles."
+      },
+      {
+       "type": "mc",
+       "q": "An admin needs to confirm a downloaded ISO matches the vendor's checksum. Which command?",
+       "options": [
+        "sha256sum file.iso",
+        "md5sum --encrypt",
+        "gpg --delete-key",
+        "chmod 600 file.iso"
+       ],
+       "answer": 0,
+       "explain": "Compare the SHA-256 hash with the published value."
       }
      ],
      "cards": [
@@ -3499,6 +4231,66 @@
         ]
        ],
        "explain": "Quote \"$@\" when passing arguments on, so names with spaces stay whole."
+      },
+      {
+       "type": "mc",
+       "q": "A script should stop if any command fails, instead of carrying on. Which line near the top does this?",
+       "options": [
+        "set -e",
+        "set -x",
+        "exit 0",
+        "#!/bin/sh -n"
+       ],
+       "answer": 0,
+       "explain": "set -e exits on the first failing command. set -x prints each command for debugging."
+      },
+      {
+       "type": "mc",
+       "q": "A script must run a backup only if the mount point exists. Which test is correct?",
+       "options": [
+        "if [ -d /mnt/backup ]; then",
+        "if [ -f /mnt/backup ]; then",
+        "if [ -z /mnt/backup ]; then",
+        "if [ -x ]; then"
+       ],
+       "answer": 0,
+       "explain": "-d tests for a directory. -f tests for a regular file."
+      },
+      {
+       "type": "mc",
+       "q": "After running a command in a script, how does the script check whether it succeeded?",
+       "options": [
+        "Check $? for 0",
+        "Check $1",
+        "Check $$",
+        "Check $#"
+       ],
+       "answer": 0,
+       "explain": "$? holds the last exit status. 0 means success."
+      },
+      {
+       "type": "mc",
+       "q": "A script must loop through every .log file in /var/log/app. Which is correct?",
+       "options": [
+        "for f in /var/log/app/*.log; do ...; done",
+        "while /var/log/app; do",
+        "case *.log in",
+        "until ls; do"
+       ],
+       "answer": 0,
+       "explain": "A for loop over a glob handles each file."
+      },
+      {
+       "type": "mc",
+       "q": "A script needs today's date in a variable for a filename. Which line is correct?",
+       "options": [
+        "today=$(date +%F)",
+        "today = date",
+        "today=$date",
+        "$today=(date)"
+       ],
+       "answer": 0,
+       "explain": "Command substitution with $( ) and no spaces around =."
       }
      ],
      "cards": [
@@ -3668,6 +4460,42 @@
         ]
        ],
        "explain": "Pipe them together, for example sort then uniq -c, to count occurrences."
+      },
+      {
+       "type": "mc",
+       "q": "A CSV log uses commas. The admin wants the total of the third column. Which tool does this in one line?",
+       "options": [
+        "awk -F, '{s+=$3} END {print s}' file.csv",
+        "cut -d, -f3 file.csv | head",
+        "grep 3 file.csv",
+        "wc -c file.csv"
+       ],
+       "answer": 0,
+       "explain": "awk can split fields and keep a running sum."
+      },
+      {
+       "type": "mc",
+       "q": "The admin needs to count failed SSH logins per IP from a log. Which pipeline fits?",
+       "options": [
+        "grep 'Failed password' log | awk '{print $(NF-3)}' | sort | uniq -c | sort -nr",
+        "cat log | wc",
+        "ls log | sort",
+        "tail log | head"
+       ],
+       "answer": 0,
+       "explain": "Filter, extract the IP, then sort and count."
+      },
+      {
+       "type": "mc",
+       "q": "A config file has 'Port 22' on many servers and must become 'Port 2222' in place. Which command?",
+       "options": [
+        "sed -i 's/^Port 22$/Port 2222/' /etc/ssh/sshd_config",
+        "grep -v Port",
+        "awk -i",
+        "tr 22 2222"
+       ],
+       "answer": 0,
+       "explain": "sed -i edits the file in place."
       }
      ],
      "cards": [
@@ -3874,6 +4702,54 @@
        ],
        "answer": 0,
        "explain": "cloud-init reads user-data from the cloud platform to set users, keys, packages and scripts at first boot."
+      },
+      {
+       "type": "mc",
+       "q": "Running the same Ansible playbook twice makes no changes the second time. What property is this?",
+       "options": [
+        "Idempotence",
+        "Immutability",
+        "Elasticity",
+        "Redundancy"
+       ],
+       "answer": 0,
+       "explain": "Idempotent tasks only change what isn't already in the desired state."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants to see what a playbook would change without changing anything. Which option?",
+       "options": [
+        "--check (dry run)",
+        "--force",
+        "--become-user root",
+        "--forks 0"
+       ],
+       "answer": 0,
+       "explain": "Check mode predicts changes without making them."
+      },
+      {
+       "type": "mc",
+       "q": "Ansible needs to know which servers are web servers and which are database servers. Where is this defined?",
+       "options": [
+        "The inventory file",
+        "The playbook's handlers",
+        "/etc/hosts only",
+        "The SSH known_hosts"
+       ],
+       "answer": 0,
+       "explain": "Inventory groups hosts."
+      },
+      {
+       "type": "mc",
+       "q": "A team wants to define cloud networks and VMs in declarative code with an open-source Terraform fork. Which tool?",
+       "options": [
+        "OpenTofu",
+        "rsyslog",
+        "cron",
+        "AppArmor"
+       ],
+       "answer": 0,
+       "explain": "OpenTofu is an open-source infrastructure as code tool compatible with Terraform."
       }
      ],
      "cards": [
@@ -4021,6 +4897,42 @@
        ],
        "answer": 0,
        "explain": "git status shows the working tree state. git log shows commit history."
+      },
+      {
+       "type": "mc",
+       "q": "A developer has uncommitted changes and must switch branches to fix a bug quickly. What should he do?",
+       "options": [
+        "git stash, switch branches, then git stash pop later",
+        "git reset --hard",
+        "Delete the repo",
+        "git push --force"
+       ],
+       "answer": 0,
+       "explain": "Stash saves work in progress without committing."
+      },
+      {
+       "type": "mc",
+       "q": "A developer wants the latest commits from the remote without merging them into his branch yet. Which command?",
+       "options": [
+        "git fetch",
+        "git pull",
+        "git merge",
+        "git rebase -i"
+       ],
+       "answer": 0,
+       "explain": "fetch downloads. pull fetches and merges."
+      },
+      {
+       "type": "mc",
+       "q": "A team stores its infrastructure config in Git and a tool automatically applies whatever is merged to main. What is this practice called?",
+       "options": [
+        "GitOps",
+        "Shadow IT",
+        "Fast tracking",
+        "Waterfall"
+       ],
+       "answer": 0,
+       "explain": "In GitOps, Git is the source of truth and changes deploy from it."
       }
      ],
      "cards": [
@@ -4143,6 +5055,30 @@
        ],
        "answer": 0,
        "explain": "Public AI tools may keep prompts. Strip secrets and private data, or use an approved private tool."
+      },
+      {
+       "type": "mc",
+       "q": "An AI assistant suggests a command to clean up disk space on a production server. What should the admin do FIRST?",
+       "options": [
+        "Read and understand it, then test in a non-production system",
+        "Run it as root right away",
+        "Paste it into cron",
+        "Share it with every team"
+       ],
+       "answer": 0,
+       "explain": "AI output can be wrong. Verify and test before production."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants to paste server logs with customer names into a public AI chatbot for analysis. What should she check FIRST?",
+       "options": [
+        "Company policy on AI use and data privacy, and remove sensitive data",
+        "Nothing, AI tools are private",
+        "The chatbot's colour scheme",
+        "Whether the log is over 1 MB"
+       ],
+       "answer": 0,
+       "explain": "Public models may keep data. Follow policy and protect sensitive data."
       }
      ],
      "cards": [
@@ -4351,6 +5287,54 @@
        ],
        "answer": 0,
        "explain": "grubby manages boot entries on RHEL. grubby --default-kernel shows the current default."
+      },
+      {
+       "type": "mc",
+       "q": "A server drops to emergency mode after a new fstab entry was added. What is the FASTEST fix?",
+       "options": [
+        "Log in, comment out or fix the bad fstab line, then reboot",
+        "Reinstall Linux",
+        "Replace the disk",
+        "Run passwd"
+       ],
+       "answer": 0,
+       "explain": "A wrong fstab entry stops the boot. Fix it from emergency mode."
+      },
+      {
+       "type": "mc",
+       "q": "The root password is unknown on a RHEL server with physical access. Which approach resets it?",
+       "options": [
+        "Edit the GRUB entry to boot with rd.break or init=/bin/bash, remount /sysroot rw and run passwd",
+        "Run sudo without a password",
+        "Delete /etc/shadow",
+        "Boot into BIOS"
+       ],
+       "answer": 0,
+       "explain": "Interrupt boot, chroot, reset the password, and relabel SELinux if needed."
+      },
+      {
+       "type": "mc",
+       "q": "A server boots to a grub> prompt with no menu. What is the MOST likely problem?",
+       "options": [
+        "The GRUB config or files are missing or damaged",
+        "The network cable is out",
+        "DNS is down",
+        "The user's password expired"
+       ],
+       "answer": 0,
+       "explain": "Rebuild or reinstall GRUB from rescue media."
+      },
+      {
+       "type": "mc",
+       "q": "After a power cut, the server reports filesystem errors on /data at boot. What should be run, with the filesystem unmounted?",
+       "options": [
+        "fsck (or xfs_repair for XFS)",
+        "mkfs",
+        "dd if=/dev/zero",
+        "tune2fs -O ^has_journal"
+       ],
+       "answer": 0,
+       "explain": "fsck repairs ext filesystems. xfs_repair repairs XFS. mkfs would erase it."
       }
      ],
      "cards": [
@@ -4610,6 +5594,66 @@
         ]
        ],
        "explain": "Pick the tool that measures the resource the symptom points to."
+      },
+      {
+       "type": "mc",
+       "q": "top shows a load average of 12 on a 4-core server, but CPU usage is low and %wa is high. What is the MOST likely bottleneck?",
+       "options": [
+        "Disk I/O",
+        "CPU",
+        "Network DNS",
+        "Too many users"
+       ],
+       "answer": 0,
+       "explain": "High iowait means processes are waiting on storage. Check with iostat."
+      },
+      {
+       "type": "mc",
+       "q": "A server is slow and free -h shows almost no available memory with swap in heavy use. What is happening?",
+       "options": [
+        "Memory pressure causing swapping",
+        "A full disk",
+        "A DNS problem",
+        "A bad NIC"
+       ],
+       "answer": 0,
+       "explain": "Constant swapping means RAM is exhausted."
+      },
+      {
+       "type": "mc",
+       "q": "A process was killed and dmesg shows 'Out of memory: Killed process'. What did this?",
+       "options": [
+        "The kernel OOM killer",
+        "SELinux",
+        "cron",
+        "logrotate"
+       ],
+       "answer": 0,
+       "explain": "The OOM killer ends processes when memory runs out."
+      },
+      {
+       "type": "mc",
+       "q": "Users report slowness, and uptime shows load averages of 0.5, 2.1 and 6.8. What does this suggest?",
+       "options": [
+        "Load was high earlier and is now dropping",
+        "Load is rising quickly now",
+        "The server just rebooted",
+        "CPU is at 0%"
+       ],
+       "answer": 0,
+       "explain": "The three numbers are 1, 5 and 15 minute averages. Lower recent values mean it is easing."
+      },
+      {
+       "type": "mc",
+       "q": "A monitoring team agrees that 99.9% of API calls must succeed each month. What is this target called?",
+       "options": [
+        "SLO (service level objective)",
+        "SLI",
+        "MIB",
+        "PID"
+       ],
+       "answer": 0,
+       "explain": "The SLI is the measurement. The SLO is the target. The SLA is the agreement."
       }
      ],
      "cards": [
@@ -4864,6 +5908,66 @@
        ],
        "answer": 0,
        "explain": "-s adds RX and TX statistics, including errors and drops."
+      },
+      {
+       "type": "mc",
+       "q": "A server can ping 8.8.8.8 but not google.com. What should be checked FIRST?",
+       "options": [
+        "DNS resolver settings",
+        "The default gateway",
+        "The network cable",
+        "The firewall on port 22"
+       ],
+       "answer": 0,
+       "explain": "IP works but names don't, so it's DNS."
+      },
+      {
+       "type": "mc",
+       "q": "A server can reach hosts on its own subnet but nothing beyond it. Which command shows the likely cause?",
+       "options": [
+        "ip route (check the default route)",
+        "lsblk",
+        "free -m",
+        "id"
+       ],
+       "answer": 0,
+       "explain": "No default route means no path off the subnet."
+      },
+      {
+       "type": "mc",
+       "q": "An app should listen on port 8443, but clients can't connect. Which command confirms whether anything is listening?",
+       "options": [
+        "ss -tlnp | grep 8443",
+        "ps aux | grep ssh",
+        "df -h",
+        "uptime"
+       ],
+       "answer": 0,
+       "explain": "ss shows listening sockets and the owning process."
+      },
+      {
+       "type": "mc",
+       "q": "Large transfers through a new VPN stall while small requests work. What is the MOST likely cause?",
+       "options": [
+        "MTU mismatch",
+        "Wrong hostname",
+        "Expired password",
+        "Full /tmp"
+       ],
+       "answer": 0,
+       "explain": "Test with ping -M do -s to find the working MTU."
+      },
+      {
+       "type": "mc",
+       "q": "A host gets an IPv6 address but apps prefer IPv6 and time out, while IPv4 works. What is a likely cause?",
+       "options": [
+        "Broken IPv6 routing in a dual-stack network",
+        "A full disk",
+        "Wrong timezone",
+        "A locked user"
+       ],
+       "answer": 0,
+       "explain": "Dual-stack hosts try IPv6 first. If IPv6 paths are broken, connections hang."
       }
      ],
      "cards": [
@@ -5069,6 +6173,54 @@
         ]
        ],
        "explain": "Each message points to a different cause, so read it closely before acting."
+      },
+      {
+       "type": "mc",
+       "q": "df -h shows 40% free, but writes fail with 'No space left on device'. What should be checked?",
+       "options": [
+        "Inode usage with df -i",
+        "The CPU temperature",
+        "The DNS server",
+        "The swap size"
+       ],
+       "answer": 0,
+       "explain": "Millions of tiny files can use up all inodes while blocks remain."
+      },
+      {
+       "type": "mc",
+       "q": "A 50 GB log file was deleted, but df still shows the space as used. What is the MOST likely reason?",
+       "options": [
+        "A process still has the file open",
+        "The disk is broken",
+        "The file is in the trash",
+        "The filesystem is XFS"
+       ],
+       "answer": 0,
+       "explain": "lsof +L1 finds deleted-but-open files. Restart or signal the process."
+      },
+      {
+       "type": "mc",
+       "q": "A filesystem suddenly becomes read-only. What is a common cause?",
+       "options": [
+        "The kernel remounted it after detecting I/O or filesystem errors",
+        "Too many users logged in",
+        "A DNS change",
+        "A cron job ran"
+       ],
+       "answer": 0,
+       "explain": "Check dmesg for disk errors, then repair."
+      },
+      {
+       "type": "mc",
+       "q": "A newly added disk doesn't show in lsblk on a VM. What should the admin try FIRST?",
+       "options": [
+        "Rescan the SCSI bus",
+        "Reinstall the OS",
+        "Run mkfs on /dev/sda",
+        "Change the hostname"
+       ],
+       "answer": 0,
+       "explain": "A rescan often detects hot-added disks without a reboot."
       }
      ],
      "cards": [
@@ -5263,6 +6415,54 @@
         "Confirm it is listening with ss -tlnp"
        ],
        "explain": "Find the error, fix it, restart, then prove it works from the outside view."
+      },
+      {
+       "type": "mc",
+       "q": "A user can't write to a file that shows rw for the group, and she is in the group. She was added today. What is the MOST likely cause?",
+       "options": [
+        "Her session doesn't have the new group yet; she must log out and back in (or use newgrp)",
+        "The disk is full",
+        "SELinux is disabled",
+        "The file is a symlink"
+       ],
+       "answer": 0,
+       "explain": "Group membership is read at login."
+      },
+      {
+       "type": "mc",
+       "q": "A file can't be deleted even by root. lsattr shows an 'i'. What is it?",
+       "options": [
+        "The immutable attribute; remove it with chattr -i",
+        "A broken inode",
+        "An ACL",
+        "A sticky bit"
+       ],
+       "answer": 0,
+       "explain": "chattr +i blocks all changes until removed."
+      },
+      {
+       "type": "mc",
+       "q": "A service fails to start and journalctl shows 'permission denied' on its port 80 bind. It runs as a normal user. Why?",
+       "options": [
+        "Ports below 1024 need extra privileges",
+        "Port 80 is always blocked",
+        "DNS failed",
+        "The disk is full"
+       ],
+       "answer": 0,
+       "explain": "Use capabilities, a higher port with a proxy, or a systemd socket."
+      },
+      {
+       "type": "mc",
+       "q": "A cron job works when run by hand but fails from cron. What is a common cause?",
+       "options": [
+        "Cron's minimal PATH and environment",
+        "Cron runs as a different OS",
+        "Cron can't run scripts",
+        "The script is too short"
+       ],
+       "answer": 0,
+       "explain": "Use full paths or set PATH in the crontab."
       }
      ],
      "cards": [

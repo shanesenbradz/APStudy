@@ -9,30 +9,37 @@
   {
    "id": "builtin-linux",
    "file": "linux-plus-xk0-006.json",
-   "version": 1,
+   "version": 2,
    "title": "Linux+ Study Lab",
    "color": "#0F766E"
   },
   {
    "id": "builtin-projectplus",
    "file": "project-plus-pk0-005.json",
-   "version": 2,
+   "version": 3,
    "title": "Project+ Study Lab",
    "color": "#C2410C"
   },
   {
    "id": "builtin-netplus",
    "file": "network-plus-n10-009.json",
-   "version": 1,
+   "version": 2,
    "title": "Network+ Study Lab",
    "color": "#0A62CC"
   },
   {
    "id": "builtin-secplus",
    "file": "security-plus-sy0-701.json",
-   "version": 1,
+   "version": 2,
    "title": "Security+ Study Lab",
    "color": "#B91C1C"
+  },
+  {
+   "id": "builtin",
+   "file": "a-plus-core.json",
+   "version": 2,
+   "title": "A+ Study Lab",
+   "color": "#0A62CC"
   }
  ]
 }

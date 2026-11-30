@@ -1,7 +1,7 @@
 {
  "title": "Security+ Study Lab",
- "subtitle": "CompTIA Security+ SY0-701 practice bank (322 questions)",
- "version": 1,
+ "subtitle": "CompTIA Security+ SY0-701 practice bank (422 questions)",
+ "version": 2,
  "note": "Original practice questions with terminal labs and simulations. Not affiliated with CompTIA. Check the official SY0-701 objectives before you book.",
  "modules": [
   {
@@ -196,6 +196,42 @@
         ]
        ],
        "explain": "Category is about how the control is put in place."
+      },
+      {
+       "type": "mc",
+       "q": "A company posts signs warning that the server room is under video surveillance. What type of control is the sign?",
+       "options": [
+        "Preventive",
+        "Deterrent",
+        "Corrective",
+        "Compensating"
+       ],
+       "answer": 1,
+       "explain": "A warning sign discourages an attacker. The camera recording would be detective."
+      },
+      {
+       "type": "mc",
+       "q": "A company requires all staff to sign the security policy each year. What type of control is this?",
+       "options": [
+        "Directive",
+        "Detective",
+        "Corrective",
+        "Compensating"
+       ],
+       "answer": 0,
+       "explain": "Directive controls tell people what to do."
+      },
+      {
+       "type": "mc",
+       "q": "Which of these is a managerial control?",
+       "options": [
+        "A risk assessment policy",
+        "A firewall rule",
+        "A door lock",
+        "Disk encryption"
+       ],
+       "answer": 0,
+       "explain": "Managerial controls are policies, procedures and risk processes. Firewalls and encryption are technical. Locks are physical."
       }
      ]
     },
@@ -359,6 +395,42 @@
         ]
        ],
        "explain": "These are named in the SY0-701 objectives."
+      },
+      {
+       "type": "mc",
+       "q": "A gap analysis compares current security controls with a target framework. What does it produce?",
+       "options": [
+        "A list of missing or weak controls to fix",
+        "A new firewall",
+        "A pen test report",
+        "A backup"
+       ],
+       "answer": 0,
+       "explain": "Gap analysis shows the distance to the target state."
+      },
+      {
+       "type": "mc",
+       "q": "A company sets up a fake server full of tempting but worthless data to watch attackers. What is this?",
+       "options": [
+        "A honeypot",
+        "A jump server",
+        "A proxy",
+        "A sandbox"
+       ],
+       "answer": 0,
+       "explain": "Honeypots are deception tools that attract and observe attackers."
+      },
+      {
+       "type": "mc",
+       "q": "A visitor must badge in, then pass a guard, then use a PIN at the data hall. Which concept does this show?",
+       "options": [
+        "Defence in depth",
+        "Single sign-on",
+        "Implicit trust",
+        "Security through obscurity"
+       ],
+       "answer": 0,
+       "explain": "Several layers of controls protect the same asset."
       }
      ]
     },
@@ -492,6 +564,30 @@
        ],
        "answer": 0,
        "explain": "Stakeholders need to know so they can plan around downtime."
+      },
+      {
+       "type": "mc",
+       "q": "A patch is approved, but the admin applies it to production without a backout plan and it breaks logins. Which change management step was skipped?",
+       "options": [
+        "Preparing a backout plan",
+        "Writing an AUP",
+        "Running a pen test",
+        "Buying insurance"
+       ],
+       "answer": 0,
+       "explain": "Every change should have a tested way to roll back."
+      },
+      {
+       "type": "mc",
+       "q": "A firewall change is approved for Saturday at 2 AM. Why choose this time?",
+       "options": [
+        "It's the agreed maintenance window with the least impact on users",
+        "Attackers sleep then",
+        "Logs don't record at night",
+        "Change approval isn't needed at night"
+       ],
+       "answer": 0,
+       "explain": "Maintenance windows reduce the business impact of planned changes."
       }
      ]
     },
@@ -787,6 +883,54 @@
        ],
        "answer": 0,
        "explain": "A 256-bit ECC key is about as strong as a 3072-bit RSA key, which suits phones and IoT."
+      },
+      {
+       "type": "mc",
+       "q": "A web server's certificate was stolen with its private key. What should the admin do FIRST?",
+       "options": [
+        "Revoke the certificate and issue a new one with a new key",
+        "Renew it with the same key",
+        "Turn off HTTPS",
+        "Wait for it to expire"
+       ],
+       "answer": 0,
+       "explain": "A compromised key means revoking the certificate. Clients check revocation with CRL or OCSP."
+      },
+      {
+       "type": "mc",
+       "q": "A company needs to confirm a downloaded file wasn't changed. What should it compare?",
+       "options": [
+        "The file's hash with the published hash",
+        "The file size only",
+        "The file name",
+        "The download time"
+       ],
+       "answer": 0,
+       "explain": "A matching hash shows integrity."
+      },
+      {
+       "type": "mc",
+       "q": "Passwords are stored as hashes, but attackers use precomputed tables to crack them. What stops this?",
+       "options": [
+        "Adding a unique salt to each password before hashing",
+        "Using MD5",
+        "Encrypting with a shared key",
+        "Shorter passwords"
+       ],
+       "answer": 0,
+       "explain": "Salting makes rainbow tables useless."
+      },
+      {
+       "type": "mc",
+       "q": "A browser shows a certificate warning for an internal site because the company's own CA issued it. What fixes this for staff?",
+       "options": [
+        "Install the internal root CA certificate on company devices",
+        "Disable HTTPS",
+        "Use a self-signed cert on each PC",
+        "Tell users to click through"
+       ],
+       "answer": 0,
+       "explain": "Devices must trust the issuing root CA."
       }
      ]
     }
@@ -983,6 +1127,42 @@
        ],
        "answer": 0,
        "explain": "Anyone with authorised access through the organisation is internal."
+      },
+      {
+       "type": "mc",
+       "q": "A former employee still has VPN access and copies source code to sell to a competitor. Which actor is this?",
+       "options": [
+        "A malicious insider",
+        "A nation-state",
+        "A hacktivist",
+        "A script kiddie"
+       ],
+       "answer": 0,
+       "explain": "Insiders use legitimate access for harm. Offboarding should remove access."
+      },
+      {
+       "type": "mc",
+       "q": "A group defaces a ministry website to protest a new policy. What is their likely motivation?",
+       "options": [
+        "Financial gain",
+        "Philosophical or political beliefs",
+        "Espionage",
+        "Blackmail"
+       ],
+       "answer": 1,
+       "explain": "Hacktivists act on political or social causes."
+      },
+      {
+       "type": "mc",
+       "q": "Staff install an unapproved file-sharing app to get their work done faster. What is this?",
+       "options": [
+        "Shadow IT",
+        "A supply chain attack",
+        "Ransomware",
+        "An APT"
+       ],
+       "answer": 0,
+       "explain": "Shadow IT is tech used without IT approval. It's usually not malicious but adds risk."
       }
      ]
     },
@@ -1232,6 +1412,66 @@
        ],
        "answer": 0,
        "explain": "Trained users report and ignore phishing. Email filtering helps too."
+      },
+      {
+       "type": "mc",
+       "q": "An attacker calls the help desk pretending to be a manager locked out before a board meeting, and pressures them to reset the password. Which principle is being used?",
+       "options": [
+        "Urgency and authority",
+        "Scarcity only",
+        "Consensus",
+        "Familiarity"
+       ],
+       "answer": 0,
+       "explain": "Social engineers use pressure and claimed authority."
+      },
+      {
+       "type": "mc",
+       "q": "Users mistype a vendor's domain and land on a lookalike site that steals logins. What is this?",
+       "options": [
+        "Typosquatting",
+        "Watering hole",
+        "Pharming via hosts file",
+        "Bluesnarfing"
+       ],
+       "answer": 0,
+       "explain": "Typosquatting registers misspelled domains."
+      },
+      {
+       "type": "mc",
+       "q": "Employees receive calls from 'IT' asking them to read out an MFA code sent to their phone. What is this?",
+       "options": [
+        "Vishing to bypass MFA",
+        "Smishing",
+        "Tailgating",
+        "Shoulder surfing"
+       ],
+       "answer": 0,
+       "explain": "Never share MFA codes. Number matching helps stop this."
+      },
+      {
+       "type": "mc",
+       "q": "A tech finds a USB drive labelled 'Salaries 2026' in the car park. What is the BEST action?",
+       "options": [
+        "Hand it to security without plugging it in",
+        "Plug it into a lab PC to check it",
+        "Plug it in to find the owner",
+        "Throw it away"
+       ],
+       "answer": 0,
+       "explain": "Dropped USB drives are a common attack. Don't connect them."
+      },
+      {
+       "type": "mc",
+       "q": "A software update from a trusted vendor contains a backdoor added by attackers who breached the vendor. What is this?",
+       "options": [
+        "A supply chain attack",
+        "A zero-day in the OS",
+        "A brute-force attack",
+        "Shoulder surfing"
+       ],
+       "answer": 0,
+       "explain": "Compromising a supplier to reach its customers is a supply chain attack."
       }
      ]
     },
@@ -1468,6 +1708,66 @@
        ],
        "answer": 0,
        "explain": "Attackers inject code into another process's memory to run it with that process's rights and avoid detection."
+      },
+      {
+       "type": "mc",
+       "q": "An app lets a user change the account ID in the URL and view another customer's records. What flaw is this?",
+       "options": [
+        "Insecure direct object reference (broken access control)",
+        "SQL injection",
+        "XSS",
+        "Buffer overflow"
+       ],
+       "answer": 0,
+       "explain": "The app doesn't check the user may access that object."
+      },
+      {
+       "type": "mc",
+       "q": "Two threads update the same bank balance at the same moment and money is created from nothing. What flaw is this?",
+       "options": [
+        "Race condition (TOCTOU)",
+        "SQL injection",
+        "XSS",
+        "Directory traversal"
+       ],
+       "answer": 0,
+       "explain": "Time-of-check to time-of-use flaws let state change between checks."
+      },
+      {
+       "type": "mc",
+       "q": "An IoT camera's firmware hasn't been updated by its maker in years and has known flaws. What is the BEST response?",
+       "options": [
+        "Replace or isolate it on a segmented network",
+        "Ignore it",
+        "Put it on the guest Wi-Fi with internet access",
+        "Change its colour"
+       ],
+       "answer": 0,
+       "explain": "Unpatchable devices should be replaced or isolated."
+      },
+      {
+       "type": "mc",
+       "q": "A vendor has no patch yet for a flaw attackers are already exploiting. What is this?",
+       "options": [
+        "A zero-day",
+        "A misconfiguration",
+        "An EOL system",
+        "A false positive"
+       ],
+       "answer": 0,
+       "explain": "Zero-day means no fix exists yet."
+      },
+      {
+       "type": "mc",
+       "q": "A server runs an OS that the vendor no longer supports with patches. What is the main risk?",
+       "options": [
+        "New vulnerabilities will never be fixed",
+        "It will run faster",
+        "It can't connect to the network",
+        "It can't be backed up"
+       ],
+       "answer": 0,
+       "explain": "End-of-life systems stop getting security updates."
       }
      ]
     },
@@ -1867,6 +2167,78 @@
        ],
        "answer": 0,
        "explain": "Reflection hides the source and amplification multiplies the traffic."
+      },
+      {
+       "type": "mc",
+       "q": "Files on a share suddenly have a .locked extension and a text file demands payment. What is happening?",
+       "options": [
+        "Ransomware",
+        "Adware",
+        "A logic bomb waiting to run",
+        "A rootkit hiding"
+       ],
+       "answer": 0,
+       "explain": "Encrypted files and a ransom note mean ransomware."
+      },
+      {
+       "type": "mc",
+       "q": "A user's account is locked out every morning though she hasn't logged in. What should be suspected?",
+       "options": [
+        "Someone is trying to guess her password",
+        "A full disk",
+        "DNS failure",
+        "Expired certificate"
+       ],
+       "answer": 0,
+       "explain": "Repeated lockouts point to password attacks or a stale saved credential."
+      },
+      {
+       "type": "mc",
+       "q": "Logs show one password tried against 500 different accounts, slowly. What attack is this?",
+       "options": [
+        "Password spraying",
+        "Brute force against one account",
+        "Credential stuffing from one breach",
+        "Birthday attack"
+       ],
+       "answer": 0,
+       "explain": "Spraying tries a common password across many accounts to avoid lockouts."
+      },
+      {
+       "type": "mc",
+       "q": "A server makes regular small outbound connections to an unknown IP every 60 seconds. What does this suggest?",
+       "options": [
+        "Command and control beaconing",
+        "A backup job",
+        "DNS caching",
+        "Normal patching"
+       ],
+       "answer": 0,
+       "explain": "Regular beacons to an unknown host are a sign of C2 malware."
+      },
+      {
+       "type": "mc",
+       "q": "A malicious program sits quietly on a server and is set to delete records if a certain employee is removed from payroll. What is it?",
+       "options": [
+        "A logic bomb",
+        "A worm",
+        "Spyware",
+        "A keylogger"
+       ],
+       "answer": 0,
+       "explain": "A logic bomb runs when a condition is met."
+      },
+      {
+       "type": "mc",
+       "q": "A known-good file's hash no longer matches after a weekend with no planned changes. What does this indicate?",
+       "options": [
+        "The file may have been tampered with",
+        "Normal behaviour",
+        "A backup ran",
+        "The time zone changed"
+       ],
+       "answer": 0,
+       "explain": "Unexpected hash changes are an integrity indicator."
       }
      ]
     },
@@ -2011,6 +2383,42 @@
        ],
        "answer": 0,
        "explain": "A sandbox lets code run without touching real systems."
+      },
+      {
+       "type": "mc",
+       "q": "Ransomware is spreading through flat networks. Which mitigation limits how far it can move?",
+       "options": [
+        "Segmentation",
+        "A longer password",
+        "A new logo",
+        "Disabling logs"
+       ],
+       "answer": 0,
+       "explain": "Segmentation stops lateral movement."
+      },
+      {
+       "type": "mc",
+       "q": "Only approved applications should run on kiosks. Which control is BEST?",
+       "options": [
+        "Application allow list",
+        "Antivirus only",
+        "A pop-up blocker",
+        "Screen savers"
+       ],
+       "answer": 0,
+       "explain": "An allow list blocks anything not approved."
+      },
+      {
+       "type": "mc",
+       "q": "A server is compromised and must be cut off while evidence is kept. What should happen?",
+       "options": [
+        "Isolate it from the network without powering it off",
+        "Wipe it immediately",
+        "Reboot it",
+        "Leave it connected"
+       ],
+       "answer": 0,
+       "explain": "Isolation contains the threat and keeps volatile evidence."
       }
      ]
     }
@@ -2231,6 +2639,66 @@
        ],
        "answer": 0,
        "explain": "Data in a country falls under that country's laws."
+      },
+      {
+       "type": "mc",
+       "q": "In IaaS, who is responsible for patching the guest operating system?",
+       "options": [
+        "The customer",
+        "The cloud provider",
+        "The ISP",
+        "Nobody"
+       ],
+       "answer": 0,
+       "explain": "Under shared responsibility, IaaS customers manage the OS and up."
+      },
+      {
+       "type": "mc",
+       "q": "A company wants to make sure every access decision is made by a policy engine, with users and devices checked each time. Which architecture is this?",
+       "options": [
+        "Zero trust",
+        "Air gap",
+        "Flat network",
+        "Perimeter-only"
+       ],
+       "answer": 0,
+       "explain": "Zero trust uses a policy decision point and enforcement point for each request."
+      },
+      {
+       "type": "mc",
+       "q": "An industrial control system can't be patched easily and must never touch the internet. What is the BEST protection?",
+       "options": [
+        "Air gap or strict segmentation",
+        "Public IP",
+        "Guest Wi-Fi",
+        "Default passwords"
+       ],
+       "answer": 0,
+       "explain": "ICS/SCADA systems are often isolated because patching is hard."
+      },
+      {
+       "type": "mc",
+       "q": "A company keeps critical servers on-prem and runs web front ends in a public cloud, connected securely. Which model?",
+       "options": [
+        "Hybrid cloud",
+        "Community cloud",
+        "Air-gapped",
+        "Serverless only"
+       ],
+       "answer": 0,
+       "explain": "Hybrid mixes on-prem and public cloud."
+      },
+      {
+       "type": "mc",
+       "q": "An organisation's control room equipment runs a real-time OS with fixed functions and can't install agents. What is the BEST approach?",
+       "options": [
+        "Segment it and monitor it from the network",
+        "Install EDR on it",
+        "Expose it to the internet",
+        "Ignore it"
+       ],
+       "answer": 0,
+       "explain": "Embedded and RTOS devices are protected by isolation."
       }
      ]
     },
@@ -2466,6 +2934,66 @@
        ],
        "answer": 0,
        "explain": "Port security restricts and can shut down ports on unknown MACs."
+      },
+      {
+       "type": "mc",
+       "q": "Remote staff need secure access to internal apps from home. Which is the BEST choice?",
+       "options": [
+        "An IPsec or TLS VPN with MFA",
+        "Open RDP to the internet",
+        "Telnet",
+        "FTP"
+       ],
+       "answer": 0,
+       "explain": "A VPN encrypts the tunnel and MFA protects the login."
+      },
+      {
+       "type": "mc",
+       "q": "A firewall should block traffic based on the application, not just the port. What does the company need?",
+       "options": [
+        "A next-generation firewall",
+        "A hub",
+        "A packet filter only",
+        "A modem"
+       ],
+       "answer": 0,
+       "explain": "NGFWs inspect at the application layer."
+      },
+      {
+       "type": "mc",
+       "q": "A web app needs protection from SQL injection and XSS at the network edge. What should be added?",
+       "options": [
+        "A web application firewall",
+        "A load balancer only",
+        "A DHCP server",
+        "A VPN concentrator"
+       ],
+       "answer": 0,
+       "explain": "A WAF filters HTTP traffic for web attacks."
+      },
+      {
+       "type": "mc",
+       "q": "An IDS alerts on attacks but can't stop them. The company wants to block attacks inline. What should it use?",
+       "options": [
+        "An IPS",
+        "A SIEM",
+        "A honeypot",
+        "A syslog server"
+       ],
+       "answer": 0,
+       "explain": "An IPS sits inline and blocks. An IDS only detects."
+      },
+      {
+       "type": "mc",
+       "q": "A network device fails and should block all traffic rather than allow it. What is this setting?",
+       "options": [
+        "Fail-closed",
+        "Fail-open",
+        "Active-active",
+        "Load balancing"
+       ],
+       "answer": 0,
+       "explain": "Fail-closed favours security over availability."
       }
      ]
     },
@@ -2659,6 +3187,54 @@
        ],
        "answer": 0,
        "explain": "Tokens can be mapped back only through the vault."
+      },
+      {
+       "type": "mc",
+       "q": "A shop wants to process card payments without storing real card numbers in its database. What is BEST?",
+       "options": [
+        "Tokenisation",
+        "Base64 encoding",
+        "Compression",
+        "Hashing with MD5"
+       ],
+       "answer": 0,
+       "explain": "Tokenisation replaces the card number with a token that's useless if stolen."
+      },
+      {
+       "type": "mc",
+       "q": "Call centre staff should only see the last four digits of a customer's TRN. What technique is this?",
+       "options": [
+        "Data masking",
+        "Encryption at rest",
+        "Hashing",
+        "Steganography"
+       ],
+       "answer": 0,
+       "explain": "Masking hides part of the data from people who don't need it."
+      },
+      {
+       "type": "mc",
+       "q": "Laptops might be stolen. Which control protects the data on them?",
+       "options": [
+        "Full-disk encryption",
+        "A strong Wi-Fi password",
+        "A screen saver",
+        "A cable lock only"
+       ],
+       "answer": 0,
+       "explain": "FDE protects data at rest if the device is lost."
+      },
+      {
+       "type": "mc",
+       "q": "A law requires that customer data stays in Jamaica. What concept is this?",
+       "options": [
+        "Data sovereignty",
+        "Data minimisation",
+        "Data masking",
+        "Data classification"
+       ],
+       "answer": 0,
+       "explain": "Data sovereignty means data is subject to the laws of where it's stored."
       }
      ]
     },
@@ -2859,6 +3435,54 @@
        ],
        "answer": 0,
        "explain": "Encrypted backups stay confidential even if someone gets the files."
+      },
+      {
+       "type": "mc",
+       "q": "Backups run nightly but have never been restored. What is the BEST next step?",
+       "options": [
+        "Test restores regularly",
+        "Run backups more often",
+        "Buy more storage",
+        "Delete old backups"
+       ],
+       "answer": 0,
+       "explain": "A backup you haven't restored isn't proven."
+      },
+      {
+       "type": "mc",
+       "q": "A company keeps three copies of its data, on two kinds of media, with one offsite. Which rule is this?",
+       "options": [
+        "3-2-1",
+        "80/20",
+        "Rule of seven",
+        "Least privilege"
+       ],
+       "answer": 0,
+       "explain": "3-2-1 is the standard backup rule."
+      },
+      {
+       "type": "mc",
+       "q": "Ransomware encrypted the network backups too. Which backup design would have helped?",
+       "options": [
+        "Immutable or offline (air-gapped) backups",
+        "More frequent snapshots on the same share",
+        "Larger disks",
+        "RAID 0"
+       ],
+       "answer": 0,
+       "explain": "Backups that can't be changed or reached from the network survive ransomware."
+      },
+      {
+       "type": "mc",
+       "q": "A team walks through a disaster scenario around a table without touching systems. What is this?",
+       "options": [
+        "A tabletop exercise",
+        "A full failover test",
+        "A pen test",
+        "A parallel test"
+       ],
+       "answer": 0,
+       "explain": "Tabletops test plans and roles through discussion."
       }
      ]
     }
@@ -3136,6 +3760,54 @@
        ],
        "answer": 0,
        "explain": "The Secure flag stops the browser from sending the cookie over plain HTTP."
+      },
+      {
+       "type": "mc",
+       "q": "A new server is built from the default image with all services enabled. What should be done BEFORE production?",
+       "options": [
+        "Disable unneeded services and apply a secure baseline",
+        "Add more RAM",
+        "Enable guest accounts",
+        "Turn off logging"
+       ],
+       "answer": 0,
+       "explain": "Reduce the attack surface by removing what isn't needed."
+      },
+      {
+       "type": "mc",
+       "q": "IoT cameras still use the manufacturer's default password. What is the FIRST fix?",
+       "options": [
+        "Change the default credentials",
+        "Buy new cameras",
+        "Move them to the guest Wi-Fi",
+        "Disable the cameras"
+       ],
+       "answer": 0,
+       "explain": "Default credentials are widely known."
+      },
+      {
+       "type": "mc",
+       "q": "Company phones must be wiped if lost and must enforce a PIN. What should be used?",
+       "options": [
+        "Mobile device management (MDM)",
+        "A VPN",
+        "A proxy",
+        "A SIEM"
+       ],
+       "answer": 0,
+       "explain": "MDM enforces policy and can remote wipe."
+      },
+      {
+       "type": "mc",
+       "q": "A web app accepts any input in the 'age' field, including scripts. Which secure coding practice fixes this?",
+       "options": [
+        "Input validation",
+        "Code obfuscation",
+        "Longer variable names",
+        "Commenting the code"
+       ],
+       "answer": 0,
+       "explain": "Validate input type, length and format on the server."
       }
      ]
     },
@@ -3274,6 +3946,30 @@
         ]
        ],
        "explain": "Choose the method by whether the media will be reused."
+      },
+      {
+       "type": "mc",
+       "q": "An organisation can't patch what it doesn't know about. What should it build FIRST?",
+       "options": [
+        "An accurate asset inventory",
+        "A new firewall",
+        "A bug bounty",
+        "An AUP"
+       ],
+       "answer": 0,
+       "explain": "Asset management is the base for vulnerability management."
+      },
+      {
+       "type": "mc",
+       "q": "Old drives with customer data are being disposed of. What should the company get from the vendor?",
+       "options": [
+        "A certificate of destruction",
+        "An invoice only",
+        "An SLA",
+        "An NDA only"
+       ],
+       "answer": 0,
+       "explain": "A certificate proves the media was destroyed."
       }
      ]
     },
@@ -3489,6 +4185,54 @@
         ]
        ],
        "explain": "These terms show up in vulnerability analysis questions."
+      },
+      {
+       "type": "mc",
+       "q": "A vulnerability has a medium CVSS score, but threat intel shows it is being actively exploited. How should it be prioritised?",
+       "options": [
+        "Raise its priority because exploitation is happening now",
+        "Leave it at medium",
+        "Ignore it",
+        "Wait for the next quarterly patch"
+       ],
+       "answer": 0,
+       "explain": "Real-world exploitation and exposure matter as much as the base score."
+      },
+      {
+       "type": "mc",
+       "q": "A scanner reports a vulnerability, but the admin confirms the patch is already installed. What is this?",
+       "options": [
+        "A false positive",
+        "A false negative",
+        "A true positive",
+        "A zero-day"
+       ],
+       "answer": 0,
+       "explain": "The scanner flagged something that isn't really there."
+      },
+      {
+       "type": "mc",
+       "q": "A flaw can't be patched for a month. What should the team do meanwhile?",
+       "options": [
+        "Apply a compensating control and document the exception",
+        "Ignore it",
+        "Take the whole network offline",
+        "Delete the scan report"
+       ],
+       "answer": 0,
+       "explain": "Reduce the risk with another control and record the exception."
+      },
+      {
+       "type": "mc",
+       "q": "Which scan gives the most accurate view of missing patches on servers?",
+       "options": [
+        "A credentialed scan",
+        "A non-credentialed scan",
+        "A port scan only",
+        "A ping sweep"
+       ],
+       "answer": 0,
+       "explain": "Credentialed scans log in and see installed software."
       }
      ]
     },
@@ -3792,6 +4536,54 @@
        ],
        "answer": 0,
        "explain": "SELinux applies mandatory access control labels to processes and files."
+      },
+      {
+       "type": "mc",
+       "q": "A company wants to collect logs from firewalls, servers and endpoints and correlate them for alerts. What should it use?",
+       "options": [
+        "A SIEM",
+        "A WAF",
+        "A proxy",
+        "A DLP"
+       ],
+       "answer": 0,
+       "explain": "A SIEM aggregates and correlates events."
+      },
+      {
+       "type": "mc",
+       "q": "Staff are emailing customer lists to personal accounts. Which tool detects and blocks this?",
+       "options": [
+        "DLP",
+        "IDS",
+        "NAC",
+        "VPN"
+       ],
+       "answer": 0,
+       "explain": "DLP spots sensitive data leaving and can block it."
+      },
+      {
+       "type": "mc",
+       "q": "Endpoints need tools that detect suspicious behaviour and let analysts isolate a PC remotely. What fits?",
+       "options": [
+        "EDR",
+        "A firewall rule",
+        "A captive portal",
+        "SNMP"
+       ],
+       "answer": 0,
+       "explain": "Endpoint detection and response watches behaviour and supports response."
+      },
+      {
+       "type": "mc",
+       "q": "A company wants to block users from visiting known malicious sites by category. What should it use?",
+       "options": [
+        "Web filtering or a secure web gateway",
+        "An HSM",
+        "A VPN only",
+        "A load balancer"
+       ],
+       "answer": 0,
+       "explain": "Web filters block categories and known bad URLs."
       }
      ]
     },
@@ -4031,6 +4823,66 @@
         ]
        ],
        "explain": "MFA needs two or more different factor types."
+      },
+      {
+       "type": "mc",
+       "q": "Users want one login for email, HR and the intranet. What should the company use?",
+       "options": [
+        "Single sign-on (SSO) with a federation protocol such as SAML",
+        "Shared accounts",
+        "Password reuse",
+        "Local accounts on each app"
+       ],
+       "answer": 0,
+       "explain": "SSO gives one authentication for many apps."
+      },
+      {
+       "type": "mc",
+       "q": "An employee moves from Finance to Sales but keeps Finance access. What problem is this?",
+       "options": [
+        "Privilege creep",
+        "Impossible travel",
+        "Credential stuffing",
+        "Shadow IT"
+       ],
+       "answer": 0,
+       "explain": "Access should be reviewed and removed when roles change."
+      },
+      {
+       "type": "mc",
+       "q": "Admins should only get domain admin rights for an hour when they need them. What is this?",
+       "options": [
+        "Just-in-time privileged access",
+        "Permanent admin rights",
+        "Shared admin password",
+        "Guest access"
+       ],
+       "answer": 0,
+       "explain": "JIT access through PAM limits standing privilege."
+      },
+      {
+       "type": "mc",
+       "q": "Access is granted based on job title, such as 'Nurse' or 'Pharmacist'. Which model is this?",
+       "options": [
+        "Role-based access control",
+        "Mandatory access control",
+        "Discretionary access control",
+        "Rule-based by time of day"
+       ],
+       "answer": 0,
+       "explain": "RBAC ties permissions to roles."
+      },
+      {
+       "type": "mc",
+       "q": "Admins share one 'admin' account so no one knows who made a change. Which principle is being broken?",
+       "options": [
+        "Accountability through unique accounts",
+        "Availability",
+        "Data minimisation",
+        "Tokenisation"
+       ],
+       "answer": 0,
+       "explain": "Shared accounts break auditing. Give each admin their own account."
       }
      ]
     },
@@ -4162,6 +5014,30 @@
         ]
        ],
        "explain": "These weigh against the benefits."
+      },
+      {
+       "type": "mc",
+       "q": "When a new hire is added in HR, their accounts are created automatically with the right groups. What is the benefit?",
+       "options": [
+        "Consistent, faster provisioning with fewer errors",
+        "No need for passwords",
+        "No logging needed",
+        "Unlimited access"
+       ],
+       "answer": 0,
+       "explain": "Automation removes manual steps and mistakes."
+      },
+      {
+       "type": "mc",
+       "q": "The SOC wants alerts to trigger playbooks that isolate hosts and open tickets automatically. What tool fits?",
+       "options": [
+        "SOAR",
+        "A hub",
+        "A WAF",
+        "A KVM switch"
+       ],
+       "answer": 0,
+       "explain": "Security orchestration, automation and response runs playbooks."
       }
      ]
     },
@@ -4439,6 +5315,66 @@
         ]
        ],
        "explain": "These terms are listed in the SY0-701 objectives."
+      },
+      {
+       "type": "mc",
+       "q": "Put these incident response phases in order: containment, preparation, detection and analysis, recovery, eradication. Which comes SECOND?",
+       "options": [
+        "Containment",
+        "Detection and analysis",
+        "Eradication",
+        "Recovery"
+       ],
+       "answer": 1,
+       "explain": "Preparation, detection and analysis, containment, eradication, recovery, lessons learned."
+      },
+      {
+       "type": "mc",
+       "q": "An analyst is collecting evidence from a running server. Which should be captured FIRST?",
+       "options": [
+        "RAM contents",
+        "Hard disk image",
+        "Backup tapes",
+        "Printed logs"
+       ],
+       "answer": 0,
+       "explain": "Order of volatility: memory is lost first."
+      },
+      {
+       "type": "mc",
+       "q": "Evidence is handed from the analyst to law enforcement. What must be kept to prove it wasn't tampered with?",
+       "options": [
+        "Chain of custody",
+        "An SLA",
+        "A risk register",
+        "An AUP"
+       ],
+       "answer": 0,
+       "explain": "Chain of custody records who handled the evidence and when."
+      },
+      {
+       "type": "mc",
+       "q": "After an incident is closed, what should the team do?",
+       "options": [
+        "Hold a lessons learned review",
+        "Delete all logs",
+        "Disable alerts",
+        "Skip documentation"
+       ],
+       "answer": 0,
+       "explain": "Lessons learned improves the plan for next time."
+      },
+      {
+       "type": "mc",
+       "q": "A legal case may involve company email. What must IT do?",
+       "options": [
+        "Place a legal hold to preserve the data",
+        "Delete old mail",
+        "Shorten retention",
+        "Wipe mailboxes"
+       ],
+       "answer": 0,
+       "explain": "A legal hold stops relevant data from being deleted."
       }
      ]
     },
@@ -4558,6 +5494,30 @@
         ]
        ],
        "explain": "Pick the source that answers the question directly."
+      },
+      {
+       "type": "mc",
+       "q": "An analyst wants to know which websites a compromised PC contacted. Which source helps MOST?",
+       "options": [
+        "DNS and proxy logs",
+        "The BIOS version",
+        "The printer queue",
+        "Badge reader logs"
+       ],
+       "answer": 0,
+       "explain": "DNS queries and proxy logs show where the PC tried to go."
+      },
+      {
+       "type": "mc",
+       "q": "An analyst needs to see the actual contents of traffic during an attack. What data source provides this?",
+       "options": [
+        "Packet captures",
+        "NetFlow summaries",
+        "Application version list",
+        "Org chart"
+       ],
+       "answer": 0,
+       "explain": "Full packet capture shows payloads. Flow data shows only metadata."
       }
      ]
     }
@@ -4787,6 +5747,42 @@
        ],
        "answer": 0,
        "explain": "Central structures give consistency. Decentralised ones give local business units more say."
+      },
+      {
+       "type": "mc",
+       "q": "Which document sets out what employees may and may not do with company IT systems?",
+       "options": [
+        "Acceptable use policy",
+        "SLA",
+        "MOU",
+        "BCP"
+       ],
+       "answer": 0,
+       "explain": "The AUP defines allowed use."
+      },
+      {
+       "type": "mc",
+       "q": "Who is responsible for deciding how a dataset is classified and who may access it?",
+       "options": [
+        "The data owner",
+        "The data custodian",
+        "The help desk",
+        "Any user"
+       ],
+       "answer": 0,
+       "explain": "Owners decide. Custodians carry out the technical controls."
+      },
+      {
+       "type": "mc",
+       "q": "A company processes personal data on behalf of another company that decides why it's collected. What is the first company's role?",
+       "options": [
+        "Data processor",
+        "Data controller",
+        "Data subject",
+        "Regulator"
+       ],
+       "answer": 0,
+       "explain": "The controller decides purpose. The processor acts on its instructions."
       }
      ]
     },
@@ -5002,6 +5998,78 @@
         ]
        ],
        "explain": "These four strategies cover every risk response."
+      },
+      {
+       "type": "mc",
+       "q": "A server worth J$2,000,000 would lose 25% of its value in a flood. What is the SLE?",
+       "options": [
+        "J$500,000",
+        "J$2,000,000",
+        "J$250,000",
+        "J$8,000,000"
+       ],
+       "answer": 0,
+       "explain": "SLE = asset value x exposure factor = 2,000,000 x 0.25 = 500,000."
+      },
+      {
+       "type": "mc",
+       "q": "The SLE is J$500,000 and a flood is expected once every 10 years. What is the ALE?",
+       "options": [
+        "J$50,000",
+        "J$500,000",
+        "J$5,000,000",
+        "J$5,000"
+       ],
+       "answer": 0,
+       "explain": "ARO = 0.1. ALE = SLE x ARO = 50,000."
+      },
+      {
+       "type": "mc",
+       "q": "A company stops offering a risky legacy service rather than securing it. Which risk strategy is this?",
+       "options": [
+        "Avoid",
+        "Transfer",
+        "Accept",
+        "Mitigate"
+       ],
+       "answer": 0,
+       "explain": "Avoidance removes the activity causing the risk."
+      },
+      {
+       "type": "mc",
+       "q": "After controls are applied, some risk still remains. What is it called?",
+       "options": [
+        "Residual risk",
+        "Inherent risk",
+        "Risk appetite",
+        "Exposure factor"
+       ],
+       "answer": 0,
+       "explain": "Inherent risk is before controls. Residual is after."
+      },
+      {
+       "type": "mc",
+       "q": "The amount of risk an organisation is willing to take in pursuit of its goals is called its:",
+       "options": [
+        "Risk appetite",
+        "Risk register",
+        "Residual risk",
+        "Inherent risk"
+       ],
+       "answer": 0,
+       "explain": "Appetite is the broad level of risk accepted. Tolerance is the acceptable variation."
+      },
+      {
+       "type": "mc",
+       "q": "Where should identified risks, owners and responses be recorded?",
+       "options": [
+        "Risk register",
+        "Change log",
+        "Asset tag",
+        "AUP"
+       ],
+       "answer": 0,
+       "explain": "The risk register tracks risks over time."
       }
      ]
     },
@@ -5163,6 +6231,42 @@
         ]
        ],
        "explain": "Agreement types are tested in this domain."
+      },
+      {
+       "type": "mc",
+       "q": "Before signing with a new cloud vendor, what should the company do?",
+       "options": [
+        "Perform due diligence, such as reviewing its security reports and audits",
+        "Sign first and check later",
+        "Rely on the sales pitch",
+        "Skip the contract"
+       ],
+       "answer": 0,
+       "explain": "Vendor assessment happens before the contract."
+      },
+      {
+       "type": "mc",
+       "q": "A vendor will store customer data. Which agreement sets uptime targets and penalties?",
+       "options": [
+        "SLA",
+        "NDA",
+        "MOU",
+        "AUP"
+       ],
+       "answer": 0,
+       "explain": "The SLA covers service levels and remedies."
+      },
+      {
+       "type": "mc",
+       "q": "A company wants the right to check a vendor's security controls during the contract. What should the contract include?",
+       "options": [
+        "A right-to-audit clause",
+        "A non-compete clause",
+        "A warranty only",
+        "A marketing clause"
+       ],
+       "answer": 0,
+       "explain": "Right to audit allows the customer to verify controls."
       }
      ]
     },
@@ -5306,6 +6410,42 @@
        ],
        "answer": 0,
        "explain": "Automation keeps compliance checks continuous rather than yearly."
+      },
+      {
+       "type": "mc",
+       "q": "A company fails to report a breach to the regulator within the required time. What is the MOST likely consequence?",
+       "options": [
+        "Fines and sanctions",
+        "A faster network",
+        "Lower insurance premiums",
+        "Nothing"
+       ],
+       "answer": 0,
+       "explain": "Non-compliance brings penalties and reputation damage."
+      },
+      {
+       "type": "mc",
+       "q": "A company must keep financial records for seven years by law. Which concept is this?",
+       "options": [
+        "Data retention",
+        "Data minimisation",
+        "Data masking",
+        "Data sovereignty"
+       ],
+       "answer": 0,
+       "explain": "Retention rules set how long data is kept."
+      },
+      {
+       "type": "mc",
+       "q": "A hospital system must protect patient health records. Which type of data is this?",
+       "options": [
+        "PHI",
+        "PCI",
+        "Public",
+        "Intellectual property"
+       ],
+       "answer": 0,
+       "explain": "Health data tied to a person is PHI."
       }
      ]
     },
@@ -5449,6 +6589,42 @@
         ]
        ],
        "explain": "Team colours are used in exercise questions."
+      },
+      {
+       "type": "mc",
+       "q": "An outside firm checks the company's controls and issues a formal report for customers. What type of assessment is this?",
+       "options": [
+        "External audit / attestation",
+        "Internal self-assessment",
+        "Bug bounty",
+        "Tabletop exercise"
+       ],
+       "answer": 0,
+       "explain": "Independent auditors provide attestation."
+      },
+      {
+       "type": "mc",
+       "q": "Before a penetration test starts, what MUST be agreed in writing?",
+       "options": [
+        "The rules of engagement and scope",
+        "The tester's salary",
+        "The marketing plan",
+        "The office layout"
+       ],
+       "answer": 0,
+       "explain": "Written authorisation and scope protect both sides."
+      },
+      {
+       "type": "mc",
+       "q": "An internal team checks whether staff follow the password policy. What is this?",
+       "options": [
+        "An internal audit or compliance check",
+        "A pen test",
+        "A DDoS test",
+        "A tabletop exercise"
+       ],
+       "answer": 0,
+       "explain": "Audits check that controls and policies are followed."
       }
      ]
     },
@@ -5545,6 +6721,30 @@
        ],
        "answer": 0,
        "explain": "Rising report rates and falling click rates show real behaviour change."
+      },
+      {
+       "type": "mc",
+       "q": "The company sends fake phishing emails to staff and tracks who clicks. What is this?",
+       "options": [
+        "A phishing simulation campaign",
+        "A real attack",
+        "A pen test of the firewall",
+        "Spam"
+       ],
+       "answer": 0,
+       "explain": "Simulations measure and improve awareness."
+      },
+      {
+       "type": "mc",
+       "q": "A user reports a suspicious email to the security team. What is the BEST response?",
+       "options": [
+        "Thank them and investigate, so reporting is encouraged",
+        "Tell them to stop bothering IT",
+        "Ignore it",
+        "Delete their account"
+       ],
+       "answer": 0,
+       "explain": "Positive reinforcement builds a reporting culture."
       }
      ]
     }

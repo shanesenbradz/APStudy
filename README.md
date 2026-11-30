@@ -15,13 +15,14 @@ Older versions and release notes: [all releases](https://github.com/shanesenbrad
 
 ## What's inside
 
-- A+: 9 modules, 46 concepts, 322 practice questions, 215 flashcards
-- Linux+: 5 modules, 26 concepts, 322 practice questions, 208 flashcards
-- Project+: 5 modules, 29 concepts, 420 practice questions, 185 flashcards, including an ITT411 Major Project PBA prep module
-- Network+: 5 modules, 23 concepts, 322 practice questions, 138 flashcards, 6 terminal labs
-- Security+: 5 modules, 27 concepts, 322 practice questions, 162 flashcards, 5 terminal labs
+- A+: 9 modules, 46 concepts, 422 practice questions, 215 flashcards
+- Linux+: 5 modules, 26 concepts, 422 practice questions, 208 flashcards
+- Project+: 5 modules, 29 concepts, 520 practice questions, 185 flashcards, including an ITT411 Major Project PBA prep module
+- Network+: 5 modules, 23 concepts, 422 practice questions, 138 flashcards, 6 terminal labs
+- Security+: 5 modules, 27 concepts, 422 practice questions, 162 flashcards, 5 terminal labs
 - Switch courses in Settings, Course Library. Each course keeps its own progress
 - Learn, Flashcards and Quiz modes for every concept
+- 100 exam-style scenario questions per course, spread across the domains by exam weight
 - Multiple choice, true/false, matching, ordering, calculation and terminal lab questions
 - Put in order questions work by dragging or tapping
 - Checks GitHub about once a week for new and fixed questions (can be turned off)

@@ -1,7 +1,7 @@
 {
  "title": "Network+ Study Lab",
- "subtitle": "CompTIA Network+ N10-009 practice bank (322 questions)",
- "version": 1,
+ "subtitle": "CompTIA Network+ N10-009 practice bank (422 questions)",
+ "version": 2,
  "note": "Original practice questions with terminal labs and simulations. Not affiliated with CompTIA. Check the official N10-009 objectives before you book.",
  "modules": [
   {
@@ -219,6 +219,42 @@
         ]
        ],
        "explain": "Hubs repeat bits (L1), switches use MACs (L2), routers use IPs (L3) and a WAF reads application traffic (L7)."
+      },
+      {
+       "type": "mc",
+       "q": "A user can ping a web server by IP but the browser shows a TLS certificate error. At which OSI layer is the problem MOST likely?",
+       "options": [
+        "Layer 2",
+        "Layer 3",
+        "Layer 6/7",
+        "Layer 1"
+       ],
+       "answer": 2,
+       "explain": "Ping proves layers 1 to 3 work. Certificates and encryption sit in the upper layers (presentation and application)."
+      },
+      {
+       "type": "mc",
+       "q": "A switch forwards a frame using the destination MAC address. Which OSI layer is it working at?",
+       "options": [
+        "Layer 1",
+        "Layer 2",
+        "Layer 3",
+        "Layer 4"
+       ],
+       "answer": 1,
+       "explain": "MAC addresses and frames are layer 2, the data link layer."
+      },
+      {
+       "type": "mc",
+       "q": "A firewall rule blocks traffic to TCP port 3389. Which OSI layer does the port number belong to?",
+       "options": [
+        "Layer 3",
+        "Layer 4",
+        "Layer 5",
+        "Layer 7"
+       ],
+       "answer": 1,
+       "explain": "Ports are part of TCP and UDP, the transport layer."
       }
      ]
     },
@@ -472,6 +508,54 @@
        ],
        "answer": 0,
        "explain": "Port 587 is the submission port. Clients log in and upgrade to TLS with STARTTLS. Port 25 is server-to-server relay."
+      },
+      {
+       "type": "mc",
+       "q": "A tech can't reach a Linux server remotely with an encrypted shell. Which port should be open on the firewall?",
+       "options": [
+        "22",
+        "23",
+        "3389",
+        "445"
+       ],
+       "answer": 0,
+       "explain": "SSH uses TCP 22. Telnet uses 23 and isn't encrypted."
+      },
+      {
+       "type": "mc",
+       "q": "Users can browse by IP but not by name. Which port should the admin check between clients and the resolver?",
+       "options": [
+        "53",
+        "67",
+        "123",
+        "389"
+       ],
+       "answer": 0,
+       "explain": "DNS uses port 53 (UDP and TCP)."
+      },
+      {
+       "type": "mc",
+       "q": "Network devices are sending logs to a central collector, but nothing arrives. Which port is the collector MOST likely listening on?",
+       "options": [
+        "UDP 514",
+        "TCP 25",
+        "UDP 161",
+        "TCP 110"
+       ],
+       "answer": 0,
+       "explain": "Syslog uses UDP 514 by default. SNMP is 161 for polling."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants to monitor switches and receive traps when an interface goes down. Which ports are involved?",
+       "options": [
+        "161 and 162",
+        "20 and 21",
+        "67 and 68",
+        "137 and 139"
+       ],
+       "answer": 0,
+       "explain": "SNMP polls on UDP 161 and sends traps to UDP 162."
       }
      ]
     },
@@ -763,6 +847,66 @@
        "answer": 16,
        "unit": "",
        "explain": "Going from /24 to /28 borrows 4 bits. 2^4 = 16 subnets of 14 hosts each."
+      },
+      {
+       "type": "mc",
+       "q": "A branch needs 50 usable host addresses on one subnet with as little waste as possible. Which mask fits?",
+       "options": [
+        "/25",
+        "/26",
+        "/27",
+        "/28"
+       ],
+       "answer": 1,
+       "explain": "/26 gives 64 addresses, 62 usable. /27 gives only 30 usable."
+      },
+      {
+       "type": "mc",
+       "q": "A host is 192.168.10.70/27. What is its network address?",
+       "options": [
+        "192.168.10.0",
+        "192.168.10.32",
+        "192.168.10.64",
+        "192.168.10.96"
+       ],
+       "answer": 2,
+       "explain": "/27 blocks go in steps of 32: 0, 32, 64, 96. 70 falls in the .64 block."
+      },
+      {
+       "type": "mc",
+       "q": "Which address is the broadcast address for 10.1.1.0/28?",
+       "options": [
+        "10.1.1.15",
+        "10.1.1.16",
+        "10.1.1.14",
+        "10.1.1.255"
+       ],
+       "answer": 0,
+       "explain": "/28 has 16 addresses, .0 to .15. The last one, .15, is the broadcast."
+      },
+      {
+       "type": "mc",
+       "q": "A PC shows 169.254.33.10 with no gateway. What is the MOST likely cause?",
+       "options": [
+        "The DNS server is down",
+        "The PC couldn't reach a DHCP server",
+        "The IP is a static address",
+        "The default gateway is wrong"
+       ],
+       "answer": 1,
+       "explain": "169.254.x.x is APIPA, used when DHCP fails."
+      },
+      {
+       "type": "mc",
+       "q": "A point-to-point WAN link needs only two usable addresses. Which mask wastes the fewest addresses?",
+       "options": [
+        "/29",
+        "/30",
+        "/24",
+        "/28"
+       ],
+       "answer": 1,
+       "explain": "/30 gives exactly 2 usable hosts. /31 is also used on modern routers for point-to-point links."
       }
      ]
     },
@@ -926,6 +1070,42 @@
         ]
        ],
        "explain": "Global unicast is routable on the internet, link-local stays on the segment, unique local is like private IPv4, and ff marks multicast."
+      },
+      {
+       "type": "mc",
+       "q": "An IPv6 address starts with fe80::. What kind of address is it?",
+       "options": [
+        "Global unicast",
+        "Link-local",
+        "Multicast",
+        "Unique local"
+       ],
+       "answer": 1,
+       "explain": "fe80::/10 is link-local and only works on the local segment."
+      },
+      {
+       "type": "mc",
+       "q": "Which IPv6 address is the loopback?",
+       "options": [
+        "::1",
+        "fe80::1",
+        "ff02::1",
+        "2001:db8::1"
+       ],
+       "answer": 0,
+       "explain": "::1 is IPv6 loopback, like 127.0.0.1 in IPv4."
+      },
+      {
+       "type": "mc",
+       "q": "Which statement about IPv6 traffic types is TRUE?",
+       "options": [
+        "IPv6 uses broadcast like IPv4",
+        "IPv6 replaces broadcast with multicast",
+        "IPv6 has no multicast",
+        "IPv6 needs NAT for every host"
+       ],
+       "answer": 1,
+       "explain": "IPv6 has no broadcast. It uses multicast and anycast instead."
       }
      ]
     },
@@ -1173,6 +1353,54 @@
        ],
        "answer": 0,
        "explain": "A forward proxy acts for clients. A reverse proxy sits in front of servers."
+      },
+      {
+       "type": "mc",
+       "q": "A company wants one device that does firewalling, IPS, URL filtering and application awareness. What should it buy?",
+       "options": [
+        "A hub",
+        "A next-generation firewall",
+        "A layer 2 switch",
+        "A wireless controller"
+       ],
+       "answer": 1,
+       "explain": "An NGFW combines stateful firewalling with IPS and application inspection."
+      },
+      {
+       "type": "mc",
+       "q": "Branches want to use cheap broadband plus LTE and steer traffic by application from a central console. Which technology fits?",
+       "options": [
+        "SD-WAN",
+        "MPLS only",
+        "A hub-and-spoke VPN with static routes",
+        "Token ring"
+       ],
+       "answer": 0,
+       "explain": "SD-WAN uses multiple links and central policy to steer traffic."
+      },
+      {
+       "type": "mc",
+       "q": "Web servers sit in a separate zone that the internet can reach, while the internal LAN stays isolated. What is this zone?",
+       "options": [
+        "Screened subnet (DMZ)",
+        "VLAN 1",
+        "Intranet",
+        "Loopback"
+       ],
+       "answer": 0,
+       "explain": "A screened subnet hosts public-facing services away from the internal network."
+      },
+      {
+       "type": "mc",
+       "q": "A cloud team wants to connect two VPCs privately inside the provider's network. What should they use?",
+       "options": [
+        "VPC peering",
+        "A public IP on every server",
+        "A hub",
+        "Port mirroring"
+       ],
+       "answer": 0,
+       "explain": "Peering connects VPCs privately without going over the internet."
       }
      ]
     },
@@ -1388,6 +1616,54 @@
        ],
        "answer": 0,
        "explain": "A console or rollover cable connects to the switch console port, often through a USB-to-serial adapter."
+      },
+      {
+       "type": "mc",
+       "q": "A tech must connect a modem to a cable TV wall outlet. Which connector is used?",
+       "options": [
+        "F-type on coax",
+        "RJ45",
+        "LC",
+        "RJ11"
+       ],
+       "answer": 0,
+       "explain": "Cable broadband uses coaxial cable with F-type connectors."
+      },
+      {
+       "type": "mc",
+       "q": "A patch cable plugged into a fibre port shows no link. One end is SC, the other is LC. What is wrong?",
+       "options": [
+        "The connector type doesn't match the port",
+        "The VLAN is wrong",
+        "DNS is down",
+        "The PoE budget is used up"
+       ],
+       "answer": 0,
+       "explain": "The cable's connectors must match the ports, or use the right adapter."
+      },
+      {
+       "type": "mc",
+       "q": "A run of 85 m of copper keeps dropping to 100 Mbps near heavy machinery. What is the BEST fix?",
+       "options": [
+        "Use shielded cable (STP) or move to fibre",
+        "Use a longer cable",
+        "Add a hub",
+        "Change the VLAN"
+       ],
+       "answer": 0,
+       "explain": "EMI from machinery affects UTP. Shielding or fibre stops the interference."
+      },
+      {
+       "type": "mc",
+       "q": "Which connector is used for single-mode fibre in modern small form factor ports?",
+       "options": [
+        "LC",
+        "RJ45",
+        "F-type",
+        "Molex"
+       ],
+       "answer": 0,
+       "explain": "LC is the common small fibre connector on SFP modules."
       }
      ]
     }
@@ -1612,6 +1888,66 @@
        ],
        "answer": 0,
        "explain": "S means static and the asterisk marks the candidate default route."
+      },
+      {
+       "type": "mc",
+       "q": "A router has a static route and an OSPF route to the same network. Which is used by default?",
+       "options": [
+        "The OSPF route, because it's dynamic",
+        "The static route, because of its lower administrative distance",
+        "Both equally",
+        "Whichever was added last"
+       ],
+       "answer": 1,
+       "explain": "Static routes have AD 1, OSPF has 110. Lower AD wins."
+      },
+      {
+       "type": "mc",
+       "q": "A branch router has no route for 172.20.5.0/24 but has a default route to the ISP. Where does a packet for 172.20.5.9 go?",
+       "options": [
+        "Out the default route",
+        "It is dropped immediately",
+        "Back to the sender",
+        "To every interface"
+       ],
+       "answer": 0,
+       "explain": "When no specific route matches, the default route is used."
+      },
+      {
+       "type": "mc",
+       "q": "200 users share one public IP to reach the internet. What is being used?",
+       "options": [
+        "Static NAT",
+        "PAT (NAT overload)",
+        "Port mirroring",
+        "VRRP"
+       ],
+       "answer": 1,
+       "explain": "PAT maps many private addresses to one public IP using different ports."
+      },
+      {
+       "type": "mc",
+       "q": "Two companies' networks must exchange routes over the internet between their autonomous systems. Which protocol is used?",
+       "options": [
+        "RIP",
+        "OSPF",
+        "BGP",
+        "EIGRP"
+       ],
+       "answer": 2,
+       "explain": "BGP is the exterior gateway protocol between autonomous systems."
+      },
+      {
+       "type": "mc",
+       "q": "Hosts need their default gateway to keep working if one router fails. Which protocol helps?",
+       "options": [
+        "FHRP such as VRRP or HSRP",
+        "STP",
+        "LACP",
+        "DHCP relay"
+       ],
+       "answer": 0,
+       "explain": "First hop redundancy protocols share a virtual gateway IP between routers."
       }
      ]
     },
@@ -1847,6 +2183,78 @@
        ],
        "answer": 0,
        "explain": "Priority (default 32768) is compared first. The MAC address only breaks ties."
+      },
+      {
+       "type": "mc",
+       "q": "Two PCs on the same switch are in VLAN 10 and VLAN 20. They can't ping each other. What is needed?",
+       "options": [
+        "A crossover cable",
+        "A router or layer 3 switch to route between VLANs",
+        "A bigger switch",
+        "PoE"
+       ],
+       "answer": 1,
+       "explain": "Different VLANs are different subnets, so traffic must be routed."
+      },
+      {
+       "type": "mc",
+       "q": "A trunk link between two switches works, but VLAN 30 traffic doesn't pass. What should be checked FIRST?",
+       "options": [
+        "Whether VLAN 30 is allowed on the trunk",
+        "The PoE budget",
+        "The DNS server",
+        "The NTP source"
+       ],
+       "answer": 0,
+       "explain": "Trunks can filter VLANs. Check the allowed VLAN list."
+      },
+      {
+       "type": "mc",
+       "q": "After a new cable is added between two switches, the network slows to a crawl and switch CPUs spike. What is the MOST likely cause?",
+       "options": [
+        "A switching loop because STP is off",
+        "A DNS failure",
+        "A bad DHCP scope",
+        "An expired certificate"
+       ],
+       "answer": 0,
+       "explain": "A loop without STP causes broadcast storms."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants to bundle four 1 Gbps links between two switches into one logical link. Which protocol?",
+       "options": [
+        "LACP",
+        "STP",
+        "VTP",
+        "ARP"
+       ],
+       "answer": 0,
+       "explain": "LACP (802.3ad) aggregates links for bandwidth and redundancy."
+      },
+      {
+       "type": "mc",
+       "q": "A switch logs 'native VLAN mismatch' on a trunk. What is the risk?",
+       "options": [
+        "Untagged traffic lands in the wrong VLAN",
+        "The switch loses power",
+        "DNS stops",
+        "The port runs at half duplex"
+       ],
+       "answer": 0,
+       "explain": "Mismatched native VLANs leak untagged traffic between VLANs."
+      },
+      {
+       "type": "mc",
+       "q": "A tech wants to copy all traffic from one port to a port where an IDS is connected. What should she configure?",
+       "options": [
+        "Port mirroring (SPAN)",
+        "Port security",
+        "A trunk",
+        "Jumbo frames"
+       ],
+       "answer": 0,
+       "explain": "Port mirroring sends a copy of traffic to a monitoring port."
       }
      ]
     },
@@ -2094,6 +2502,78 @@
        ],
        "answer": 0,
        "explain": "PEAP builds a TLS tunnel to protect the inner username and password exchange."
+      },
+      {
+       "type": "mc",
+       "q": "Users in a busy office complain of slow Wi-Fi on 2.4 GHz. Nearby APs use channels 1, 3 and 6. What should the admin do?",
+       "options": [
+        "Use only channels 1, 6 and 11",
+        "Raise the power on all APs",
+        "Switch every AP to channel 3",
+        "Turn off WPA3"
+       ],
+       "answer": 0,
+       "explain": "In 2.4 GHz only 1, 6 and 11 don't overlap."
+      },
+      {
+       "type": "mc",
+       "q": "A warehouse needs Wi-Fi that reaches far through shelving. Which band travels further?",
+       "options": [
+        "2.4 GHz",
+        "5 GHz",
+        "6 GHz",
+        "60 GHz"
+       ],
+       "answer": 0,
+       "explain": "Lower frequencies travel further and pass through obstacles better."
+      },
+      {
+       "type": "mc",
+       "q": "An AP in a hospital corridor is set to maximum power and clients far away connect but can't send data reliably. What is the likely cause?",
+       "options": [
+        "Asymmetric power: clients hear the AP but the AP can't hear them",
+        "WPA3 is too strong",
+        "The SSID is too long",
+        "DHCP lease too long"
+       ],
+       "answer": 0,
+       "explain": "Lowering AP power and adding APs matches coverage to client power."
+      },
+      {
+       "type": "mc",
+       "q": "A site survey shows two APs on the same 5 GHz channel next to each other. What is the BEST fix?",
+       "options": [
+        "Put them on non-overlapping channels",
+        "Turn both to max power",
+        "Disable 5 GHz",
+        "Hide both SSIDs"
+       ],
+       "answer": 0,
+       "explain": "Same-channel neighbours cause contention."
+      },
+      {
+       "type": "mc",
+       "q": "Guests should get internet access but never reach internal servers. What is BEST?",
+       "options": [
+        "A separate guest SSID on an isolated VLAN with a captive portal",
+        "Share the staff password",
+        "Turn off SSID broadcast",
+        "MAC filtering only"
+       ],
+       "answer": 0,
+       "explain": "Isolate guests by SSID and VLAN, and use a portal for terms."
+      },
+      {
+       "type": "mc",
+       "q": "A new AP is installed but no one can see its network. The tech suspects interference from a microwave. Which tool helps confirm?",
+       "options": [
+        "Spectrum analyzer",
+        "Cable tester",
+        "Toner probe",
+        "Loopback plug"
+       ],
+       "answer": 0,
+       "explain": "A spectrum analyzer shows RF interference."
       }
      ]
     },
@@ -2325,6 +2805,42 @@
        ],
        "answer": 0,
        "explain": "The UPS keeps power up for the seconds or minutes the generator needs to start."
+      },
+      {
+       "type": "mc",
+       "q": "A switch has a 370 W PoE budget. Twelve cameras each draw 25.5 W and four APs each draw 30 W. What happens?",
+       "options": [
+        "Everything powers on",
+        "Some devices won't get power because the total exceeds the budget",
+        "The switch upgrades its PSU",
+        "The devices run on battery"
+       ],
+       "answer": 1,
+       "explain": "12 x 25.5 = 306 W, plus 4 x 30 = 120 W, gives 426 W. That exceeds 370 W."
+      },
+      {
+       "type": "mc",
+       "q": "A rack is getting too hot. Servers pull air in at the front. How should the room be laid out?",
+       "options": [
+        "Hot aisle / cold aisle with fronts facing the cold aisle",
+        "Fronts facing the back of the next rack",
+        "Servers sideways",
+        "Fans pointing at each other"
+       ],
+       "answer": 0,
+       "explain": "Hot and cold aisles stop exhaust air being sucked back in."
+      },
+      {
+       "type": "mc",
+       "q": "A new rack must spread power from two circuits so one failing doesn't drop servers with dual PSUs. What should be used?",
+       "options": [
+        "Two PDUs on separate circuits, one feeding each PSU",
+        "One power strip",
+        "A single UPS outlet",
+        "A KVM switch"
+       ],
+       "answer": 0,
+       "explain": "Redundant power paths keep dual-PSU servers up."
       }
      ]
     }
@@ -2521,6 +3037,42 @@
        ],
        "answer": 0,
        "explain": "The asset inventory tracks each device through its life cycle."
+      },
+      {
+       "type": "mc",
+       "q": "A tech needs to know which switch port a server is patched into. Which document should show this?",
+       "options": [
+        "Physical network diagram",
+        "Logical diagram",
+        "SLA",
+        "AUP"
+       ],
+       "answer": 0,
+       "explain": "Physical diagrams show cabling, racks and ports. Logical diagrams show subnets and routing."
+      },
+      {
+       "type": "mc",
+       "q": "A firmware update must go on all core switches. What should happen before the change?",
+       "options": [
+        "Approval through change management with a rollback plan",
+        "Apply it during business hours with no notice",
+        "Skip the backup",
+        "Let the vendor apply it remotely without approval"
+       ],
+       "answer": 0,
+       "explain": "Production changes go through change management with a backout plan."
+      },
+      {
+       "type": "mc",
+       "q": "A switch model reaches end of support next year. Where should this be tracked?",
+       "options": [
+        "Asset inventory and life cycle records",
+        "The DNS zone",
+        "The DHCP scope",
+        "The syslog server"
+       ],
+       "answer": 0,
+       "explain": "Life cycle management tracks EOL and EOS dates for planning replacements."
       }
      ]
     },
@@ -2737,6 +3289,54 @@
        ],
        "answer": 0,
        "explain": "Flow data shows which hosts and applications fill the link before you decide on a fix."
+      },
+      {
+       "type": "mc",
+       "q": "An admin wants to see which applications use the most bandwidth on a WAN link. Which data source helps MOST?",
+       "options": [
+        "NetFlow or sFlow records",
+        "Ping results",
+        "The ARP table",
+        "Interface descriptions"
+       ],
+       "answer": 0,
+       "explain": "Flow data shows who is talking to whom and how much."
+      },
+      {
+       "type": "mc",
+       "q": "Users report the network is 'slow sometimes'. The admin has no data from before. What should be set up FIRST?",
+       "options": [
+        "A baseline of normal performance",
+        "A new core switch",
+        "A DNS change",
+        "A new VLAN"
+       ],
+       "answer": 0,
+       "explain": "You need a baseline to know what 'normal' looks like."
+      },
+      {
+       "type": "mc",
+       "q": "A SIEM shows hundreds of failed logins from one IP in a minute. What does this suggest?",
+       "options": [
+        "A brute-force attempt",
+        "A DHCP failure",
+        "A cable fault",
+        "Normal activity"
+       ],
+       "answer": 0,
+       "explain": "Many failed logins from one source point to password guessing."
+      },
+      {
+       "type": "mc",
+       "q": "An admin gets an SNMP trap that an interface on a core switch went down. What sent this?",
+       "options": [
+        "The switch's SNMP agent",
+        "The DHCP server",
+        "The DNS resolver",
+        "A user's browser"
+       ],
+       "answer": 0,
+       "explain": "Agents send traps to the manager on UDP 162."
       }
      ]
     },
@@ -2925,6 +3525,54 @@
        ],
        "answer": 0,
        "explain": "NIC teaming joins two or more NICs so one can fail without losing the connection."
+      },
+      {
+       "type": "mc",
+       "q": "A company can lose at most 1 hour of data and must be back in 4 hours. Which pair is correct?",
+       "options": [
+        "RPO 1 hour, RTO 4 hours",
+        "RTO 1 hour, RPO 4 hours",
+        "MTTR 1 hour, MTBF 4 hours",
+        "SLA 1 hour, SLE 4 hours"
+       ],
+       "answer": 0,
+       "explain": "RPO is acceptable data loss. RTO is acceptable downtime."
+      },
+      {
+       "type": "mc",
+       "q": "A DR site has power, network and hardware, but data must be restored from backup before it can run. What type of site is this?",
+       "options": [
+        "Hot",
+        "Warm",
+        "Cold",
+        "Mobile"
+       ],
+       "answer": 1,
+       "explain": "Warm sites have equipment but need data restored. Hot sites are ready to go."
+      },
+      {
+       "type": "mc",
+       "q": "A backup taken every night at midnight lets the company restore data up to midnight. A failure at 5 PM loses a day's work. Which metric is too high?",
+       "options": [
+        "RPO",
+        "RTO",
+        "MTBF",
+        "SLA"
+       ],
+       "answer": 0,
+       "explain": "RPO is how much data can be lost. Back up more often to lower it."
+      },
+      {
+       "type": "mc",
+       "q": "Which backup approach is fastest to restore but uses the most storage each night?",
+       "options": [
+        "Full",
+        "Incremental",
+        "Differential",
+        "Snapshot of logs only"
+       ],
+       "answer": 0,
+       "explain": "A full backup restores in one step but copies everything each time."
       }
      ]
     },
@@ -3152,6 +3800,66 @@
        ],
        "answer": 0,
        "explain": "Resolvers cache records for their time to live. Lowering the TTL before a change speeds things up."
+      },
+      {
+       "type": "mc",
+       "q": "A new subnet's PCs can't get addresses. The DHCP server is on another subnet. What is MOST likely missing?",
+       "options": [
+        "A DHCP relay (IP helper) on the router",
+        "A DNS A record",
+        "An NTP server",
+        "A trunk port"
+       ],
+       "answer": 0,
+       "explain": "DHCP uses broadcasts that routers don't forward without a relay."
+      },
+      {
+       "type": "mc",
+       "q": "Users get IP addresses but some get 'address conflict' warnings. A printer was given a static IP inside the scope. What fixes this?",
+       "options": [
+        "Add an exclusion or reservation for the printer",
+        "Shorten the lease to 1 minute",
+        "Turn off DNS",
+        "Use APIPA"
+       ],
+       "answer": 0,
+       "explain": "Exclude static addresses from the scope or use a reservation."
+      },
+      {
+       "type": "mc",
+       "q": "A reverse lookup of a server's IP returns no name, and an email server rejects it. Which record is missing?",
+       "options": [
+        "PTR",
+        "MX",
+        "TXT",
+        "AAAA"
+       ],
+       "answer": 0,
+       "explain": "PTR records map IP to name."
+      },
+      {
+       "type": "mc",
+       "q": "Kerberos logins fail across the domain and logs show time differences of 10 minutes. What should be fixed?",
+       "options": [
+        "NTP synchronisation",
+        "The DHCP lease time",
+        "The DNS TTL",
+        "The VLAN tag"
+       ],
+       "answer": 0,
+       "explain": "Kerberos needs clocks within a few minutes. Fix NTP."
+      },
+      {
+       "type": "mc",
+       "q": "A website moved to a new IP, but some users still reach the old one for hours. What explains this?",
+       "options": [
+        "Cached DNS records still within their TTL",
+        "A bad cable",
+        "STP blocking",
+        "A duplex mismatch"
+       ],
+       "answer": 0,
+       "explain": "Resolvers cache records until the TTL expires."
       }
      ]
     },
@@ -3298,6 +4006,42 @@
         ]
        ],
        "explain": "Pick the method that is secure and fits the job."
+      },
+      {
+       "type": "mc",
+       "q": "Admins need to manage switches over an encrypted connection from a dedicated network that users can't reach. What is this?",
+       "options": [
+        "Out-of-band management",
+        "In-band Telnet",
+        "A guest VLAN",
+        "A captive portal"
+       ],
+       "answer": 0,
+       "explain": "Out-of-band management keeps admin traffic separate from user traffic."
+      },
+      {
+       "type": "mc",
+       "q": "Remote staff need secure access to internal apps only. Internet traffic should go straight out from home. Which VPN setup is this?",
+       "options": [
+        "Split tunnel",
+        "Full tunnel",
+        "Clientless SSL only",
+        "Site-to-site"
+       ],
+       "answer": 0,
+       "explain": "Split tunnel sends only corporate traffic through the VPN."
+      },
+      {
+       "type": "mc",
+       "q": "Admins must reach servers in a secure zone through one hardened, logged entry point. What should be used?",
+       "options": [
+        "A jump box (bastion host)",
+        "A public RDP port",
+        "A hub",
+        "Telnet"
+       ],
+       "answer": 0,
+       "explain": "A jump box centralises and audits admin access."
       }
      ]
     }
@@ -3518,6 +4262,54 @@
        ],
        "answer": 0,
        "explain": "Full disk encryption protects stored data at rest."
+      },
+      {
+       "type": "mc",
+       "q": "A company's policy is never trust, always verify, with every request authenticated no matter where it comes from. Which model is this?",
+       "options": [
+        "Zero trust",
+        "Perimeter only",
+        "Defence by obscurity",
+        "Implicit trust"
+       ],
+       "answer": 0,
+       "explain": "Zero trust checks every access request, inside or outside the network."
+      },
+      {
+       "type": "mc",
+       "q": "A file server's data must not be changed without permission. Which part of the CIA triad is this?",
+       "options": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Authentication"
+       ],
+       "answer": 1,
+       "explain": "Integrity means data is accurate and only changed by authorised people."
+      },
+      {
+       "type": "mc",
+       "q": "A user logs in with a password and a code from an authenticator app. What is being used?",
+       "options": [
+        "MFA",
+        "SSO only",
+        "Biometrics only",
+        "Least privilege"
+       ],
+       "answer": 0,
+       "explain": "Something you know plus something you have is MFA."
+      },
+      {
+       "type": "mc",
+       "q": "A guest kiosk should only reach the internet, never the HR server. Which principle is this?",
+       "options": [
+        "Least privilege",
+        "Separation of duties",
+        "Non-repudiation",
+        "Defence in depth only"
+       ],
+       "answer": 0,
+       "explain": "Give only the access needed."
       }
      ]
     },
@@ -3754,6 +4546,78 @@
        ],
        "answer": 0,
        "explain": "The files still exist but nobody can use them. Many ransomware groups also steal data, which hurts confidentiality too."
+      },
+      {
+       "type": "mc",
+       "q": "Users get the wrong default gateway and their traffic passes through an unknown device. Logs show a rogue server handing out leases. What attack is this?",
+       "options": [
+        "Rogue DHCP",
+        "DNS poisoning",
+        "VLAN hopping",
+        "Deauthentication"
+       ],
+       "answer": 0,
+       "explain": "A rogue DHCP server can set itself as gateway. DHCP snooping stops it."
+      },
+      {
+       "type": "mc",
+       "q": "An attacker captures a valid login exchange and sends it again later to get in. What is this?",
+       "options": [
+        "Replay attack",
+        "Phishing",
+        "MAC flooding",
+        "War driving"
+       ],
+       "answer": 0,
+       "explain": "Replay reuses captured data. Timestamps and nonces stop it."
+      },
+      {
+       "type": "mc",
+       "q": "An attacker sets up an AP with the same SSID as the company Wi-Fi in the lobby. What is this?",
+       "options": [
+        "Evil twin",
+        "Bluejacking",
+        "War driving",
+        "Tailgating"
+       ],
+       "answer": 0,
+       "explain": "An evil twin mimics a real network to capture credentials."
+      },
+      {
+       "type": "mc",
+       "q": "A caller pretends to be from the ISP and asks the network admin for the router's password. What is this?",
+       "options": [
+        "Social engineering (vishing)",
+        "DNS poisoning",
+        "Evil twin",
+        "VLAN hopping"
+       ],
+       "answer": 0,
+       "explain": "Attackers exploit trust over the phone."
+      },
+      {
+       "type": "mc",
+       "q": "Users typing the bank's address are sent to a fake site, and the local DNS cache shows the wrong IP. What attack is this?",
+       "options": [
+        "DNS poisoning",
+        "ARP spoofing",
+        "DDoS",
+        "Rogue DHCP"
+       ],
+       "answer": 0,
+       "explain": "Poisoned DNS records redirect users."
+      },
+      {
+       "type": "mc",
+       "q": "An attacker sends double-tagged frames to reach a VLAN he shouldn't. What should the admin change?",
+       "options": [
+        "Use an unused VLAN as the native VLAN and disable auto-trunking",
+        "Turn off STP",
+        "Raise the DHCP lease time",
+        "Use WEP"
+       ],
+       "answer": 0,
+       "explain": "VLAN hopping relies on the native VLAN and DTP. Change and disable them."
       }
      ]
     },
@@ -3972,6 +4836,54 @@
        ],
        "answer": 0,
        "explain": "SSIDs still appear in probe and association frames, and MACs are easy to spoof. Use WPA3 and 802.1X instead."
+      },
+      {
+       "type": "mc",
+       "q": "Unused switch ports in a lobby could let a visitor plug in. What is the BEST quick fix?",
+       "options": [
+        "Shut down unused ports and put them in an unused VLAN",
+        "Label them",
+        "Raise their speed",
+        "Enable PoE"
+       ],
+       "answer": 0,
+       "explain": "Disable what isn't used."
+      },
+      {
+       "type": "mc",
+       "q": "Before a laptop joins the network, the company wants to check it has current patches and antivirus. What should it use?",
+       "options": [
+        "Network access control (NAC)",
+        "A proxy",
+        "A DMZ",
+        "A hub"
+       ],
+       "answer": 0,
+       "explain": "NAC checks device posture before granting access."
+      },
+      {
+       "type": "mc",
+       "q": "Switches still use their default admin passwords and Telnet. What should be done?",
+       "options": [
+        "Change default credentials and use SSH instead of Telnet",
+        "Leave them, they're inside the network",
+        "Disable logging",
+        "Turn off the firewall"
+       ],
+       "answer": 0,
+       "explain": "Default credentials and plain-text management are easy targets."
+      },
+      {
+       "type": "mc",
+       "q": "Only the IP phones and PCs at each desk should connect to a switch port. Which feature limits this?",
+       "options": [
+        "Port security with a MAC limit, or 802.1X",
+        "Jumbo frames",
+        "LACP",
+        "QoS"
+       ],
+       "answer": 0,
+       "explain": "Port security and 802.1X control what can connect."
       }
      ]
     }
@@ -4135,6 +5047,54 @@
        ],
        "answer": 0,
        "explain": "Escalating is part of steps 3 and 5 when the fix is beyond your control."
+      },
+      {
+       "type": "mc",
+       "q": "A user reports no internet. The tech has gathered information and questioned the user. What is the NEXT step?",
+       "options": [
+        "Establish a theory of probable cause",
+        "Implement the solution",
+        "Document findings",
+        "Verify full system functionality"
+       ],
+       "answer": 0,
+       "explain": "Identify the problem, establish a theory, test it, plan, implement, verify, document."
+      },
+      {
+       "type": "mc",
+       "q": "A tech's theory is a bad patch cable. She swaps the cable and the link comes up. What should she do NEXT?",
+       "options": [
+        "Verify full system functionality and add preventive measures if needed",
+        "Close the ticket without testing",
+        "Escalate to the vendor",
+        "Document it before testing"
+       ],
+       "answer": 0,
+       "explain": "After implementing, verify everything works, then document."
+      },
+      {
+       "type": "mc",
+       "q": "The tech's first theory is disproved. What should he do?",
+       "options": [
+        "Establish a new theory or escalate",
+        "Give up",
+        "Implement the original fix anyway",
+        "Document and close"
+       ],
+       "answer": 0,
+       "explain": "If the theory fails, form another or escalate."
+      },
+      {
+       "type": "mc",
+       "q": "A change to fix a WAN issue could cause downtime. What should the tech do before implementing?",
+       "options": [
+        "Plan the action and consider the impact, including change approval",
+        "Make the change immediately",
+        "Skip testing",
+        "Ask the user to do it"
+       ],
+       "answer": 0,
+       "explain": "Plan the fix and identify effects before putting it in place."
       }
      ]
     },
@@ -4323,6 +5283,66 @@
        ],
        "answer": 0,
        "explain": "Bending fibre too tightly lets light leak out and raises loss."
+      },
+      {
+       "type": "mc",
+       "q": "A link shows late collisions and slow transfers. One end is set to full duplex and the other to half. What is this?",
+       "options": [
+        "A duplex mismatch",
+        "A VLAN mismatch",
+        "A DNS error",
+        "PoE overload"
+       ],
+       "answer": 0,
+       "explain": "Set both ends to auto or to the same setting."
+      },
+      {
+       "type": "mc",
+       "q": "A newly terminated cable works at 100 Mbps but not at 1 Gbps. What is the MOST likely cause?",
+       "options": [
+        "Poor termination, such as split pairs or untwisted wire",
+        "A DHCP problem",
+        "Wrong SSID",
+        "Expired certificate"
+       ],
+       "answer": 0,
+       "explain": "Gigabit uses all four pairs. A bad termination often drops it to 100 Mbps."
+      },
+      {
+       "type": "mc",
+       "q": "A tech needs to find which patch panel port a wall jack connects to. Which tool is BEST?",
+       "options": [
+        "Toner and probe",
+        "Spectrum analyzer",
+        "Loopback plug",
+        "OTDR"
+       ],
+       "answer": 0,
+       "explain": "A toner and probe trace a cable to its other end."
+      },
+      {
+       "type": "mc",
+       "q": "A fibre link shows high light loss. Which tool shows where along the run the problem is?",
+       "options": [
+        "OTDR",
+        "Multimeter",
+        "Cable stripper",
+        "Wi-Fi analyzer"
+       ],
+       "answer": 0,
+       "explain": "An OTDR finds the distance to breaks and bad splices."
+      },
+      {
+       "type": "mc",
+       "q": "A switch port is err-disabled after a user plugged in a small hub. What MOST likely triggered it?",
+       "options": [
+        "Port security or BPDU guard",
+        "DNS timeout",
+        "NTP drift",
+        "DHCP lease expiry"
+       ],
+       "answer": 0,
+       "explain": "Port security or BPDU guard shut the port when it saw extra MACs or switch traffic."
       }
      ]
     },
@@ -4728,6 +5748,78 @@
        ],
        "explain": "Pings to 8.8.8.8 work, so routing and the internet link are fine. Name lookups fail, and ipconfig /all shows the DNS server 192.168.1.250, which does not answer. A query sent straight to 192.168.1.10 works. The DHCP option for DNS servers is wrong and should list 192.168.1.10 and 192.168.1.11.",
        "help": "Commands: ipconfig, ipconfig /all, ipconfig /flushdns, ping <ip or name>, nslookup <name>, nslookup <name> <server>, cls"
+      },
+      {
+       "type": "mc",
+       "q": "Users on one VLAN can reach local servers but not the internet. Other VLANs are fine. What should be checked FIRST?",
+       "options": [
+        "The default gateway or route for that VLAN",
+        "Every user's browser",
+        "The PoE budget",
+        "Fibre cleanliness"
+       ],
+       "answer": 0,
+       "explain": "Local works but remote doesn't, so look at the gateway and routing."
+      },
+      {
+       "type": "mc",
+       "q": "Two PCs show 'duplicate IP address'. What is the MOST likely cause?",
+       "options": [
+        "A static IP set inside the DHCP range",
+        "A bad DNS record",
+        "Wrong SSID",
+        "STP blocking"
+       ],
+       "answer": 0,
+       "explain": "Static addresses inside the scope collide with leases."
+      },
+      {
+       "type": "mc",
+       "q": "Large file transfers over a VPN fail, but small web pages load. What is the MOST likely cause?",
+       "options": [
+        "MTU or fragmentation problem",
+        "Wrong DNS server",
+        "Duplex mismatch on Wi-Fi",
+        "APIPA"
+       ],
+       "answer": 0,
+       "explain": "VPN headers reduce usable MTU. Large packets that can't fragment get dropped."
+      },
+      {
+       "type": "mc",
+       "q": "An IPv6-only client network must reach an old IPv4-only server. Which transition method lets them talk?",
+       "options": [
+        "NAT64 with DNS64",
+        "Dual stack on the client only",
+        "APIPA",
+        "Port mirroring"
+       ],
+       "answer": 0,
+       "explain": "NAT64 translates between IPv6 clients and IPv4 servers. Dual stack needs IPv4 on the client too."
+      },
+      {
+       "type": "mc",
+       "q": "Users can reach google.com by IP but not by name. Which command helps confirm the cause?",
+       "options": [
+        "nslookup or dig",
+        "arp -a",
+        "netstat -r",
+        "ipconfig /release"
+       ],
+       "answer": 0,
+       "explain": "Name resolution tools test DNS directly."
+      },
+      {
+       "type": "mc",
+       "q": "After adding a new route, some traffic loops between two routers until TTL expires. What does traceroute show?",
+       "options": [
+        "The same two hops repeating",
+        "Only one hop",
+        "No hops at all",
+        "A DNS error"
+       ],
+       "answer": 0,
+       "explain": "A routing loop shows hops bouncing between the same routers."
       }
      ]
     },
@@ -4916,6 +6008,66 @@
         ]
        ],
        "explain": "Performance questions test these terms."
+      },
+      {
+       "type": "mc",
+       "q": "VoIP calls are choppy while large backups run. What should be configured?",
+       "options": [
+        "QoS to prioritise voice traffic",
+        "A longer DHCP lease",
+        "A new SSID",
+        "Jumbo frames on phones"
+       ],
+       "answer": 0,
+       "explain": "QoS gives real-time traffic priority over bulk transfers."
+      },
+      {
+       "type": "mc",
+       "q": "Calls have uneven delay between packets that makes voices garble. Which term is this?",
+       "options": [
+        "Jitter",
+        "Latency",
+        "Bandwidth",
+        "Attenuation"
+       ],
+       "answer": 0,
+       "explain": "Jitter is variation in packet delay."
+      },
+      {
+       "type": "mc",
+       "q": "Users far from the AP connect but get very slow speeds. Signal is -82 dBm. What is the MOST likely cause?",
+       "options": [
+        "Weak signal causing low data rates",
+        "DNS failure",
+        "Wrong VLAN",
+        "Expired certificate"
+       ],
+       "answer": 0,
+       "explain": "Around -67 dBm or better is good for data. -82 dBm is weak."
+      },
+      {
+       "type": "mc",
+       "q": "A conference room has 60 laptops on one AP and everyone is slow. What is the BEST fix?",
+       "options": [
+        "Add APs or capacity to spread the clients",
+        "Turn the AP power to max",
+        "Use 2.4 GHz only",
+        "Disable WPA3"
+       ],
+       "answer": 0,
+       "explain": "Too many clients on one AP is a capacity problem."
+      },
+      {
+       "type": "mc",
+       "q": "A WAN link runs at 98% use during the day. What is the MOST likely symptom?",
+       "options": [
+        "Congestion causing latency and drops",
+        "APIPA addresses",
+        "Certificate errors",
+        "Duplex mismatch"
+       ],
+       "answer": 0,
+       "explain": "A saturated link queues and drops packets."
       }
      ]
     },
@@ -5567,6 +6719,54 @@
        ],
        "answer": 0,
        "explain": "flushdns empties the local resolver cache so the next lookup asks the DNS server again."
+      },
+      {
+       "type": "mc",
+       "q": "A tech wants to see each hop and where latency jumps between a branch and HQ. Which command?",
+       "options": [
+        "tracert / traceroute",
+        "ipconfig",
+        "nslookup",
+        "arp"
+       ],
+       "answer": 0,
+       "explain": "Traceroute lists each hop and its round-trip time."
+      },
+      {
+       "type": "mc",
+       "q": "A tech needs to see which ports a server is listening on. Which command helps?",
+       "options": [
+        "netstat or ss",
+        "ping",
+        "nslookup",
+        "route print"
+       ],
+       "answer": 0,
+       "explain": "netstat and ss show listening ports and connections."
+      },
+      {
+       "type": "mc",
+       "q": "A switch shows a device's MAC on port 14. The tech wants the device's IP. What should she check?",
+       "options": [
+        "The ARP table on the router or layer 3 switch",
+        "The DNS SOA record",
+        "The SSID list",
+        "The PoE budget"
+       ],
+       "answer": 0,
+       "explain": "ARP maps IP to MAC."
+      },
+      {
+       "type": "mc",
+       "q": "A tech needs to capture and read the packets of a failing TLS handshake. Which tool?",
+       "options": [
+        "A protocol analyzer such as Wireshark",
+        "A cable tester",
+        "A toner",
+        "A punchdown tool"
+       ],
+       "answer": 0,
+       "explain": "Packet capture shows exactly what was sent and received."
       }
      ]
     }
