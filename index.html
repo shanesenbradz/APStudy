@@ -7762,8 +7762,8 @@ window.BUILTIN_COURSES = [
   "color": "#C2410C",
   "data": {
    "title": "Project+ Study Lab",
-   "subtitle": "CompTIA Project+ PK0-005 practice bank (322 questions)",
-   "version": 1,
+   "subtitle": "CompTIA Project+ PK0-005 practice bank (420 questions), plus ITT411 PBA prep",
+   "version": 2,
    "note": "Original practice questions written for beginners. Not affiliated with CompTIA. Check the official PK0-005 objectives before you book.",
    "modules": [
     {
@@ -12451,6 +12451,1845 @@ window.BUILTIN_COURSES = [
           ]
          ],
          "explain": "Every security control supports one or more of these three goals."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pp-itt411",
+     "title": "ITT411 PBA Prep",
+     "exam": "ITT411 Major Project PBA · Thu 3 Dec 2026",
+     "color": "#B45309",
+     "concepts": [
+      {
+       "id": "pba-tactics",
+       "title": "Exam Plan and Tactics",
+       "learn": {
+        "idea": "The ITT411 Major Project PBA opens Thursday 3 December 2026, 6:00 to 10:00 PM. Once you start you get 2 hours, and it's marked out of 40 (36 to 40 exceeds the standard, 30 to 35 meets it).",
+        "points": [
+         "2 hours across 9 competencies is about 12 minutes each. Move on if one runs past 15.",
+         "Name the term, then justify it in one line.",
+         "Do the number questions (CBA, EVM, reserves) first while you're fresh. They're the safest marks.",
+         "The case for every scenario: a J$10M, 9-month patient records rollout across three regional clinics."
+        ],
+        "table": {
+         "head": [
+          "Day",
+          "Focus",
+          "Done when"
+         ],
+         "rows": [
+          [
+           "Mon 30 Nov",
+           "Lessons 1 to 4 (RACI, conflict, security, QA)",
+           "Scenarios 1 to 4 without notes"
+          ],
+          [
+           "Tue 1 Dec",
+           "Lessons 5 to 7 (CBA, vendors, change, logs, charts, EVM)",
+           "EVM formulas from memory, scenarios 5 to 7 done"
+          ],
+          [
+           "Wed 2 Dec",
+           "Lesson 8, then a timed 2-hour run of all 9 scenarios",
+           "Every scenario inside 12 minutes"
+          ],
+          [
+           "Thu 3 Dec",
+           "Skim only. No new material.",
+           "Logged in before 6:00 PM"
+          ]
+         ]
+        },
+        "memory": "12 minutes each. Numbers first. Term plus one-line reason."
+       },
+       "cards": [
+        {
+         "front": "PBA time once started?",
+         "back": "2 hours"
+        },
+        {
+         "front": "Time per competency?",
+         "back": "About 12 minutes. Move on past 15."
+        },
+        {
+         "front": "Which questions first?",
+         "back": "The number ones: CBA, EVM and reserves"
+        },
+        {
+         "front": "How to answer a style or term question?",
+         "back": "Name the term, then justify it in one line"
+        },
+        {
+         "front": "Marks needed to meet the standard?",
+         "back": "30 to 35 out of 40. 36 to 40 exceeds it."
+        }
+       ],
+       "questions": [
+        {
+         "type": "calc",
+         "q": "You have 120 minutes for 9 competencies. Roughly how many minutes per competency?",
+         "answer": 13,
+         "unit": "minutes",
+         "tolerance": 1,
+         "explain": "120 / 9 is about 13. Aim for 12 to leave a buffer, and move on if one passes 15."
+        },
+        {
+         "type": "mc",
+         "q": "Which questions should you answer first?",
+         "options": [
+          "The number questions: CBA, EVM and reserves",
+          "The longest written ones",
+          "Whichever is last on the paper",
+          "The ones you find hardest"
+         ],
+         "answer": 0,
+         "explain": "Calculations are the safest marks, so bank them while you're fresh."
+        },
+        {
+         "type": "mc",
+         "q": "Which answer earns the marks for a conflict style question?",
+         "options": [
+          "\"Collaborating, because there is time and the relationship matters long term\"",
+          "\"Collaborating\"",
+          "\"I would talk to them\"",
+          "\"It depends\""
+         ],
+         "answer": 0,
+         "explain": "Name the term, then give a one-line reason."
+        },
+        {
+         "type": "mc",
+         "q": "What score out of 40 exceeds the standard?",
+         "options": [
+          "36 to 40",
+          "30 to 35",
+          "25 to 29",
+          "20 or more"
+         ],
+         "answer": 0,
+         "explain": "36 to 40 exceeds. 30 to 35 meets."
+        }
+       ]
+      },
+      {
+       "id": "pba-raci",
+       "title": "RACI and RAM",
+       "learn": {
+        "idea": "A responsibility assignment matrix (RAM) shows who does what. RACI is the most common kind. In the PBA you either build one or find the mistakes in one.",
+        "points": [
+         "Responsible does the work. Accountable owns the result and signs off. Consulted gives input (two-way). Informed gets updates (one-way).",
+         "Exactly one A per task. At least one R per task.",
+         "A RAM is any who-does-what grid. RACI is one type of RAM.",
+         "The sponsor is usually Accountable for go-live approval. The PM is usually Accountable for the project work."
+        ],
+        "table": {
+         "head": [
+          "Letter",
+          "Role",
+          "Communication"
+         ],
+         "rows": [
+          [
+           "R",
+           "Does the work",
+           "Gets the task"
+          ],
+          [
+           "A",
+           "Owns it, signs off (only one)",
+           "Final say"
+          ],
+          [
+           "C",
+           "Gives input before the work",
+           "Two-way"
+          ],
+          [
+           "I",
+           "Told about progress or results",
+           "One-way"
+          ]
+         ]
+        },
+        "memory": "One A per row, at least one R per row. Two A's or zero R's is the trap.",
+        "example": "Matching people to work packages: give each package to the person whose skill fits, then check availability. A 25% person on a full-time job is a resource conflict."
+       },
+       "cards": [
+        {
+         "front": "RACI letters?",
+         "back": "Responsible, Accountable, Consulted, Informed"
+        },
+        {
+         "front": "How many A's per task?",
+         "back": "Exactly one"
+        },
+        {
+         "front": "How many R's per task?",
+         "back": "At least one"
+        },
+        {
+         "front": "Consulted vs Informed?",
+         "back": "Consulted is two-way input before the work. Informed is one-way updates."
+        },
+        {
+         "front": "RAM vs RACI?",
+         "back": "A RAM is any who-does-what grid. RACI is the most common type of RAM."
+        },
+        {
+         "front": "Two classic RACI errors?",
+         "back": "Two A's on one row, or a row with no R"
+        },
+        {
+         "front": "Person is 25% available, job needs full time?",
+         "back": "Resource conflict. Log it in the issue log. Negotiate more time, stretch the work if float covers it, or bring in outside help."
+        }
+       ],
+       "questions": [
+        {
+         "type": "mc",
+         "q": "In a RACI chart, who signs off on a task and owns the result?",
+         "options": [
+          "Accountable",
+          "Responsible",
+          "Consulted",
+          "Informed"
+         ],
+         "answer": 0,
+         "explain": "Accountable owns the outcome and gives final approval. Responsible does the work."
+        },
+        {
+         "type": "mc",
+         "q": "A RACI row has the PM and the sponsor both marked A. What is wrong?",
+         "options": [
+          "A task must have exactly one Accountable person",
+          "A task can't have a sponsor on it",
+          "The PM can never be Accountable",
+          "Nothing, two A's share the load"
+         ],
+         "answer": 0,
+         "explain": "Two A's means nobody is clearly in charge. Keep one A, usually the PM for project work, and change the other to C or I."
+        },
+        {
+         "type": "mc",
+         "q": "A RACI row for 'Test system' shows A, I, I, I, I. What is the error?",
+         "options": [
+          "Nobody is Responsible for doing the testing",
+          "There are too many Informed roles",
+          "Testing does not need an Accountable person",
+          "The row needs a second A"
+         ],
+         "answer": 0,
+         "explain": "Every task needs at least one R. Here the QA lead should become R."
+        },
+        {
+         "type": "mc",
+         "q": "Which role gets two-way communication before the work is done?",
+         "options": [
+          "Consulted",
+          "Informed",
+          "Accountable",
+          "Responsible"
+         ],
+         "answer": 0,
+         "explain": "Consulted people give input. Informed people only receive updates."
+        },
+        {
+         "type": "tf",
+         "q": "A RACI chart is one type of responsibility assignment matrix (RAM).",
+         "answer": true,
+         "explain": "A RAM is any grid that maps work to people. RACI is the most common format."
+        },
+        {
+         "type": "mc",
+         "q": "For the 'Approve go-live' row, who should normally be Accountable?",
+         "options": [
+          "The project sponsor",
+          "The developer",
+          "The business analyst",
+          "The QA lead"
+         ],
+         "answer": 0,
+         "explain": "The sponsor signs off go-live. The PM then becomes R or C on that row."
+        },
+        {
+         "type": "match",
+         "q": "Match the RACI letter to what that person does.",
+         "pairs": [
+          [
+           "Responsible",
+           "Does the work"
+          ],
+          [
+           "Accountable",
+           "Owns it and signs off"
+          ],
+          [
+           "Consulted",
+           "Gives input, two-way"
+          ],
+          [
+           "Informed",
+           "Gets updates, one-way"
+          ]
+         ],
+         "explain": "Learn the R and A difference first. The exam likes to swap them."
+        },
+        {
+         "type": "mc",
+         "q": "Marlon has Security+ but is only 25% available. The security audit needs a full-time person for 3 weeks. What is this?",
+         "options": [
+          "A resource conflict",
+          "Scope creep",
+          "Gold plating",
+          "A defect"
+         ],
+         "answer": 0,
+         "explain": "The work needs more of the person than is available. Name it as a resource conflict, then give fixes."
+        },
+        {
+         "type": "mc",
+         "q": "Which is NOT a sensible fix for the Marlon problem?",
+         "options": [
+          "Mark him 100% on the plan and hope it works out",
+          "Negotiate more of his time with his functional manager",
+          "Stretch the audit to about 12 weeks if it has enough float",
+          "Bring in an outside auditor through procurement"
+         ],
+         "answer": 0,
+         "explain": "Planning someone beyond their real availability just hides the problem. The other three are real fixes."
+        },
+        {
+         "type": "mc",
+         "q": "The Marlon shortage exists right now. Where should the PM record it?",
+         "options": [
+          "Issue log, with an owner",
+          "Risk register only",
+          "Defect log",
+          "Lessons learned register"
+         ],
+         "answer": 0,
+         "explain": "It is already happening, so it's an issue. Use the risk register only while a shortage is still a possible future problem. If fixing it changes the baseline, raise a change request."
+        },
+        {
+         "type": "calc",
+         "q": "The security audit sits on a path with 4 weeks of float. Stretching it from 3 weeks to 12 adds 9 weeks. How many weeks would the go-live date slip?",
+         "answer": 5,
+         "unit": "weeks",
+         "tolerance": 0,
+         "explain": "9 extra weeks minus 4 weeks of float = 5 weeks late. Stretching only works when float covers the extra time."
+        },
+        {
+         "type": "calc",
+         "q": "Marlon gives 25% of his time. The audit is 3 weeks of full-time work. How many weeks will it take him at 25%?",
+         "answer": 12,
+         "unit": "weeks",
+         "tolerance": 0,
+         "explain": "3 weeks of effort / 0.25 = 12 weeks. That adds 9 weeks, so it only works if the audit has at least 9 weeks of float."
+        },
+        {
+         "type": "mc",
+         "q": "Which person should get the database migration work package?",
+         "options": [
+          "Andre, the database admin at 50%",
+          "Tanya, the trainer",
+          "Kerry, the CCNA network tech",
+          "Marlon, Security+ at 25%"
+         ],
+         "answer": 0,
+         "explain": "Match skill to work: DBA to migration, CCNA to network setup, trainer to training, Security+ to the audit."
+        }
+       ]
+      },
+      {
+       "id": "pba-conflict",
+       "title": "Conflict Resolution",
+       "learn": {
+        "idea": "Pick the style that fits the situation, name it, then justify it in one line. The clue words in the scenario tell you which one.",
+        "points": [
+         "Collaborating (problem solving): time is available and the relationship matters. Win-win and usually the best answer.",
+         "Compromising (reconciling): both sides give something up. Each gets part of what they want.",
+         "Smoothing (accommodating): play up agreement to calm things now. A temporary fix.",
+         "Forcing (directing): safety, legal, emergency or a hard deadline. Win-lose.",
+         "Avoiding (withdrawing): trivial issue, or people need to cool off. Leaves it unresolved.",
+         "Team stages: forming, storming, norming, performing, adjourning. Most conflict shows up in storming, and teams can slip back a stage when someone joins or leaves.",
+         "CompTIA's labels are collaboration, compromise, smoothing, forcing and avoiding. PMBOK says collaborate/problem solve, compromise/reconcile, smooth/accommodate, force/direct and withdraw/avoid."
+        ],
+        "table": {
+         "head": [
+          "Style",
+          "Use when",
+          "Outcome"
+         ],
+         "rows": [
+          [
+           "Collaborating",
+           "Time is available and the relationship matters",
+           "Win-win, usually best"
+          ],
+          [
+           "Compromising",
+           "Both sides must give something",
+           "Partial win for each"
+          ],
+          [
+           "Smoothing",
+           "Tempers are high, you need calm now",
+           "Temporary fix"
+          ],
+          [
+           "Forcing",
+           "Safety, legal, emergency, hard deadline",
+           "Win-lose"
+          ],
+          [
+           "Avoiding",
+           "Trivial issue, or people need to cool off",
+           "Unresolved"
+          ]
+         ]
+        },
+        "memory": "Safety means forcing. Time plus relationship means collaborating. Trivial means avoiding.",
+        "example": "\"Collaborating, because there is time and the two seniors have to keep working together.\""
+       },
+       "cards": [
+        {
+         "front": "Best long-term conflict style?",
+         "back": "Collaborating (problem solving), for a win-win"
+        },
+        {
+         "front": "Style for a safety issue?",
+         "back": "Forcing (directing). Safety isn't negotiable."
+        },
+        {
+         "front": "Style for a trivial argument?",
+         "back": "Avoiding or smoothing"
+        },
+        {
+         "front": "Neither side will move and both options work?",
+         "back": "Compromising"
+        },
+        {
+         "front": "Outcome of forcing?",
+         "back": "Win-lose"
+        },
+        {
+         "front": "Stage where most conflict happens?",
+         "back": "Storming"
+        },
+        {
+         "front": "Tuckman stages in order?",
+         "back": "Forming, storming, norming, performing, adjourning"
+        }
+       ],
+       "questions": [
+        {
+         "type": "mc",
+         "q": "Two senior developers have argued for a week over which database to use. Go-live is 4 months away. Which style fits?",
+         "options": [
+          "Collaborating",
+          "Forcing",
+          "Avoiding",
+          "Smoothing"
+         ],
+         "answer": 0,
+         "explain": "There is time and they must keep working together, so work through it to the best technical answer."
+        },
+        {
+         "type": "mc",
+         "q": "A technician wants to skip the electrical safety check on the server racks to save a day. Which style fits?",
+         "options": [
+          "Forcing",
+          "Compromising",
+          "Avoiding",
+          "Collaborating"
+         ],
+         "answer": 0,
+         "explain": "Safety isn't negotiable. The PM directs that the check happens."
+        },
+        {
+         "type": "mc",
+         "q": "Two team members are snapping at each other over whose turn it is to book the meeting room. Which style fits best?",
+         "options": [
+          "Avoiding or smoothing",
+          "Forcing",
+          "Collaborating",
+          "Escalating to the sponsor"
+         ],
+         "answer": 0,
+         "explain": "It's trivial. Avoiding is the best fit, smoothing is an acceptable second. Don't spend a meeting on it."
+        },
+        {
+         "type": "mc",
+         "q": "The clinic manager wants training on Saturday and the trainer wants Monday. Neither will budge, and either day works for the schedule. Which style fits?",
+         "options": [
+          "Compromising",
+          "Forcing",
+          "Avoiding",
+          "Smoothing"
+         ],
+         "answer": 0,
+         "explain": "Both options work, neither side moves and the work can be split, so meet in the middle: half the staff on Saturday, half on Monday. Compromise is a partial win (some books call it lose-lose)."
+        },
+        {
+         "type": "match",
+         "q": "Match each conflict style to its outcome.",
+         "pairs": [
+          [
+           "Collaborating",
+           "Win-win"
+          ],
+          [
+           "Compromising",
+           "Partial win for each side"
+          ],
+          [
+           "Smoothing",
+           "Temporary calm"
+          ],
+          [
+           "Forcing",
+           "Win-lose"
+          ],
+          [
+           "Avoiding",
+           "Left unresolved"
+          ]
+         ],
+         "explain": "If the PBA asks for a style, name it and give the one-line reason."
+        },
+        {
+         "type": "mc",
+         "q": "Which style is usually the best answer when time allows?",
+         "options": [
+          "Collaborating",
+          "Forcing",
+          "Avoiding",
+          "Smoothing"
+         ],
+         "answer": 0,
+         "explain": "Collaborating gets to the real problem and keeps the relationship."
+        },
+        {
+         "type": "mc",
+         "q": "A regulator's deadline is tomorrow and the team can't agree on a format. Which style is justified?",
+         "options": [
+          "Forcing",
+          "Avoiding",
+          "Collaborating over several weeks",
+          "Smoothing"
+         ],
+         "answer": 0,
+         "explain": "A legal or hard deadline with no time to discuss justifies the PM making the call."
+        },
+        {
+         "type": "order",
+         "q": "Put Tuckman's team development stages in order.",
+         "steps": [
+          "Forming",
+          "Storming",
+          "Norming",
+          "Performing",
+          "Adjourning"
+         ],
+         "explain": "Teams start polite, clash, agree on how to work, work well, then disband."
+        },
+        {
+         "type": "mc",
+         "q": "The new clinic rollout team keeps clashing about roles in its second week. Which stage are they in?",
+         "options": [
+          "Storming",
+          "Norming",
+          "Performing",
+          "Adjourning"
+         ],
+         "answer": 0,
+         "explain": "Storming is where people push back on roles and approaches. Most conflict shows up here."
+        },
+        {
+         "type": "tf",
+         "q": "Avoiding a conflict usually resolves it for good.",
+         "answer": false,
+         "explain": "Avoiding leaves it unresolved. It's only right for trivial issues or to let people cool off."
+        }
+       ]
+      },
+      {
+       "id": "pba-security",
+       "title": "Data Security",
+       "learn": {
+        "idea": "Answer security scenarios in this order: data type, then issue, then consequence, then a control. That order is how the PBA marks it.",
+        "points": [
+         "Data types: PII (name, TRN, address), PHI (health data such as diagnoses and health insurance numbers), PCI (payment card data only), intellectual property, financial, confidential.",
+         "Health insurance card numbers are PHI and PII, not PCI. PCI DSS only covers payment cards such as Visa and Mastercard.",
+         "Issues: unauthorized access, breach, phishing, lost or stolen device, misconfiguration, insider threat.",
+         "Consequences: penalties under the Jamaica Data Protection Act, 2020 (in force since 1 Dec 2023), GDPR or HIPAA, lawsuits, reputation damage, identity theft, project delay.",
+         "Under the Jamaica DPA, a breach must be reported to the Information Commissioner within 72 hours, and a company convicted of an offence can be fined up to 4% of annual gross worldwide turnover.",
+         "Controls: encryption, least privilege, MFA, data classification, DLP, masked or synthetic test data, training."
+        ],
+        "table": {
+         "head": [
+          "Type",
+          "Examples"
+         ],
+         "rows": [
+          [
+           "PII",
+           "Name, TRN, address, date of birth"
+          ],
+          [
+           "PHI",
+           "Diagnoses, treatment, health insurance numbers"
+          ],
+          [
+           "PCI",
+           "Credit or debit card numbers"
+          ],
+          [
+           "Intellectual property",
+           "Source code, designs"
+          ],
+          [
+           "Financial / confidential",
+           "Budgets, contracts, internal plans"
+          ]
+         ]
+        },
+        "memory": "Type, issue, consequence, control. Say all four.",
+        "example": "Real patient data copied to a personal Gmail for testing: PII and PHI, insider exfiltration, Data Protection Act breach and fines, fix with masked test data and DLP."
+       },
+       "cards": [
+        {
+         "front": "Answer order for a security scenario?",
+         "back": "Data type, issue, consequence, control"
+        },
+        {
+         "front": "PII?",
+         "back": "Data that identifies a person, such as name, TRN or address"
+        },
+        {
+         "front": "PHI?",
+         "back": "Health information, such as diagnoses or treatment"
+        },
+        {
+         "front": "PCI?",
+         "back": "Payment card data, such as credit card numbers"
+        },
+        {
+         "front": "Jamaican privacy law?",
+         "back": "The Data Protection Act, 2020, in force since 1 Dec 2023"
+        },
+        {
+         "front": "Insurance card number: PCI or PHI?",
+         "back": "PHI (and PII). PCI is payment cards only."
+        },
+        {
+         "front": "DPA breach report deadline?",
+         "back": "72 hours to the Information Commissioner"
+        },
+        {
+         "front": "Safe test data?",
+         "back": "Masked, anonymised or synthetic data, never live records"
+        },
+        {
+         "front": "Control that blocks uploads to personal email?",
+         "back": "DLP (data loss prevention)"
+        }
+       ],
+       "questions": [
+        {
+         "type": "mc",
+         "q": "A developer copies the live patient database, with names, TRNs and diagnoses, to his personal Gmail to test at home. Which data types are at risk?",
+         "options": [
+          "PII and PHI",
+          "Intellectual property only",
+          "Public data only",
+          "Financial data only"
+         ],
+         "answer": 0,
+         "explain": "Names and TRNs are PII. Diagnoses are PHI."
+        },
+        {
+         "type": "mc",
+         "q": "In the same scenario, what is the security issue?",
+         "options": [
+          "Unauthorized disclosure by an insider, using real data outside production",
+          "A phishing attack from outside",
+          "A lost laptop",
+          "A denial-of-service attack"
+         ],
+         "answer": 0,
+         "explain": "An insider moved real data out of the controlled environment. That is data exfiltration."
+        },
+        {
+         "type": "mc",
+         "q": "Which is a likely consequence of that leak in Jamaica?",
+         "options": [
+          "A breach under the Data Protection Act, with fines and loss of trust",
+          "Faster go-live",
+          "A lower project budget",
+          "No effect, since it's internal"
+         ],
+         "answer": 0,
+         "explain": "Patient data leaks bring regulatory penalties, lawsuits, identity theft risk and reputation damage."
+        },
+        {
+         "type": "mc",
+         "q": "Which control best stops developers testing with real patient records?",
+         "options": [
+          "Masked or synthetic test data",
+          "A bigger test server",
+          "Longer passwords only",
+          "A Gantt chart"
+         ],
+         "answer": 0,
+         "explain": "Test environments should never hold live personal data. Mask it or generate fake data."
+        },
+        {
+         "type": "mc",
+         "q": "Which control would block a file of patient records being emailed to a personal Gmail account?",
+         "options": [
+          "DLP (data loss prevention)",
+          "RAID",
+          "A load balancer",
+          "A burndown chart"
+         ],
+         "answer": 0,
+         "explain": "DLP watches for sensitive data leaving through email, web uploads or USB and blocks it."
+        },
+        {
+         "type": "match",
+         "q": "Match each data type to an example.",
+         "pairs": [
+          [
+           "PII",
+           "Patient name and TRN"
+          ],
+          [
+           "PHI",
+           "Diagnosis"
+          ],
+          [
+           "PCI",
+           "Credit card number"
+          ],
+          [
+           "Intellectual property",
+           "The system's source code"
+          ]
+         ],
+         "explain": "Name the type correctly before you talk about the risk."
+        },
+        {
+         "type": "order",
+         "q": "Put the parts of a security answer in the order the PBA expects.",
+         "steps": [
+          "Data type",
+          "Security issue",
+          "Consequence",
+          "Control"
+         ],
+         "explain": "Say what data it is, what went wrong, what could happen, then how to stop it."
+        },
+        {
+         "type": "mc",
+         "q": "Which control limits each user to only the records their job needs?",
+         "options": [
+          "Least privilege",
+          "Fast tracking",
+          "Gold plating",
+          "Crashing"
+         ],
+         "answer": 0,
+         "explain": "Least privilege reduces what any one account can leak."
+        },
+        {
+         "type": "mc",
+         "q": "The leaked database also holds patients' health insurance card numbers. How should you classify them?",
+         "options": [
+          "PHI and PII",
+          "PCI",
+          "Intellectual property",
+          "Public data"
+         ],
+         "answer": 0,
+         "explain": "Insurance member numbers are health plan identifiers, so PHI. PCI DSS only covers payment card brands like Visa and Mastercard."
+        },
+        {
+         "type": "mc",
+         "q": "Under the Jamaica Data Protection Act, how soon must a data breach be reported to the Information Commissioner?",
+         "options": [
+          "Within 72 hours",
+          "Within 30 days",
+          "At the end of the project",
+          "Only if a patient complains"
+         ],
+         "answer": 0,
+         "explain": "The Act sets a 72-hour deadline. Affected people must also be told promptly."
+        },
+        {
+         "type": "tf",
+         "q": "A TRN is personally identifiable information.",
+         "answer": true,
+         "explain": "The Taxpayer Registration Number identifies a specific person, so it's PII."
+        },
+        {
+         "type": "mc",
+         "q": "A nurse's unlocked tablet with patient records is stolen from a clinic. Which control most reduces the damage?",
+         "options": [
+          "Full-device encryption with a screen lock and MFA",
+          "A larger screen",
+          "A Pareto chart",
+          "A new SOW"
+         ],
+         "answer": 0,
+         "explain": "Encryption plus authentication keeps the data unreadable on a lost or stolen device."
+        },
+        {
+         "type": "mc",
+         "q": "A staff member enters their password on a fake login page sent by email. Which issue is this?",
+         "options": [
+          "Phishing",
+          "Misconfiguration",
+          "Scope creep",
+          "Insider threat"
+         ],
+         "answer": 0,
+         "explain": "Phishing tricks users into giving up credentials. Training and MFA are the main controls."
+        }
+       ]
+      },
+      {
+       "id": "pba-qa",
+       "title": "QA Plan",
+       "learn": {
+        "idea": "Quality assurance is about the process and prevents defects. Quality control is about the product and finds defects. A QA plan says how quality will be built in and checked.",
+        "points": [
+         "A QA plan holds: quality standards and metrics, acceptance criteria, roles, activities (audits, reviews, testing), tools (checklists), review frequency, defect handling and continuous improvement.",
+         "Give at least one measurable metric, such as 99.5% uptime during clinic hours or zero critical defects at go-live.",
+         "Testing strategy: unit, integration, system, then UAT with clinic staff.",
+         "Cost of quality: prevention and appraisal generally cost less than failure (rework, recalls, angry users)."
+        ],
+        "memory": "QA checks the process. QC checks the product.",
+        "example": "A good metric is a number you can check: page load under 2 seconds, not 'the system is fast'."
+       },
+       "cards": [
+        {
+         "front": "QA vs QC?",
+         "back": "QA improves the process to prevent defects. QC inspects the product to find them."
+        },
+        {
+         "front": "Six parts of a QA plan?",
+         "back": "Standards, metrics, acceptance criteria, roles, activities, defect handling (also tools, review schedule, improvement)"
+        },
+        {
+         "front": "Measurable quality metric example?",
+         "back": "99.5% uptime during clinic hours"
+        },
+        {
+         "front": "Cheapest quality costs?",
+         "back": "Prevention and appraisal, compared with failure costs"
+        },
+        {
+         "front": "Who does UAT?",
+         "back": "The end users, such as clinic staff"
+        },
+        {
+         "front": "Example of a QA activity?",
+         "back": "A process audit or peer review"
+        }
+       ],
+       "questions": [
+        {
+         "type": "mc",
+         "q": "Which is a quality assurance activity rather than quality control?",
+         "options": [
+          "Auditing whether the team follows the testing process",
+          "Testing a finished report for errors",
+          "Inspecting patient labels for wrong dates",
+          "Logging a failed test case"
+         ],
+         "answer": 0,
+         "explain": "QA looks at the process. The other three inspect the product, which is QC."
+        },
+        {
+         "type": "mc",
+         "q": "Which is a measurable quality metric for the patient records system?",
+         "options": [
+          "Page load under 2 seconds",
+          "Users like the system",
+          "The system is high quality",
+          "Good performance"
+         ],
+         "answer": 0,
+         "explain": "A metric has a number you can check against."
+        },
+        {
+         "type": "mc",
+         "q": "Which costs the least over the life of the project?",
+         "options": [
+          "Training staff and reviewing designs before building",
+          "Fixing defects found after go-live",
+          "Recalling and reissuing wrong patient labels",
+          "Emergency patches"
+         ],
+         "answer": 0,
+         "explain": "Prevention and appraisal are cheaper than failure costs like rework and recalls."
+        },
+        {
+         "type": "tf",
+         "q": "QA finds defects in finished deliverables, and QC prevents defects by improving the process.",
+         "answer": false,
+         "explain": "It's the other way round. QA prevents through the process. QC finds defects in the product."
+        },
+        {
+         "type": "mc",
+         "q": "Which item belongs in a QA plan?",
+         "options": [
+          "Acceptance criteria",
+          "The vendor's invoice",
+          "The sponsor's home address",
+          "Daily lunch orders"
+         ],
+         "answer": 0,
+         "explain": "Acceptance criteria define when a deliverable is good enough to accept."
+        },
+        {
+         "type": "order",
+         "q": "Put these test levels in the order they usually run.",
+         "steps": [
+          "Unit testing",
+          "Integration testing",
+          "System testing",
+          "User acceptance testing"
+         ],
+         "explain": "Small pieces first, then parts together, then the whole system, then real users."
+        },
+        {
+         "type": "mc",
+         "q": "Clinic staff test the new system with real tasks before sign-off. Which test is this?",
+         "options": [
+          "User acceptance testing (UAT)",
+          "Unit testing",
+          "Load testing",
+          "Regression testing"
+         ],
+         "answer": 0,
+         "explain": "UAT is done by the business users to confirm it meets their needs."
+        },
+        {
+         "type": "mc",
+         "q": "Which standard is a sensible quality standard to name for this project?",
+         "options": [
+          "Compliance with the Jamaica Data Protection Act",
+          "The team's favourite colour",
+          "The vendor's sales target",
+          "The number of meetings held"
+         ],
+         "answer": 0,
+         "explain": "Patient data makes privacy law compliance a real quality standard."
+        },
+        {
+         "type": "mc",
+         "q": "What should the QA plan say about defects?",
+         "options": [
+          "How defects are logged, prioritised, fixed and retested",
+          "That defects will not happen",
+          "That defects are the vendor's problem only",
+          "Nothing"
+         ],
+         "answer": 0,
+         "explain": "Defect handling is a core part of the plan."
+        },
+        {
+         "type": "mc",
+         "q": "Which tool helps reviewers check the same items every time?",
+         "options": [
+          "A checklist",
+          "A fishbone diagram",
+          "A contract",
+          "A risk trigger"
+         ],
+         "answer": 0,
+         "explain": "Checklists make reviews consistent."
+        }
+       ]
+      },
+      {
+       "id": "pba-cba",
+       "title": "Cost-Benefit Analysis and Vendors",
+       "learn": {
+        "idea": "Number questions are the safest marks. Show the formula, the working and the answer. For vendors, knock out anyone who fails a mandatory requirement before you score.",
+        "points": [
+         "ROI = (Benefit - Cost) / Cost x 100.",
+         "Payback period = Investment / Annual savings. Shorter wins.",
+         "NPV above 0 means proceed. Higher NPV wins.",
+         "RFI asks for information. RFQ asks for a price. RFP asks for a proposed solution. RFB asks for a bid on a fully defined job.",
+         "Weighted scoring: score x weight per criterion, add them up, highest wins. Drop any vendor that fails a mandatory requirement first. On the cost row a higher score means cheaper.",
+         "Simple ROI and payback ignore the time value of money. NPV doesn't.",
+         "Fixed price puts cost risk on the seller. Cost-reimbursable puts it on the buyer. Time and materials suits unclear scope, but the buyer carries the risk, so add a not-to-exceed cap.",
+         "SOW is the work. SLA is the service levels. NDA is secrecy. MSA is the umbrella terms."
+        ],
+        "table": {
+         "head": [
+          "Vendor",
+          "Cost x0.4",
+          "Support x0.3",
+          "Experience x0.3",
+          "Total"
+         ],
+         "rows": [
+          [
+           "A",
+           "3.2",
+           "1.8",
+           "2.1",
+           "7.1"
+          ],
+          [
+           "B",
+           "2.4",
+           "2.7",
+           "2.4",
+           "7.5"
+          ],
+          [
+           "C (no local support)",
+           "3.6",
+           "2.4",
+           "2.7",
+           "8.7, knocked out"
+          ],
+          [
+           "Note",
+           "Higher = cheaper",
+           "",
+           "",
+           "Pick B"
+          ]
+         ]
+        },
+        "memory": "Info, quote, proposal: RFI, RFQ, RFP. Mandatory first, then maths.",
+        "example": "System costs J$4M and saves J$1.6M a year. Payback = 4 / 1.6 = 2.5 years. 3-year ROI = (4.8 - 4) / 4 x 100 = 20%."
+       },
+       "cards": [
+        {
+         "front": "ROI formula?",
+         "back": "(Benefit - Cost) / Cost x 100"
+        },
+        {
+         "front": "Payback period formula?",
+         "back": "Investment / Annual savings"
+        },
+        {
+         "front": "NPV rule?",
+         "back": "Above 0 means proceed. Higher wins."
+        },
+        {
+         "front": "RFI, RFQ, RFP?",
+         "back": "Information, price quote, proposed solution"
+        },
+        {
+         "front": "Fixed price risk sits with?",
+         "back": "The seller"
+        },
+        {
+         "front": "Cost-reimbursable risk sits with?",
+         "back": "The buyer"
+        },
+        {
+         "front": "Weighted scoring first step?",
+         "back": "Drop any vendor that fails a mandatory requirement"
+        },
+        {
+         "front": "SOW, SLA, NDA, MSA?",
+         "back": "The work, service levels, secrecy, umbrella terms"
+        }
+       ],
+       "questions": [
+        {
+         "type": "calc",
+         "q": "The system costs J$4,000,000 and saves J$1,600,000 a year. What is the payback period in years?",
+         "answer": 2.5,
+         "unit": "years",
+         "tolerance": 0.01,
+         "explain": "4,000,000 / 1,600,000 = 2.5 years."
+        },
+        {
+         "type": "calc",
+         "q": "Same system: J$4,000,000 cost, J$1,600,000 saved a year. What is the 3-year ROI as a percentage?",
+         "answer": 20,
+         "unit": "%",
+         "tolerance": 0,
+         "explain": "3-year benefit = 4,800,000. (4,800,000 - 4,000,000) / 4,000,000 x 100 = 20%."
+        },
+        {
+         "type": "calc",
+         "q": "Vendor A scores cost 8, support 6, experience 7. Weights are cost 40%, support 30%, experience 30%. What is A's weighted score?",
+         "answer": 7.1,
+         "unit": "",
+         "tolerance": 0.01,
+         "explain": "3.2 + 1.8 + 2.1 = 7.1."
+        },
+        {
+         "type": "calc",
+         "q": "Vendor B scores cost 6, support 9, experience 8 with the same weights (40/30/30). What is B's weighted score?",
+         "answer": 7.5,
+         "unit": "",
+         "tolerance": 0.01,
+         "explain": "2.4 + 2.7 + 2.4 = 7.5."
+        },
+        {
+         "type": "calc",
+         "q": "Vendor C scores cost 9, support 8, experience 9 with the same weights (40/30/30). What is C's weighted score?",
+         "answer": 8.7,
+         "unit": "",
+         "tolerance": 0.01,
+         "explain": "3.6 + 2.4 + 2.7 = 8.7."
+        },
+        {
+         "type": "mc",
+         "q": "Local support is mandatory. A scores 7.1 (local support), B scores 7.5 (local support), C scores 8.7 (no local support). Which vendor do you pick?",
+         "options": [
+          "Vendor B",
+          "Vendor C",
+          "Vendor A",
+          "Re-run the tender"
+         ],
+         "answer": 0,
+         "explain": "C fails the mandatory requirement, so it's knocked out before scoring counts. B is the highest of the rest."
+        },
+        {
+         "type": "match",
+         "q": "Match each procurement document to what it asks for.",
+         "pairs": [
+          [
+           "RFI",
+           "Information about what vendors offer"
+          ],
+          [
+           "RFQ",
+           "A price for a defined item"
+          ],
+          [
+           "RFP",
+           "A proposed solution"
+          ]
+         ],
+         "explain": "Info, quote, proposal."
+        },
+        {
+         "type": "mc",
+         "q": "In a fixed-price contract, who carries most of the cost risk?",
+         "options": [
+          "The seller",
+          "The buyer",
+          "The sponsor alone",
+          "The end users"
+         ],
+         "answer": 0,
+         "explain": "The price is set, so overruns come out of the seller's margin."
+        },
+        {
+         "type": "mc",
+         "q": "The clinics are not sure how much data cleanup they need, so the scope is unclear. Which contract type suits this?",
+         "options": [
+          "Time and materials",
+          "Firm fixed price",
+          "Purchase order only",
+          "MOU"
+         ],
+         "answer": 0,
+         "explain": "Time and materials pays for actual hours and materials, which suits unclear scope. The buyer carries the risk, so set a not-to-exceed cap."
+        },
+        {
+         "type": "match",
+         "q": "Match each agreement to its purpose.",
+         "pairs": [
+          [
+           "SOW",
+           "The work and deliverables"
+          ],
+          [
+           "SLA",
+           "Service levels such as uptime"
+          ],
+          [
+           "NDA",
+           "Keeps information secret"
+          ],
+          [
+           "MSA",
+           "Umbrella terms for future work"
+          ]
+         ],
+         "explain": "MSA is the umbrella, SOW is the job, SLA is the promise."
+        },
+        {
+         "type": "mc",
+         "q": "Project X has an NPV of -J$200,000. What does that suggest?",
+         "options": [
+          "Don't proceed on financial grounds",
+          "Proceed, it will pay back fast",
+          "NPV doesn't matter",
+          "Double the budget"
+         ],
+         "answer": 0,
+         "explain": "A negative NPV means it destroys value in today's money."
+        },
+        {
+         "type": "calc",
+         "q": "A J$3,000,000 upgrade saves J$1,200,000 a year. What is the payback period in years?",
+         "answer": 2.5,
+         "unit": "years",
+         "tolerance": 0.01,
+         "explain": "3,000,000 / 1,200,000 = 2.5 years."
+        },
+        {
+         "type": "tf",
+         "q": "When comparing payback periods, the longer one is better.",
+         "answer": false,
+         "explain": "Shorter payback wins, because the money comes back sooner."
+        }
+       ]
+      },
+      {
+       "id": "pba-change",
+       "title": "Change Control and Logs",
+       "learn": {
+        "idea": "Nothing gets built before it's approved, and the PM doesn't approve a significant change alone. Each problem also has one right log.",
+        "points": [
+         "1. Change request submitted. 2. Logged in the change log. 3. Preliminary review and impact analysis on scope, time, cost, quality and risk.",
+         "4. Decision by whoever the change plan names, escalated to the CCB for significant changes. 5. Decision recorded in the log and communicated. 6. Plan and baselines updated. 7. Change implemented, validated and the result communicated.",
+         "PK0-005 tells people twice: once when the decision is made, and again after the change is deployed.",
+         "A risk that happens becomes an issue.",
+         "Work started without approval gets stopped and sent through change control. Otherwise you get scope creep."
+        ],
+        "table": {
+         "head": [
+          "Log",
+          "Holds"
+         ],
+         "rows": [
+          [
+           "Issue log",
+           "A problem happening now"
+          ],
+          [
+           "Risk register",
+           "Something that might happen"
+          ],
+          [
+           "Defect log",
+           "A deliverable that fails requirements"
+          ],
+          [
+           "Change log",
+           "Every change request and its status"
+          ]
+         ]
+        },
+        "memory": "Now is an issue. Might is a risk. Broken deliverable is a defect. New request is a change.",
+        "example": "The sponsor asks a developer directly for a mobile app and he starts building. Stop the work, log it, analyse impact, send it to the CCB."
+       },
+       "cards": [
+        {
+         "front": "Who approves significant changes?",
+         "back": "The CCB, or whoever the change management plan names. Not the PM alone."
+        },
+        {
+         "front": "What goes in the issue log?",
+         "back": "A problem happening now"
+        },
+        {
+         "front": "What goes in the risk register?",
+         "back": "Something that might happen"
+        },
+        {
+         "front": "What goes in the defect log?",
+         "back": "A deliverable that fails its requirements"
+        },
+        {
+         "front": "What goes in the change log?",
+         "back": "Every change request and its status"
+        },
+        {
+         "front": "A risk happens. Now it is?",
+         "back": "An issue"
+        },
+        {
+         "front": "Impact analysis covers?",
+         "back": "Scope, time, cost, quality and risk"
+        }
+       ],
+       "questions": [
+        {
+         "type": "order",
+         "q": "Put the change control steps in order.",
+         "steps": [
+          "Change request submitted",
+          "Logged in the change log",
+          "Impact analysis on scope, time, cost, quality and risk",
+          "CCB approves or rejects",
+          "Decision recorded and communicated",
+          "Plan and baselines updated",
+          "Change implemented and validated"
+         ],
+         "explain": "Log it, assess it, decide, record and tell people, update the plan, then build and check it. Tell people again once it's deployed."
+        },
+        {
+         "type": "match",
+         "q": "Match each event to the log it belongs in.",
+         "pairs": [
+          [
+           "Sponsor asks to add a mobile app for doctors",
+           "Change log"
+          ],
+          [
+           "Servers arrived 2 weeks late and installation is blocked",
+           "Issue log"
+          ],
+          [
+           "The hardware supplier might go out of business next quarter",
+           "Risk register"
+          ],
+          [
+           "UAT shows the wrong date of birth on patient labels",
+           "Defect log"
+          ]
+         ],
+         "explain": "Happening now is an issue. Might happen is a risk. Fails a requirement is a defect. New request is a change."
+        },
+        {
+         "type": "mc",
+         "q": "A developer has already started building a mobile app because the sponsor asked him directly. What should the PM do first?",
+         "options": [
+          "Stop the unapproved work and put the request through change control",
+          "Let him finish since the sponsor asked",
+          "Add it to the scope quietly",
+          "Remove the developer from the project"
+         ],
+         "answer": 0,
+         "explain": "Stop the work, log the request, analyse impact and send it to the CCB. Remind both of them that requests go through change control."
+        },
+        {
+         "type": "mc",
+         "q": "The servers arrived 2 weeks late and installation is blocked. Where does this go?",
+         "options": [
+          "Issue log",
+          "Risk register",
+          "Change log",
+          "Defect log"
+         ],
+         "answer": 0,
+         "explain": "It's already happening, so it's an issue."
+        },
+        {
+         "type": "mc",
+         "q": "The hardware supplier might go out of business next quarter. Where does this go?",
+         "options": [
+          "Risk register",
+          "Issue log",
+          "Defect log",
+          "Change log"
+         ],
+         "answer": 0,
+         "explain": "It might happen, so it's a risk."
+        },
+        {
+         "type": "mc",
+         "q": "During UAT the system prints the wrong date of birth on patient labels. Where does this go?",
+         "options": [
+          "Defect log",
+          "Change log",
+          "Risk register",
+          "Lessons learned only"
+         ],
+         "answer": 0,
+         "explain": "The deliverable fails a requirement, so it's a defect."
+        },
+        {
+         "type": "tf",
+         "q": "The PM can approve a significant scope change alone if the sponsor asked for it.",
+         "answer": false,
+         "explain": "Significant changes go to the CCB after impact analysis. The PM doesn't approve them alone."
+        },
+        {
+         "type": "mc",
+         "q": "A risk in the register actually happens. What happens to it?",
+         "options": [
+          "It becomes an issue and goes in the issue log",
+          "It is deleted",
+          "It becomes a change request automatically",
+          "Nothing changes"
+         ],
+         "answer": 0,
+         "explain": "Once it happens it's no longer uncertain, so it's an issue."
+        },
+        {
+         "type": "mc",
+         "q": "What should an impact analysis cover?",
+         "options": [
+          "Scope, time, cost, quality and risk",
+          "Only cost",
+          "Only the requester's opinion",
+          "Only the technical effort"
+         ],
+         "answer": 0,
+         "explain": "A change can ripple across every constraint."
+        },
+        {
+         "type": "mc",
+         "q": "The CCB approves the mobile app. What comes next?",
+         "options": [
+          "Update the plan and baselines and tell stakeholders, then build it",
+          "Start building with no plan update",
+          "Close the change request",
+          "Ask the sponsor to approve again"
+         ],
+         "answer": 0,
+         "explain": "The plan must match what was approved before work starts."
+        },
+        {
+         "type": "mc",
+         "q": "What is the main risk of letting requests skip change control?",
+         "options": [
+          "Scope creep",
+          "Lower velocity numbers",
+          "Better quality",
+          "Shorter meetings"
+         ],
+         "answer": 0,
+         "explain": "Unapproved additions pile up and the project runs late and over budget."
+        }
+       ]
+      },
+      {
+       "id": "pba-evm",
+       "title": "Performance Charts and EVM",
+       "learn": {
+        "idea": "Know what each chart shows and how to read it, then learn the EVM formulas cold. EV comes first in every variance and index.",
+        "points": [
+         "CV = EV - AC. SV = EV - PV.",
+         "CPI = EV / AC. SPI = EV / PV.",
+         "EAC = BAC / CPI. ETC = EAC - AC. VAC = BAC - EAC. BAC / CPI assumes the current cost performance carries on.",
+         "Negative variance or an index under 1 is bad.",
+         "Control chart: a point outside the UCL or LCL, or 7 in a row on one side of the mean, means out of control."
+        ],
+        "table": {
+         "head": [
+          "Chart",
+          "Shows",
+          "Read it like this"
+         ],
+         "rows": [
+          [
+           "Gantt",
+           "Schedule and progress",
+           "Bars behind the today line are late"
+          ],
+          [
+           "Burndown",
+           "Work remaining",
+           "Actual above ideal means behind"
+          ],
+          [
+           "Pareto",
+           "Causes sorted biggest first, plus a cumulative line",
+           "Fix the tallest bar first (80/20)"
+          ],
+          [
+           "Fishbone",
+           "Root causes by category",
+           "Use when asking why"
+          ],
+          [
+           "Histogram",
+           "How often values occur",
+           "Look for the peak"
+          ],
+          [
+           "Scatter",
+           "Two variables",
+           "Look for correlation"
+          ],
+          [
+           "Run chart",
+           "Trend over time",
+           "Look for drift"
+          ],
+          [
+           "Control chart",
+           "Process stability with UCL and LCL",
+           "Outside a limit, or 7 in a row on one side, is out of control"
+          ]
+         ]
+        },
+        "memory": "EV first. Minus for variance, divide for index. Under 1 or negative is bad.",
+        "example": "BAC 500,000, PV 250,000, EV 200,000, AC 250,000: CV -50,000, SV -50,000, CPI 0.8, SPI 0.8, EAC 625,000, ETC 375,000, VAC -125,000."
+       },
+       "cards": [
+        {
+         "front": "CV?",
+         "back": "EV - AC"
+        },
+        {
+         "front": "SV?",
+         "back": "EV - PV"
+        },
+        {
+         "front": "CPI?",
+         "back": "EV / AC"
+        },
+        {
+         "front": "SPI?",
+         "back": "EV / PV"
+        },
+        {
+         "front": "EAC (typical)?",
+         "back": "BAC / CPI"
+        },
+        {
+         "front": "ETC?",
+         "back": "EAC - AC"
+        },
+        {
+         "front": "VAC?",
+         "back": "BAC - EAC"
+        },
+        {
+         "front": "Rule of seven?",
+         "back": "7 points in a row on one side of the mean means out of control"
+        },
+        {
+         "front": "Chart to decide what to fix first?",
+         "back": "Pareto"
+        },
+        {
+         "front": "Burndown actual line above ideal?",
+         "back": "Behind schedule"
+        }
+       ],
+       "questions": [
+        {
+         "type": "calc",
+         "q": "At month 4: EV = J$200,000 and AC = J$250,000. What is the cost variance (CV)?",
+         "answer": -50000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "CV = EV - AC = 200,000 - 250,000 = -50,000. Over budget."
+        },
+        {
+         "type": "calc",
+         "q": "At month 4: EV = J$200,000 and PV = J$250,000. What is the schedule variance (SV)?",
+         "answer": -50000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "SV = EV - PV = 200,000 - 250,000 = -50,000. Behind schedule."
+        },
+        {
+         "type": "calc",
+         "q": "EV = J$200,000 and AC = J$250,000. What is the CPI?",
+         "answer": 0.8,
+         "unit": "",
+         "tolerance": 0.01,
+         "explain": "CPI = 200,000 / 250,000 = 0.8."
+        },
+        {
+         "type": "calc",
+         "q": "EV = J$200,000 and PV = J$250,000. What is the SPI?",
+         "answer": 0.8,
+         "unit": "",
+         "tolerance": 0.01,
+         "explain": "SPI = 200,000 / 250,000 = 0.8."
+        },
+        {
+         "type": "calc",
+         "q": "BAC = J$500,000 and CPI = 0.8. What is the EAC?",
+         "answer": 625000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "EAC = BAC / CPI = 500,000 / 0.8 = 625,000. This assumes spending keeps running at the same CPI."
+        },
+        {
+         "type": "calc",
+         "q": "EAC = J$625,000 and AC = J$250,000. What is the ETC?",
+         "answer": 375000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "ETC = EAC - AC = 625,000 - 250,000 = 375,000."
+        },
+        {
+         "type": "calc",
+         "q": "BAC = J$500,000 and EAC = J$625,000. What is the VAC?",
+         "answer": -125000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "VAC = BAC - EAC = 500,000 - 625,000 = -125,000. Expected to finish J$125,000 over."
+        },
+        {
+         "type": "mc",
+         "q": "CPI is 0.8 and SPI is 0.8. How is the project doing?",
+         "options": [
+          "Over budget and behind schedule",
+          "Under budget and ahead of schedule",
+          "Over budget but ahead of schedule",
+          "On track"
+         ],
+         "answer": 0,
+         "explain": "Both indexes are under 1, which is bad on cost and on schedule."
+        },
+        {
+         "type": "mc",
+         "q": "UAT defects: login errors 45, report errors 25, UI issues 15, other 15. Which chart helps you decide what to fix first?",
+         "options": [
+          "Pareto chart",
+          "Scatter diagram",
+          "Gantt chart",
+          "Run chart"
+         ],
+         "answer": 0,
+         "explain": "A Pareto chart sorts causes biggest first so you fix the vital few."
+        },
+        {
+         "type": "calc",
+         "q": "Defects: login 45, report 25, UI 15, other 15. What percentage do login and report errors make up together?",
+         "answer": 70,
+         "unit": "%",
+         "tolerance": 0,
+         "explain": "45 + 25 = 70 out of 100, so 70%. Fix login first at 45%."
+        },
+        {
+         "type": "mc",
+         "q": "A control chart for daily response time shows 7 points in a row above the mean, all inside the limits. What does it mean?",
+         "options": [
+          "The process is out of control, so look for the cause",
+          "The process is fine because no point broke a limit",
+          "The chart is drawn wrong",
+          "The project is under budget"
+         ],
+         "answer": 0,
+         "explain": "Under the rule of seven, a run on one side of the mean isn't random even inside the limits."
+        },
+        {
+         "type": "match",
+         "q": "Match each chart to the question it answers.",
+         "pairs": [
+          [
+           "Pareto",
+           "Which causes give most of the problems?"
+          ],
+          [
+           "Fishbone",
+           "Why is this happening?"
+          ],
+          [
+           "Scatter",
+           "Are two variables related?"
+          ],
+          [
+           "Burndown",
+           "How much work is left?"
+          ],
+          [
+           "Control chart",
+           "Is the process stable?"
+          ]
+         ],
+         "explain": "Pick the chart by the question you're asking."
+        },
+        {
+         "type": "mc",
+         "q": "On a sprint burndown, the actual line sits above the ideal line. What does that mean?",
+         "options": [
+          "The team is behind",
+          "The team is ahead",
+          "Scope was removed",
+          "The sprint is over"
+         ],
+         "answer": 0,
+         "explain": "More work remains than planned for this point."
+        },
+        {
+         "type": "mc",
+         "q": "Which chart shows a measure over time with no control limits, to spot drift?",
+         "options": [
+          "Run chart",
+          "Control chart",
+          "Pareto chart",
+          "Histogram"
+         ],
+         "answer": 0,
+         "explain": "A run chart is a simple trend line. Add UCL and LCL and it becomes a control chart."
+        }
+       ]
+      },
+      {
+       "id": "pba-reserves",
+       "title": "Baselines and Reserves",
+       "learn": {
+        "idea": "Contingency reserve is for known risks and sits inside the cost baseline. Management reserve is for unknown risks and sits outside it. Keep that straight and the reserve maths is easy.",
+        "points": [
+         "Contingency reserve covers known (identified) risks. The PM can use it, and it's inside the cost baseline.",
+         "Management reserve covers unknown risks. It needs sponsor or management approval and sits outside the baseline.",
+         "Total budget = cost baseline + management reserve.",
+         "A known risk that happens is paid from contingency, so the baseline doesn't change.",
+         "Using management reserve goes through a change request, then the cost baseline is raised by that amount.",
+         "Drawing contingency doesn't change the baseline. Drawing management reserve does."
+        ],
+        "table": {
+         "head": [
+          "",
+          "Contingency reserve",
+          "Management reserve"
+         ],
+         "rows": [
+          [
+           "Covers",
+           "Known risks",
+           "Unknown risks"
+          ],
+          [
+           "Who can use it",
+           "PM, per the risk plan",
+           "Sponsor or management approval"
+          ],
+          [
+           "Where it sits",
+           "Inside the cost baseline",
+           "Outside the baseline, inside the budget"
+          ],
+          [
+           "Baseline change?",
+           "No",
+           "Yes, through a change request"
+          ]
+         ]
+        },
+        "memory": "Known goes to contingency, inside. Unknown goes to management, outside.",
+        "example": "Baseline J$10M (with J$1M contingency) plus J$500K management reserve gives a J$10.5M total budget."
+       },
+       "cards": [
+        {
+         "front": "Contingency reserve covers?",
+         "back": "Known, identified risks"
+        },
+        {
+         "front": "Management reserve covers?",
+         "back": "Unknown, unplanned events"
+        },
+        {
+         "front": "Is contingency in the cost baseline?",
+         "back": "Yes"
+        },
+        {
+         "front": "Is management reserve in the cost baseline?",
+         "back": "No. It's in the total budget, outside the baseline."
+        },
+        {
+         "front": "Total budget formula?",
+         "back": "Cost baseline + management reserve"
+        },
+        {
+         "front": "Using management reserve needs?",
+         "back": "Sponsor or management approval through a change request, then a rebaseline"
+        }
+       ],
+       "questions": [
+        {
+         "type": "mc",
+         "q": "A known risk occurs: the vendor raises licence prices by J$400K. Where does the money come from?",
+         "options": [
+          "Contingency reserve",
+          "Management reserve",
+          "The sponsor's personal budget",
+          "The vendor"
+         ],
+         "answer": 0,
+         "explain": "It was an identified risk, so contingency pays for it and the PM can draw on it."
+        },
+        {
+         "type": "calc",
+         "q": "Contingency was J$1M. The J$400K licence increase is paid from it. How much contingency is left, in J$?",
+         "answer": 600000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "1,000,000 - 400,000 = 600,000."
+        },
+        {
+         "type": "mc",
+         "q": "An unplanned flood damages the clinic server room. Repairs cost J$300K. Where does the money come from?",
+         "options": [
+          "Management reserve, with sponsor approval through a change request",
+          "Contingency reserve, no approval needed",
+          "Cut it from training",
+          "Nowhere, stop the project"
+         ],
+         "answer": 0,
+         "explain": "A flood nobody planned for is an unknown risk, so it's management reserve and needs approval."
+        },
+        {
+         "type": "calc",
+         "q": "The cost baseline is J$10M. After the J$300K flood repair is approved from management reserve, what is the new cost baseline, in J$?",
+         "answer": 10300000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "Management reserve moves into the baseline: 10,000,000 + 300,000 = 10,300,000."
+        },
+        {
+         "type": "calc",
+         "q": "Management reserve was J$500K. After J$300K is used for the flood, how much is left, in J$?",
+         "answer": 200000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "500,000 - 300,000 = 200,000."
+        },
+        {
+         "type": "calc",
+         "q": "After the flood, the baseline is J$10.3M and management reserve is J$200K. What is the total budget, in J$?",
+         "answer": 10500000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "10,300,000 + 200,000 = 10,500,000. The total budget doesn't change."
+        },
+        {
+         "type": "tf",
+         "q": "Management reserve is part of the cost baseline.",
+         "answer": false,
+         "explain": "It sits outside the baseline. Total budget = cost baseline + management reserve."
+        },
+        {
+         "type": "mc",
+         "q": "Which reserve can the PM use without going back to the sponsor?",
+         "options": [
+          "Contingency reserve",
+          "Management reserve",
+          "Both",
+          "Neither"
+         ],
+         "answer": 0,
+         "explain": "Contingency is set aside for known risks the PM manages. Management reserve needs approval."
+        },
+        {
+         "type": "calc",
+         "q": "Cost estimates total J$9M, contingency is J$1M and management reserve is J$500K. What is the total budget, in J$?",
+         "answer": 10500000,
+         "unit": "J$",
+         "tolerance": 0,
+         "explain": "Baseline = 9M + 1M = 10M. Budget = 10M + 0.5M = 10.5M."
+        },
+        {
+         "type": "mc",
+         "q": "What is needed to change the cost baseline itself?",
+         "options": [
+          "An approved change request",
+          "An email from the PM",
+          "A team vote",
+          "Nothing, it updates by itself"
+         ],
+         "answer": 0,
+         "explain": "The baseline only changes through change control."
         }
        ]
       }
